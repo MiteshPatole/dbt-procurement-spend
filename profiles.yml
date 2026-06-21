@@ -1,0 +1,7 @@
+procurement_spend:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: procurement_spend.duckdb
+      threads: 4

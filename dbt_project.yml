@@ -1,0 +1,15 @@
+name: procurement_spend
+version: "1.0.0"
+config-version: 2
+
+profile: procurement_spend
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  procurement_spend:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

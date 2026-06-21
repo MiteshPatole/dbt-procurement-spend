@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: stg_spend_orders
+    description: Cleaned and type-cast purchase order records.
+    columns:
+      - name: order_id
+        description: Unique purchase order identifier.
+        tests:
+          - unique
+          - not_null
+      - name: country
+        tests:
+          - not_null
+      - name: category
+        tests:
+          - not_null
+      - name: spend_eur
+        description: Order spend in EUR, must be non-negative.
+        tests:
+          - not_null
+
+  - name: mart_spend_by_category
+    description: Total spend per country x category (Spend Cube).
+    columns:
+      - name: total_spend_eur
+        tests:
+          - not_null
+
+  - name: mart_savings_tracker
+    description: Savings Tracker KPIs per category.
+    columns:
+      - name: savings_rate_pct
+        tests:
+          - not_null

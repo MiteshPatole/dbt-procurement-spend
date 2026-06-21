@@ -1,0 +1,3001 @@
+order_id,country,category,supplier,spend_eur,in_savings_project,savings_pct
+1,Brazil,Packaging,Supplier_002,185516.85,False,0.0
+2,Poland,Marketing Services,Supplier_007,169336.52,False,0.0
+3,Germany,Facility Services,Supplier_028,8429.78,True,7.4
+4,India,Packaging,Supplier_036,50109.99,False,0.0
+5,India,Raw Materials,Supplier_015,112577.66,False,0.0
+6,Spain,Packaging,Supplier_011,174685.78,False,0.0
+7,Poland,IT Hardware,Supplier_022,26001.46,False,0.0
+8,USA,MRO,Supplier_023,151129.64,False,0.0
+9,Brazil,Raw Materials,Supplier_035,31644.13,False,0.0
+10,Germany,Facility Services,Supplier_019,207436.46,False,0.0
+11,Spain,Logistics,Supplier_037,48476.0,True,15.6
+12,Spain,Logistics,Supplier_006,213901.77,False,0.0
+13,China,Logistics,Supplier_030,159103.27,False,0.0
+14,USA,Logistics,Supplier_014,167708.71,False,0.0
+15,Brazil,Marketing Services,Supplier_005,152478.19,True,16.9
+16,Poland,Raw Materials,Supplier_025,67851.98,False,0.0
+17,Brazil,Facility Services,Supplier_015,171311.26,False,0.0
+18,Spain,Packaging,Supplier_015,205539.75,False,0.0
+19,China,Logistics,Supplier_005,53140.22,False,0.0
+20,Brazil,Logistics,Supplier_014,164031.95,False,0.0
+21,Brazil,Raw Materials,Supplier_010,66587.6,False,0.0
+22,India,Facility Services,Supplier_017,186879.95,False,0.0
+23,India,Raw Materials,Supplier_024,55220.53,False,0.0
+24,India,Raw Materials,Supplier_006,189067.65,False,0.0
+25,Poland,Marketing Services,Supplier_011,198123.8,False,0.0
+26,Germany,Raw Materials,Supplier_025,149174.16,False,0.0
+27,USA,Facility Services,Supplier_001,170230.71,True,19.8
+28,Spain,Logistics,Supplier_022,28332.27,False,0.0
+29,China,Packaging,Supplier_017,242986.08,False,0.0
+30,India,Packaging,Supplier_020,210496.5,False,0.0
+31,Poland,IT Hardware,Supplier_024,190746.44,False,0.0
+32,Spain,Facility Services,Supplier_001,149936.67,False,0.0
+33,Germany,Logistics,Supplier_020,60243.35,False,0.0
+34,India,Packaging,Supplier_006,183110.94,False,0.0
+35,Spain,Facility Services,Supplier_009,32533.67,False,0.0
+36,India,IT Hardware,Supplier_017,132154.61,False,0.0
+37,Poland,Facility Services,Supplier_013,178380.77,False,0.0
+38,Brazil,Marketing Services,Supplier_024,109805.97,False,0.0
+39,Germany,IT Hardware,Supplier_015,16474.46,True,13.5
+40,India,IT Hardware,Supplier_001,18212.77,False,0.0
+41,Poland,Packaging,Supplier_003,214979.03,True,7.5
+42,Brazil,Raw Materials,Supplier_014,135038.87,False,0.0
+43,India,Facility Services,Supplier_031,61127.81,False,0.0
+44,China,IT Hardware,Supplier_007,24684.24,False,0.0
+45,China,Raw Materials,Supplier_030,216027.27,True,15.4
+46,Brazil,Packaging,Supplier_004,100954.01,False,0.0
+47,Spain,Packaging,Supplier_016,48301.72,False,0.0
+48,Poland,Raw Materials,Supplier_012,69997.01,False,0.0
+49,Germany,Raw Materials,Supplier_036,24928.23,False,0.0
+50,India,MRO,Supplier_001,242264.57,False,0.0
+51,Spain,IT Hardware,Supplier_011,101900.31,False,0.0
+52,Spain,Raw Materials,Supplier_004,41576.96,True,10.4
+53,Spain,MRO,Supplier_030,71669.68,False,0.0
+54,Brazil,MRO,Supplier_036,165636.89,False,0.0
+55,Poland,Logistics,Supplier_014,242192.99,False,0.0
+56,India,Packaging,Supplier_021,14762.74,False,0.0
+57,India,MRO,Supplier_034,39779.47,False,0.0
+58,Germany,MRO,Supplier_012,17596.07,True,19.4
+59,China,Packaging,Supplier_037,61930.73,False,0.0
+60,India,Packaging,Supplier_027,164514.6,False,0.0
+61,USA,Logistics,Supplier_014,167596.63,False,0.0
+62,USA,Raw Materials,Supplier_009,168086.71,False,0.0
+63,USA,MRO,Supplier_005,2824.21,False,0.0
+64,India,Packaging,Supplier_005,134639.78,False,0.0
+65,Poland,Logistics,Supplier_005,219877.93,False,0.0
+66,Poland,Raw Materials,Supplier_035,176033.21,False,0.0
+67,Spain,Marketing Services,Supplier_034,2451.87,False,0.0
+68,USA,Marketing Services,Supplier_007,234763.04,True,5.2
+69,Germany,Marketing Services,Supplier_036,39284.25,False,0.0
+70,Poland,Marketing Services,Supplier_022,51297.53,False,0.0
+71,USA,Facility Services,Supplier_032,63154.75,False,0.0
+72,Germany,Packaging,Supplier_028,207422.35,True,9.3
+73,Poland,Marketing Services,Supplier_017,40814.7,False,0.0
+74,Brazil,Raw Materials,Supplier_036,2912.59,True,19.8
+75,Poland,Facility Services,Supplier_003,208731.46,False,0.0
+76,Poland,Raw Materials,Supplier_009,10936.3,False,0.0
+77,Spain,MRO,Supplier_003,224781.7,False,0.0
+78,Poland,Marketing Services,Supplier_007,88742.82,False,0.0
+79,Spain,Raw Materials,Supplier_040,187494.66,False,0.0
+80,Poland,MRO,Supplier_011,244063.41,False,0.0
+81,China,Packaging,Supplier_012,184272.84,False,0.0
+82,China,MRO,Supplier_016,67068.02,False,0.0
+83,Germany,Raw Materials,Supplier_003,214719.02,False,0.0
+84,Spain,Raw Materials,Supplier_023,76645.12,False,0.0
+85,Poland,IT Hardware,Supplier_002,165178.28,False,0.0
+86,USA,MRO,Supplier_005,241738.83,False,0.0
+87,Brazil,Facility Services,Supplier_026,170039.77,False,0.0
+88,USA,Packaging,Supplier_008,219321.08,False,0.0
+89,India,Logistics,Supplier_003,27546.44,False,0.0
+90,Brazil,MRO,Supplier_021,109380.27,False,0.0
+91,Germany,Raw Materials,Supplier_037,47924.65,True,11.3
+92,India,MRO,Supplier_035,171870.86,False,0.0
+93,Brazil,Marketing Services,Supplier_013,91373.26,True,15.6
+94,USA,Facility Services,Supplier_021,166015.18,True,20.1
+95,India,Logistics,Supplier_027,81882.63,False,0.0
+96,India,IT Hardware,Supplier_013,105401.36,False,0.0
+97,Brazil,Marketing Services,Supplier_012,154070.97,False,0.0
+98,India,MRO,Supplier_001,76316.8,False,0.0
+99,Spain,Facility Services,Supplier_039,163849.05,False,0.0
+100,China,Marketing Services,Supplier_014,128037.91,False,0.0
+101,Spain,Marketing Services,Supplier_011,164883.26,False,0.0
+102,Brazil,Marketing Services,Supplier_040,84129.47,False,0.0
+103,Spain,IT Hardware,Supplier_020,56547.85,False,0.0
+104,Germany,Packaging,Supplier_016,245992.04,False,0.0
+105,Spain,Packaging,Supplier_030,103903.03,False,0.0
+106,Poland,Marketing Services,Supplier_025,123847.1,False,0.0
+107,Brazil,Marketing Services,Supplier_001,223218.63,False,0.0
+108,Germany,MRO,Supplier_028,55100.86,False,0.0
+109,Brazil,Facility Services,Supplier_030,13029.49,False,0.0
+110,Spain,Packaging,Supplier_030,33768.11,False,0.0
+111,India,Facility Services,Supplier_039,79665.84,False,0.0
+112,China,Facility Services,Supplier_033,106971.82,False,0.0
+113,China,IT Hardware,Supplier_031,112792.4,False,0.0
+114,Spain,Marketing Services,Supplier_018,191570.51,False,0.0
+115,Brazil,IT Hardware,Supplier_018,110248.21,False,0.0
+116,Poland,Logistics,Supplier_022,80267.54,False,0.0
+117,Poland,IT Hardware,Supplier_015,96067.31,True,7.1
+118,China,Raw Materials,Supplier_022,135881.48,False,0.0
+119,Poland,MRO,Supplier_027,97674.46,False,0.0
+120,Brazil,Packaging,Supplier_037,95405.07,True,9.7
+121,Spain,Raw Materials,Supplier_027,134786.03,False,0.0
+122,Spain,Facility Services,Supplier_015,122313.25,False,0.0
+123,China,Packaging,Supplier_025,84364.32,False,0.0
+124,China,Marketing Services,Supplier_011,210206.16,False,0.0
+125,India,Facility Services,Supplier_002,226778.75,False,0.0
+126,Brazil,Packaging,Supplier_006,160866.04,True,11.8
+127,Germany,Logistics,Supplier_025,82174.49,False,0.0
+128,USA,MRO,Supplier_025,69925.03,False,0.0
+129,China,Logistics,Supplier_006,117841.56,False,0.0
+130,Germany,Logistics,Supplier_015,162710.95,False,0.0
+131,Brazil,Packaging,Supplier_002,237428.13,False,0.0
+132,Germany,Facility Services,Supplier_010,60016.96,False,0.0
+133,Germany,Facility Services,Supplier_014,116525.98,False,0.0
+134,USA,IT Hardware,Supplier_039,152008.25,False,0.0
+135,Germany,MRO,Supplier_011,241197.83,True,3.5
+136,USA,Facility Services,Supplier_025,99465.28,False,0.0
+137,Germany,Facility Services,Supplier_016,25924.38,False,0.0
+138,Spain,Marketing Services,Supplier_039,201479.23,False,0.0
+139,India,MRO,Supplier_003,87127.34,False,0.0
+140,USA,Packaging,Supplier_033,162062.04,True,11.0
+141,China,Packaging,Supplier_028,240216.5,False,0.0
+142,Spain,Raw Materials,Supplier_010,109154.04,False,0.0
+143,Brazil,Logistics,Supplier_040,202145.71,False,0.0
+144,China,Raw Materials,Supplier_028,206520.78,False,0.0
+145,USA,MRO,Supplier_016,207767.39,True,19.8
+146,Poland,MRO,Supplier_030,142677.49,False,0.0
+147,USA,Packaging,Supplier_032,212812.73,False,0.0
+148,Poland,Logistics,Supplier_017,85414.54,False,0.0
+149,Brazil,Logistics,Supplier_036,3032.7,False,0.0
+150,Germany,IT Hardware,Supplier_027,122400.17,False,0.0
+151,Brazil,Raw Materials,Supplier_032,112319.55,True,8.6
+152,China,Marketing Services,Supplier_016,76898.4,False,0.0
+153,China,Facility Services,Supplier_034,86267.47,False,0.0
+154,India,Logistics,Supplier_023,175862.31,False,0.0
+155,USA,IT Hardware,Supplier_008,180460.44,False,0.0
+156,Brazil,Facility Services,Supplier_012,48289.47,False,0.0
+157,USA,Marketing Services,Supplier_038,244163.45,False,0.0
+158,USA,Packaging,Supplier_013,74413.49,False,0.0
+159,USA,Packaging,Supplier_035,32082.45,True,4.0
+160,USA,Marketing Services,Supplier_009,159648.48,False,0.0
+161,Germany,MRO,Supplier_001,143729.02,False,0.0
+162,China,Logistics,Supplier_012,241391.66,False,0.0
+163,Spain,Raw Materials,Supplier_008,205617.85,False,0.0
+164,Germany,Facility Services,Supplier_004,38355.89,False,0.0
+165,USA,Packaging,Supplier_016,30053.66,False,0.0
+166,India,Facility Services,Supplier_040,56808.94,False,0.0
+167,China,Raw Materials,Supplier_020,215111.58,False,0.0
+168,USA,Facility Services,Supplier_040,15527.46,False,0.0
+169,Germany,MRO,Supplier_014,156566.0,False,0.0
+170,Germany,IT Hardware,Supplier_016,43866.48,True,3.1
+171,China,Marketing Services,Supplier_039,117743.16,True,8.5
+172,USA,Marketing Services,Supplier_030,18259.35,False,0.0
+173,USA,MRO,Supplier_038,165465.17,False,0.0
+174,China,Packaging,Supplier_035,56589.96,True,8.0
+175,Poland,Packaging,Supplier_004,41897.74,False,0.0
+176,Brazil,MRO,Supplier_037,230337.54,False,0.0
+177,China,Marketing Services,Supplier_020,175083.55,False,0.0
+178,India,Facility Services,Supplier_032,109720.84,False,0.0
+179,China,Marketing Services,Supplier_021,151126.55,True,7.3
+180,Brazil,MRO,Supplier_037,146987.17,True,17.5
+181,Spain,Logistics,Supplier_037,10537.8,False,0.0
+182,China,Facility Services,Supplier_029,229060.16,False,0.0
+183,India,Raw Materials,Supplier_032,242279.28,False,0.0
+184,China,Logistics,Supplier_021,167698.31,False,0.0
+185,USA,Raw Materials,Supplier_032,72410.34,False,0.0
+186,Spain,MRO,Supplier_036,9655.93,True,7.8
+187,Germany,MRO,Supplier_026,216295.19,False,0.0
+188,Germany,Marketing Services,Supplier_035,115763.1,True,12.9
+189,India,MRO,Supplier_032,156539.48,False,0.0
+190,Poland,Logistics,Supplier_036,33187.8,False,0.0
+191,Brazil,Raw Materials,Supplier_008,7702.93,False,0.0
+192,Spain,IT Hardware,Supplier_011,78032.16,True,10.8
+193,Poland,MRO,Supplier_008,115631.25,True,18.8
+194,China,Marketing Services,Supplier_019,127463.57,False,0.0
+195,Spain,Raw Materials,Supplier_031,61310.86,False,0.0
+196,China,IT Hardware,Supplier_039,127306.1,False,0.0
+197,Spain,Packaging,Supplier_018,193282.45,False,0.0
+198,USA,MRO,Supplier_033,67159.58,True,16.8
+199,Spain,Facility Services,Supplier_038,249726.13,False,0.0
+200,Poland,Raw Materials,Supplier_035,121343.18,False,0.0
+201,Spain,Facility Services,Supplier_025,114108.48,False,0.0
+202,Poland,Marketing Services,Supplier_016,143163.51,False,0.0
+203,Spain,Raw Materials,Supplier_003,79884.99,False,0.0
+204,Spain,Raw Materials,Supplier_025,247109.29,False,0.0
+205,Brazil,IT Hardware,Supplier_032,241223.7,True,21.3
+206,USA,MRO,Supplier_007,218610.5,False,0.0
+207,India,Raw Materials,Supplier_001,180749.73,False,0.0
+208,Brazil,IT Hardware,Supplier_005,117637.9,False,0.0
+209,USA,Facility Services,Supplier_026,162634.24,False,0.0
+210,Spain,Marketing Services,Supplier_035,95312.34,False,0.0
+211,Brazil,MRO,Supplier_032,218159.56,True,4.3
+212,Brazil,Marketing Services,Supplier_019,249357.77,False,0.0
+213,China,Packaging,Supplier_007,111197.8,False,0.0
+214,Germany,Packaging,Supplier_021,199137.79,False,0.0
+215,USA,Raw Materials,Supplier_010,61427.26,False,0.0
+216,Brazil,MRO,Supplier_012,42910.92,True,19.5
+217,India,Marketing Services,Supplier_016,124667.98,False,0.0
+218,Poland,Raw Materials,Supplier_017,115162.84,False,0.0
+219,Spain,Raw Materials,Supplier_019,169563.92,True,11.4
+220,USA,Facility Services,Supplier_020,159915.21,False,0.0
+221,USA,Raw Materials,Supplier_020,50204.64,False,0.0
+222,China,Packaging,Supplier_016,95650.39,False,0.0
+223,USA,Marketing Services,Supplier_019,5973.93,False,0.0
+224,China,Logistics,Supplier_001,141699.29,False,0.0
+225,Brazil,Packaging,Supplier_039,186420.45,False,0.0
+226,USA,MRO,Supplier_015,151962.72,False,0.0
+227,Brazil,IT Hardware,Supplier_040,63031.39,False,0.0
+228,Spain,Marketing Services,Supplier_009,157247.9,False,0.0
+229,Brazil,Packaging,Supplier_020,197258.32,True,9.9
+230,Poland,Packaging,Supplier_019,82016.42,False,0.0
+231,Poland,IT Hardware,Supplier_035,219176.92,False,0.0
+232,India,Logistics,Supplier_011,64614.04,False,0.0
+233,China,MRO,Supplier_019,186766.56,False,0.0
+234,Germany,Raw Materials,Supplier_005,35618.88,False,0.0
+235,Spain,Marketing Services,Supplier_026,241833.8,False,0.0
+236,USA,Packaging,Supplier_026,3972.7,False,0.0
+237,China,Logistics,Supplier_017,146347.74,False,0.0
+238,USA,Packaging,Supplier_015,118133.48,False,0.0
+239,India,Logistics,Supplier_040,55731.12,True,18.7
+240,Brazil,Logistics,Supplier_027,29610.65,True,3.7
+241,China,Packaging,Supplier_007,59082.61,False,0.0
+242,China,Raw Materials,Supplier_024,167786.31,False,0.0
+243,India,Raw Materials,Supplier_038,185696.12,True,10.9
+244,Germany,MRO,Supplier_032,154105.23,False,0.0
+245,USA,Packaging,Supplier_024,54708.79,False,0.0
+246,Poland,MRO,Supplier_024,25288.98,False,0.0
+247,India,Marketing Services,Supplier_023,15607.25,False,0.0
+248,Germany,MRO,Supplier_030,23372.52,False,0.0
+249,Brazil,Facility Services,Supplier_002,13119.34,False,0.0
+250,Poland,MRO,Supplier_037,51698.79,False,0.0
+251,India,IT Hardware,Supplier_038,54379.86,False,0.0
+252,USA,MRO,Supplier_010,197266.62,False,0.0
+253,USA,MRO,Supplier_010,246888.06,False,0.0
+254,Spain,IT Hardware,Supplier_008,165433.88,True,3.3
+255,Spain,MRO,Supplier_016,147418.8,True,8.0
+256,Poland,Marketing Services,Supplier_027,131758.34,False,0.0
+257,China,Raw Materials,Supplier_024,128552.87,True,12.6
+258,India,Packaging,Supplier_034,75756.77,False,0.0
+259,Germany,Packaging,Supplier_031,211900.99,False,0.0
+260,Germany,Raw Materials,Supplier_029,18835.93,True,14.6
+261,Germany,IT Hardware,Supplier_018,156267.21,False,0.0
+262,Brazil,Logistics,Supplier_025,248659.63,False,0.0
+263,China,Facility Services,Supplier_039,107834.73,False,0.0
+264,Germany,MRO,Supplier_036,180349.56,False,0.0
+265,China,IT Hardware,Supplier_027,85063.44,False,0.0
+266,China,Marketing Services,Supplier_007,78480.81,False,0.0
+267,USA,Logistics,Supplier_010,171861.85,False,0.0
+268,Germany,MRO,Supplier_006,23760.91,True,17.0
+269,Spain,IT Hardware,Supplier_036,15465.25,False,0.0
+270,India,Logistics,Supplier_008,102996.75,False,0.0
+271,Spain,Raw Materials,Supplier_004,242115.46,False,0.0
+272,USA,Packaging,Supplier_037,127099.43,True,12.2
+273,Spain,Packaging,Supplier_023,211420.67,False,0.0
+274,Spain,Logistics,Supplier_037,56926.69,False,0.0
+275,India,MRO,Supplier_040,153586.53,False,0.0
+276,Germany,Facility Services,Supplier_018,7723.82,False,0.0
+277,Spain,Logistics,Supplier_022,88080.34,False,0.0
+278,Poland,Facility Services,Supplier_026,17861.56,False,0.0
+279,Germany,Packaging,Supplier_034,54175.65,False,0.0
+280,USA,IT Hardware,Supplier_024,78253.52,False,0.0
+281,India,Facility Services,Supplier_006,220893.88,True,17.3
+282,Germany,Marketing Services,Supplier_006,68389.66,False,0.0
+283,China,Facility Services,Supplier_029,103838.84,False,0.0
+284,India,Packaging,Supplier_023,107763.45,False,0.0
+285,Brazil,Facility Services,Supplier_032,131970.06,False,0.0
+286,Poland,Raw Materials,Supplier_039,14168.1,False,0.0
+287,Poland,MRO,Supplier_009,191158.14,False,0.0
+288,Germany,Packaging,Supplier_032,186880.02,True,10.2
+289,Brazil,IT Hardware,Supplier_033,139901.53,False,0.0
+290,USA,Packaging,Supplier_026,215510.21,True,3.4
+291,Germany,MRO,Supplier_021,144151.91,False,0.0
+292,Brazil,Marketing Services,Supplier_027,72734.04,False,0.0
+293,USA,IT Hardware,Supplier_040,115294.18,False,0.0
+294,USA,Packaging,Supplier_028,211198.85,False,0.0
+295,India,Raw Materials,Supplier_034,20122.45,False,0.0
+296,Brazil,Logistics,Supplier_015,83600.62,True,12.7
+297,Germany,Facility Services,Supplier_033,48878.97,False,0.0
+298,USA,Marketing Services,Supplier_010,59449.08,True,6.7
+299,India,IT Hardware,Supplier_005,44697.96,False,0.0
+300,China,Raw Materials,Supplier_037,190089.35,False,0.0
+301,India,Marketing Services,Supplier_040,81140.46,False,0.0
+302,USA,IT Hardware,Supplier_029,17537.42,False,0.0
+303,USA,MRO,Supplier_018,148059.23,False,0.0
+304,Germany,Logistics,Supplier_030,113252.51,True,18.8
+305,Germany,Marketing Services,Supplier_006,153944.59,False,0.0
+306,China,Facility Services,Supplier_036,238580.75,False,0.0
+307,Germany,Raw Materials,Supplier_037,163133.44,False,0.0
+308,China,Facility Services,Supplier_010,239451.73,False,0.0
+309,Spain,MRO,Supplier_022,245605.2,True,15.3
+310,Germany,IT Hardware,Supplier_029,247751.01,False,0.0
+311,India,IT Hardware,Supplier_024,93526.57,False,0.0
+312,China,MRO,Supplier_022,169884.98,True,15.0
+313,USA,Packaging,Supplier_022,24079.23,False,0.0
+314,USA,Logistics,Supplier_039,218383.28,False,0.0
+315,India,Marketing Services,Supplier_010,229228.24,False,0.0
+316,Brazil,Marketing Services,Supplier_026,32673.44,False,0.0
+317,Germany,Logistics,Supplier_036,94481.49,False,0.0
+318,Spain,IT Hardware,Supplier_034,23816.51,False,0.0
+319,India,Logistics,Supplier_002,90968.12,False,0.0
+320,Poland,Logistics,Supplier_032,48405.31,False,0.0
+321,Poland,Packaging,Supplier_019,211184.88,True,17.6
+322,Spain,Marketing Services,Supplier_034,9918.0,False,0.0
+323,Spain,Facility Services,Supplier_009,149512.99,True,6.4
+324,Brazil,MRO,Supplier_040,202356.41,True,11.3
+325,China,Logistics,Supplier_016,242412.36,False,0.0
+326,Spain,Marketing Services,Supplier_029,58883.73,False,0.0
+327,Spain,MRO,Supplier_031,226041.6,False,0.0
+328,Brazil,Facility Services,Supplier_029,115689.15,False,0.0
+329,China,Facility Services,Supplier_034,104955.88,True,6.8
+330,India,IT Hardware,Supplier_017,13518.86,False,0.0
+331,USA,Facility Services,Supplier_007,177994.54,False,0.0
+332,Germany,Logistics,Supplier_006,190897.65,False,0.0
+333,India,IT Hardware,Supplier_028,23382.54,False,0.0
+334,Spain,Raw Materials,Supplier_023,232652.75,False,0.0
+335,China,Facility Services,Supplier_024,59326.63,False,0.0
+336,USA,IT Hardware,Supplier_002,80011.88,True,16.6
+337,USA,MRO,Supplier_010,34831.1,False,0.0
+338,Spain,Raw Materials,Supplier_009,189830.87,False,0.0
+339,India,Packaging,Supplier_006,5241.47,False,0.0
+340,Poland,Facility Services,Supplier_039,132178.99,True,8.5
+341,USA,Packaging,Supplier_004,59990.66,False,0.0
+342,India,Raw Materials,Supplier_005,28159.04,False,0.0
+343,India,Facility Services,Supplier_002,158172.76,False,0.0
+344,Brazil,IT Hardware,Supplier_019,107595.1,False,0.0
+345,Poland,Facility Services,Supplier_027,47234.82,False,0.0
+346,India,Logistics,Supplier_005,238374.22,False,0.0
+347,Spain,Facility Services,Supplier_036,5573.41,False,0.0
+348,Germany,Marketing Services,Supplier_025,245269.34,False,0.0
+349,Germany,Logistics,Supplier_005,86528.22,False,0.0
+350,Brazil,Packaging,Supplier_038,183929.15,False,0.0
+351,Germany,Logistics,Supplier_035,84967.54,False,0.0
+352,Spain,MRO,Supplier_030,245214.39,False,0.0
+353,Poland,MRO,Supplier_009,16243.58,False,0.0
+354,China,Packaging,Supplier_019,50796.95,False,0.0
+355,Germany,Logistics,Supplier_020,129088.21,False,0.0
+356,India,Raw Materials,Supplier_017,9636.88,False,0.0
+357,USA,Logistics,Supplier_004,216516.67,False,0.0
+358,Germany,MRO,Supplier_024,109519.37,False,0.0
+359,China,Raw Materials,Supplier_022,243444.03,False,0.0
+360,China,Logistics,Supplier_034,67046.81,True,11.1
+361,China,Facility Services,Supplier_012,136595.86,False,0.0
+362,Germany,Logistics,Supplier_019,76970.72,False,0.0
+363,China,IT Hardware,Supplier_029,88210.97,True,19.5
+364,USA,Facility Services,Supplier_028,69001.56,False,0.0
+365,Germany,Packaging,Supplier_026,91146.13,False,0.0
+366,Brazil,IT Hardware,Supplier_002,36123.48,False,0.0
+367,Spain,Raw Materials,Supplier_003,31994.39,False,0.0
+368,Brazil,Logistics,Supplier_024,96022.17,False,0.0
+369,India,IT Hardware,Supplier_029,237231.47,False,0.0
+370,Spain,Packaging,Supplier_037,34854.93,False,0.0
+371,USA,Marketing Services,Supplier_018,62778.11,True,17.0
+372,China,Facility Services,Supplier_025,228428.86,True,17.7
+373,Brazil,Raw Materials,Supplier_014,249093.1,False,0.0
+374,China,IT Hardware,Supplier_008,34364.24,True,6.3
+375,Brazil,Raw Materials,Supplier_006,202723.05,False,0.0
+376,USA,Marketing Services,Supplier_023,177530.35,False,0.0
+377,USA,Logistics,Supplier_011,178096.37,False,0.0
+378,Brazil,IT Hardware,Supplier_024,127434.56,True,6.8
+379,Poland,IT Hardware,Supplier_032,7057.86,False,0.0
+380,USA,Raw Materials,Supplier_036,32877.92,False,0.0
+381,Germany,Logistics,Supplier_026,249898.96,False,0.0
+382,India,Raw Materials,Supplier_027,205923.18,True,21.5
+383,Brazil,Packaging,Supplier_029,116725.38,False,0.0
+384,Poland,MRO,Supplier_036,160128.59,False,0.0
+385,Poland,Raw Materials,Supplier_033,227722.71,True,5.4
+386,Poland,Logistics,Supplier_011,40910.76,False,0.0
+387,Poland,Logistics,Supplier_034,223784.02,False,0.0
+388,USA,IT Hardware,Supplier_036,68975.53,False,0.0
+389,India,Facility Services,Supplier_006,125892.0,True,20.9
+390,Poland,IT Hardware,Supplier_040,180297.88,False,0.0
+391,Spain,Facility Services,Supplier_003,206396.45,True,3.9
+392,Brazil,MRO,Supplier_037,66531.65,False,0.0
+393,India,Raw Materials,Supplier_040,159928.3,False,0.0
+394,Brazil,Facility Services,Supplier_019,160655.87,False,0.0
+395,Poland,MRO,Supplier_026,74709.75,True,4.1
+396,China,Raw Materials,Supplier_031,116378.32,False,0.0
+397,Poland,Logistics,Supplier_021,183682.84,False,0.0
+398,China,IT Hardware,Supplier_024,128987.54,True,7.6
+399,Germany,Logistics,Supplier_029,62355.76,True,8.5
+400,China,MRO,Supplier_040,104824.62,False,0.0
+401,Poland,MRO,Supplier_021,233471.01,False,0.0
+402,Poland,MRO,Supplier_011,124817.25,False,0.0
+403,China,Logistics,Supplier_032,6282.49,False,0.0
+404,India,Raw Materials,Supplier_016,54178.53,False,0.0
+405,Germany,Logistics,Supplier_032,149580.93,False,0.0
+406,Brazil,Raw Materials,Supplier_019,134404.34,False,0.0
+407,China,IT Hardware,Supplier_017,182013.26,False,0.0
+408,USA,Packaging,Supplier_026,13263.84,False,0.0
+409,USA,Facility Services,Supplier_019,18846.17,False,0.0
+410,Spain,Facility Services,Supplier_018,206415.17,False,0.0
+411,India,Packaging,Supplier_009,243783.16,False,0.0
+412,Spain,Logistics,Supplier_036,234767.67,False,0.0
+413,Poland,Facility Services,Supplier_033,100646.08,True,3.7
+414,Brazil,Logistics,Supplier_031,130073.51,True,20.0
+415,Poland,Logistics,Supplier_040,79973.24,False,0.0
+416,India,Marketing Services,Supplier_020,148634.3,False,0.0
+417,India,Facility Services,Supplier_032,177330.58,False,0.0
+418,Spain,Packaging,Supplier_024,83144.28,True,10.9
+419,USA,MRO,Supplier_002,149428.95,False,0.0
+420,Brazil,MRO,Supplier_038,144619.78,False,0.0
+421,India,Raw Materials,Supplier_011,131295.97,False,0.0
+422,Spain,MRO,Supplier_025,37370.04,False,0.0
+423,Germany,Facility Services,Supplier_008,48100.69,False,0.0
+424,China,IT Hardware,Supplier_027,172779.82,False,0.0
+425,Spain,Facility Services,Supplier_031,218268.02,False,0.0
+426,Germany,Marketing Services,Supplier_009,129911.46,False,0.0
+427,Brazil,Raw Materials,Supplier_034,94517.78,False,0.0
+428,China,Facility Services,Supplier_022,136795.17,False,0.0
+429,Spain,Marketing Services,Supplier_017,152714.11,False,0.0
+430,Poland,Logistics,Supplier_036,74975.54,False,0.0
+431,USA,MRO,Supplier_019,176372.78,False,0.0
+432,China,Logistics,Supplier_031,87526.39,False,0.0
+433,Spain,Marketing Services,Supplier_018,72303.45,False,0.0
+434,India,Raw Materials,Supplier_026,204685.18,False,0.0
+435,Spain,IT Hardware,Supplier_019,10995.59,False,0.0
+436,Germany,Logistics,Supplier_029,164165.03,False,0.0
+437,Poland,IT Hardware,Supplier_035,68147.61,False,0.0
+438,USA,IT Hardware,Supplier_007,154111.42,False,0.0
+439,Poland,Packaging,Supplier_034,56805.08,False,0.0
+440,Germany,Raw Materials,Supplier_022,179480.84,True,17.6
+441,Germany,Facility Services,Supplier_011,102023.41,False,0.0
+442,China,Raw Materials,Supplier_013,189099.81,False,0.0
+443,USA,Marketing Services,Supplier_004,227030.27,True,13.9
+444,India,Marketing Services,Supplier_003,228350.82,True,19.8
+445,Poland,Packaging,Supplier_026,197096.18,False,0.0
+446,Brazil,MRO,Supplier_019,219247.42,True,13.8
+447,Germany,Logistics,Supplier_019,113860.1,False,0.0
+448,India,Raw Materials,Supplier_009,212839.4,False,0.0
+449,Poland,MRO,Supplier_008,83005.68,False,0.0
+450,Brazil,Logistics,Supplier_012,4014.01,False,0.0
+451,USA,Facility Services,Supplier_013,44285.98,False,0.0
+452,China,MRO,Supplier_028,129062.52,True,15.7
+453,Poland,IT Hardware,Supplier_031,81238.62,False,0.0
+454,USA,Raw Materials,Supplier_016,111960.51,False,0.0
+455,USA,Logistics,Supplier_038,180859.19,True,15.4
+456,Brazil,IT Hardware,Supplier_004,167112.64,False,0.0
+457,Poland,Raw Materials,Supplier_033,230814.95,False,0.0
+458,Spain,Logistics,Supplier_008,159858.48,False,0.0
+459,USA,Facility Services,Supplier_015,55172.59,True,5.9
+460,Brazil,Facility Services,Supplier_024,104253.48,False,0.0
+461,China,MRO,Supplier_035,200597.75,False,0.0
+462,Spain,IT Hardware,Supplier_039,218347.2,True,11.5
+463,Brazil,Logistics,Supplier_005,229352.55,True,18.7
+464,India,IT Hardware,Supplier_037,134396.71,True,19.2
+465,China,Packaging,Supplier_014,179371.03,False,0.0
+466,India,Raw Materials,Supplier_004,113631.36,False,0.0
+467,China,Facility Services,Supplier_004,139919.9,False,0.0
+468,USA,Marketing Services,Supplier_002,99289.2,False,0.0
+469,Brazil,IT Hardware,Supplier_038,18720.87,False,0.0
+470,Brazil,Packaging,Supplier_035,248533.85,False,0.0
+471,Germany,Raw Materials,Supplier_003,72129.13,True,5.6
+472,Brazil,Marketing Services,Supplier_027,93928.0,False,0.0
+473,China,MRO,Supplier_025,94223.56,False,0.0
+474,Brazil,MRO,Supplier_035,33680.96,False,0.0
+475,Germany,IT Hardware,Supplier_035,98568.13,True,21.6
+476,Spain,Packaging,Supplier_002,244633.43,False,0.0
+477,Brazil,Facility Services,Supplier_028,133217.44,False,0.0
+478,Poland,Raw Materials,Supplier_023,39202.78,False,0.0
+479,Brazil,MRO,Supplier_008,8538.22,False,0.0
+480,India,MRO,Supplier_002,60546.24,True,14.3
+481,China,Facility Services,Supplier_004,61561.17,True,11.3
+482,India,IT Hardware,Supplier_004,35463.83,False,0.0
+483,Poland,MRO,Supplier_037,80066.47,False,0.0
+484,Brazil,MRO,Supplier_021,59607.56,False,0.0
+485,Brazil,Facility Services,Supplier_015,103683.27,False,0.0
+486,India,Facility Services,Supplier_012,156685.29,False,0.0
+487,China,Packaging,Supplier_023,235425.81,False,0.0
+488,Spain,Facility Services,Supplier_021,174228.95,False,0.0
+489,USA,Raw Materials,Supplier_012,188726.82,False,0.0
+490,Spain,IT Hardware,Supplier_020,214456.54,True,11.8
+491,Germany,Facility Services,Supplier_027,241962.65,False,0.0
+492,Poland,Raw Materials,Supplier_016,64121.41,False,0.0
+493,Germany,Raw Materials,Supplier_024,23569.77,False,0.0
+494,Poland,Packaging,Supplier_018,94603.41,False,0.0
+495,Germany,MRO,Supplier_005,47446.74,False,0.0
+496,Brazil,Marketing Services,Supplier_036,54645.62,False,0.0
+497,USA,Logistics,Supplier_001,53346.04,False,0.0
+498,Brazil,Packaging,Supplier_031,228653.1,False,0.0
+499,Brazil,IT Hardware,Supplier_026,228824.05,False,0.0
+500,Spain,Logistics,Supplier_025,116829.49,False,0.0
+501,USA,Logistics,Supplier_024,128447.73,False,0.0
+502,Germany,MRO,Supplier_031,190526.43,False,0.0
+503,Poland,Logistics,Supplier_021,103775.58,False,0.0
+504,Poland,Marketing Services,Supplier_010,4546.87,False,0.0
+505,India,Facility Services,Supplier_027,74150.48,False,0.0
+506,Poland,Raw Materials,Supplier_037,208424.0,False,0.0
+507,Brazil,Marketing Services,Supplier_022,64703.03,False,0.0
+508,Brazil,Marketing Services,Supplier_032,115476.84,False,0.0
+509,USA,IT Hardware,Supplier_009,180218.23,False,0.0
+510,India,Marketing Services,Supplier_004,131224.13,False,0.0
+511,Germany,MRO,Supplier_004,191202.54,False,0.0
+512,Spain,Marketing Services,Supplier_015,17458.0,True,7.2
+513,China,Logistics,Supplier_004,154649.89,False,0.0
+514,India,Raw Materials,Supplier_032,4425.08,False,0.0
+515,China,Packaging,Supplier_002,132589.7,False,0.0
+516,USA,Packaging,Supplier_033,203382.73,False,0.0
+517,Spain,IT Hardware,Supplier_007,229553.19,False,0.0
+518,Poland,IT Hardware,Supplier_040,131850.77,False,0.0
+519,USA,MRO,Supplier_026,20215.3,False,0.0
+520,China,Facility Services,Supplier_016,247563.14,False,0.0
+521,Brazil,MRO,Supplier_006,163607.06,False,0.0
+522,Spain,Packaging,Supplier_006,101616.94,False,0.0
+523,China,Packaging,Supplier_001,175859.86,True,19.1
+524,Brazil,MRO,Supplier_022,141681.23,False,0.0
+525,Germany,Facility Services,Supplier_003,57826.74,False,0.0
+526,Brazil,Facility Services,Supplier_031,68138.22,False,0.0
+527,Brazil,Logistics,Supplier_035,141095.71,True,20.6
+528,USA,Packaging,Supplier_014,146965.51,False,0.0
+529,Brazil,MRO,Supplier_026,232254.3,False,0.0
+530,India,IT Hardware,Supplier_037,208745.31,False,0.0
+531,India,Logistics,Supplier_025,189024.51,True,21.8
+532,Brazil,Packaging,Supplier_033,186491.41,False,0.0
+533,Germany,Raw Materials,Supplier_015,209749.33,False,0.0
+534,Spain,Facility Services,Supplier_039,99477.41,False,0.0
+535,Germany,Marketing Services,Supplier_018,195995.26,False,0.0
+536,Poland,Logistics,Supplier_036,235315.14,False,0.0
+537,Brazil,Facility Services,Supplier_025,21880.68,False,0.0
+538,Spain,IT Hardware,Supplier_005,20968.48,True,16.5
+539,Brazil,IT Hardware,Supplier_025,79511.22,True,3.1
+540,USA,Raw Materials,Supplier_024,190455.95,True,4.7
+541,China,Raw Materials,Supplier_036,138907.63,False,0.0
+542,Germany,Packaging,Supplier_023,138777.84,False,0.0
+543,Spain,Logistics,Supplier_025,3578.98,False,0.0
+544,Spain,Packaging,Supplier_036,226349.29,False,0.0
+545,India,Facility Services,Supplier_011,171486.34,True,8.1
+546,USA,Raw Materials,Supplier_010,16285.15,False,0.0
+547,China,Logistics,Supplier_031,195775.32,False,0.0
+548,Poland,Marketing Services,Supplier_032,148654.7,False,0.0
+549,Germany,IT Hardware,Supplier_020,2188.46,False,0.0
+550,Spain,Facility Services,Supplier_025,201117.08,False,0.0
+551,USA,Raw Materials,Supplier_039,34463.06,False,0.0
+552,Brazil,IT Hardware,Supplier_031,78888.73,False,0.0
+553,USA,Logistics,Supplier_032,241956.89,False,0.0
+554,USA,Raw Materials,Supplier_018,204215.38,False,0.0
+555,Germany,Facility Services,Supplier_013,148260.65,False,0.0
+556,Brazil,MRO,Supplier_036,7215.57,False,0.0
+557,Brazil,IT Hardware,Supplier_029,199522.54,False,0.0
+558,Germany,MRO,Supplier_027,168407.92,True,8.8
+559,USA,Marketing Services,Supplier_010,178951.48,False,0.0
+560,Germany,Raw Materials,Supplier_039,120069.06,False,0.0
+561,India,MRO,Supplier_027,136139.48,False,0.0
+562,USA,Marketing Services,Supplier_035,148658.08,False,0.0
+563,Germany,MRO,Supplier_016,164571.61,False,0.0
+564,Brazil,Facility Services,Supplier_003,141023.46,False,0.0
+565,Brazil,Raw Materials,Supplier_022,241446.34,False,0.0
+566,Germany,Packaging,Supplier_017,55889.27,False,0.0
+567,India,Facility Services,Supplier_037,55647.42,False,0.0
+568,China,MRO,Supplier_038,172764.11,True,22.0
+569,China,Packaging,Supplier_019,104285.87,False,0.0
+570,Germany,MRO,Supplier_010,87408.0,False,0.0
+571,Spain,IT Hardware,Supplier_034,120990.04,False,0.0
+572,China,Marketing Services,Supplier_029,80067.91,False,0.0
+573,Spain,Marketing Services,Supplier_008,6134.99,False,0.0
+574,Germany,Marketing Services,Supplier_011,232515.65,False,0.0
+575,India,IT Hardware,Supplier_036,40453.86,False,0.0
+576,China,IT Hardware,Supplier_026,157625.2,False,0.0
+577,Brazil,Raw Materials,Supplier_026,7783.47,False,0.0
+578,Poland,Raw Materials,Supplier_038,107673.43,True,7.1
+579,USA,MRO,Supplier_005,144548.3,False,0.0
+580,India,IT Hardware,Supplier_024,81833.24,False,0.0
+581,USA,Marketing Services,Supplier_032,132164.9,False,0.0
+582,India,Raw Materials,Supplier_040,98439.73,True,9.7
+583,China,Facility Services,Supplier_012,203527.69,False,0.0
+584,USA,Facility Services,Supplier_038,21645.62,True,5.2
+585,USA,Packaging,Supplier_012,93639.86,True,10.4
+586,India,IT Hardware,Supplier_037,96235.64,False,0.0
+587,Brazil,Facility Services,Supplier_012,138950.69,False,0.0
+588,Poland,IT Hardware,Supplier_021,210575.31,False,0.0
+589,Spain,Logistics,Supplier_001,121409.93,False,0.0
+590,China,Facility Services,Supplier_033,163440.91,False,0.0
+591,China,Raw Materials,Supplier_029,122430.53,True,3.6
+592,Spain,IT Hardware,Supplier_019,8657.42,False,0.0
+593,USA,IT Hardware,Supplier_030,141629.79,False,0.0
+594,China,Facility Services,Supplier_033,28746.14,True,17.7
+595,Spain,Logistics,Supplier_035,205741.43,True,16.7
+596,India,IT Hardware,Supplier_028,26052.9,False,0.0
+597,Spain,IT Hardware,Supplier_020,218765.06,True,8.0
+598,Spain,MRO,Supplier_006,110047.94,False,0.0
+599,Spain,MRO,Supplier_016,52864.6,False,0.0
+600,Brazil,Logistics,Supplier_040,158376.27,True,5.6
+601,Poland,MRO,Supplier_014,201457.4,False,0.0
+602,India,Logistics,Supplier_039,134922.75,False,0.0
+603,Brazil,Logistics,Supplier_019,143397.53,False,0.0
+604,India,Marketing Services,Supplier_007,34329.43,False,0.0
+605,China,Packaging,Supplier_018,216828.37,True,19.5
+606,Poland,IT Hardware,Supplier_021,207206.21,False,0.0
+607,Brazil,Raw Materials,Supplier_032,35971.82,False,0.0
+608,Brazil,Raw Materials,Supplier_025,113271.93,False,0.0
+609,Spain,Packaging,Supplier_026,129145.56,False,0.0
+610,USA,Raw Materials,Supplier_032,82158.68,True,17.7
+611,Brazil,Packaging,Supplier_030,158892.72,False,0.0
+612,Spain,Packaging,Supplier_035,99730.11,False,0.0
+613,Spain,IT Hardware,Supplier_032,67499.94,False,0.0
+614,USA,Facility Services,Supplier_037,33083.27,False,0.0
+615,Spain,Logistics,Supplier_004,11962.76,False,0.0
+616,Spain,Raw Materials,Supplier_002,31497.18,False,0.0
+617,China,Raw Materials,Supplier_001,247963.64,False,0.0
+618,Brazil,IT Hardware,Supplier_020,40164.88,False,0.0
+619,USA,Packaging,Supplier_024,62972.12,False,0.0
+620,Brazil,IT Hardware,Supplier_004,99387.22,False,0.0
+621,Brazil,MRO,Supplier_015,107593.12,True,4.8
+622,Poland,Raw Materials,Supplier_005,33608.6,False,0.0
+623,Brazil,Raw Materials,Supplier_001,2511.61,False,0.0
+624,Germany,MRO,Supplier_028,173660.73,False,0.0
+625,Poland,Raw Materials,Supplier_006,182825.46,True,9.0
+626,USA,IT Hardware,Supplier_025,193478.39,False,0.0
+627,Poland,Marketing Services,Supplier_010,17568.7,False,0.0
+628,India,Marketing Services,Supplier_011,110304.81,False,0.0
+629,Brazil,Marketing Services,Supplier_010,230013.58,False,0.0
+630,China,MRO,Supplier_014,22128.66,True,17.3
+631,India,Marketing Services,Supplier_025,88208.14,False,0.0
+632,Spain,IT Hardware,Supplier_016,69603.43,True,13.5
+633,India,Marketing Services,Supplier_039,71587.74,False,0.0
+634,Germany,MRO,Supplier_020,51758.71,False,0.0
+635,Poland,Marketing Services,Supplier_026,74237.74,True,20.1
+636,Poland,Raw Materials,Supplier_025,28629.54,False,0.0
+637,India,Packaging,Supplier_034,222236.77,True,9.9
+638,USA,IT Hardware,Supplier_025,215273.09,False,0.0
+639,USA,Facility Services,Supplier_012,190800.12,False,0.0
+640,Spain,Packaging,Supplier_002,147047.19,True,7.1
+641,Germany,MRO,Supplier_026,126899.35,False,0.0
+642,India,MRO,Supplier_027,106182.02,False,0.0
+643,Brazil,Facility Services,Supplier_035,154203.74,False,0.0
+644,USA,Packaging,Supplier_033,230270.75,False,0.0
+645,Poland,Facility Services,Supplier_021,97987.51,False,0.0
+646,Spain,Marketing Services,Supplier_005,77887.29,False,0.0
+647,Spain,IT Hardware,Supplier_004,61497.7,False,0.0
+648,Germany,Raw Materials,Supplier_040,152403.68,False,0.0
+649,Brazil,Marketing Services,Supplier_012,30301.03,False,0.0
+650,Brazil,Packaging,Supplier_011,124355.03,False,0.0
+651,India,MRO,Supplier_017,42157.26,True,17.8
+652,USA,Marketing Services,Supplier_008,192971.86,True,18.3
+653,USA,Facility Services,Supplier_005,66105.94,False,0.0
+654,Brazil,Packaging,Supplier_032,114071.85,False,0.0
+655,China,MRO,Supplier_037,42136.91,True,17.7
+656,India,Marketing Services,Supplier_008,57486.9,False,0.0
+657,Germany,MRO,Supplier_001,61515.59,False,0.0
+658,China,IT Hardware,Supplier_012,232824.44,False,0.0
+659,India,MRO,Supplier_027,56516.57,False,0.0
+660,Brazil,Logistics,Supplier_018,206586.25,False,0.0
+661,Germany,Facility Services,Supplier_004,45246.42,False,0.0
+662,Germany,Raw Materials,Supplier_005,219309.31,False,0.0
+663,Spain,MRO,Supplier_020,82161.58,False,0.0
+664,Germany,Logistics,Supplier_013,73252.98,False,0.0
+665,Brazil,Facility Services,Supplier_016,116249.71,False,0.0
+666,China,MRO,Supplier_013,183249.6,False,0.0
+667,Spain,IT Hardware,Supplier_010,2091.28,False,0.0
+668,Poland,Facility Services,Supplier_023,159167.49,False,0.0
+669,Germany,Logistics,Supplier_001,189852.82,False,0.0
+670,Brazil,Marketing Services,Supplier_020,26435.28,False,0.0
+671,Poland,Raw Materials,Supplier_032,240315.67,False,0.0
+672,Poland,Marketing Services,Supplier_018,23710.15,False,0.0
+673,Spain,Facility Services,Supplier_027,175361.3,False,0.0
+674,Brazil,Packaging,Supplier_038,24346.46,True,18.6
+675,Germany,Facility Services,Supplier_037,16039.57,False,0.0
+676,Poland,IT Hardware,Supplier_019,65617.24,False,0.0
+677,Spain,Raw Materials,Supplier_021,79855.4,False,0.0
+678,Germany,IT Hardware,Supplier_009,195094.28,False,0.0
+679,Poland,Packaging,Supplier_011,112666.9,False,0.0
+680,Germany,Facility Services,Supplier_023,241176.36,False,0.0
+681,USA,Raw Materials,Supplier_017,213194.31,True,18.3
+682,USA,MRO,Supplier_039,10562.29,False,0.0
+683,USA,IT Hardware,Supplier_006,177933.77,False,0.0
+684,China,Facility Services,Supplier_004,169457.25,False,0.0
+685,Poland,Packaging,Supplier_026,213723.03,False,0.0
+686,India,IT Hardware,Supplier_007,115779.79,False,0.0
+687,Poland,Packaging,Supplier_001,15886.46,False,0.0
+688,Poland,IT Hardware,Supplier_013,206006.52,False,0.0
+689,Brazil,Marketing Services,Supplier_006,145789.79,False,0.0
+690,Spain,Packaging,Supplier_002,249291.78,False,0.0
+691,Brazil,Raw Materials,Supplier_009,23448.67,False,0.0
+692,Spain,Logistics,Supplier_008,11152.73,False,0.0
+693,Poland,Facility Services,Supplier_028,205510.51,False,0.0
+694,Germany,Raw Materials,Supplier_028,43615.4,False,0.0
+695,Poland,Logistics,Supplier_018,111779.85,True,14.7
+696,India,IT Hardware,Supplier_019,124973.46,False,0.0
+697,China,Packaging,Supplier_006,70304.11,True,6.8
+698,Spain,Facility Services,Supplier_016,157873.22,False,0.0
+699,Spain,Packaging,Supplier_025,195587.98,False,0.0
+700,India,MRO,Supplier_032,86336.51,False,0.0
+701,USA,Raw Materials,Supplier_018,45364.06,False,0.0
+702,Poland,Packaging,Supplier_018,15118.51,False,0.0
+703,India,Logistics,Supplier_038,249901.63,False,0.0
+704,Germany,IT Hardware,Supplier_016,66998.49,False,0.0
+705,Brazil,Packaging,Supplier_015,144135.18,False,0.0
+706,China,Logistics,Supplier_012,44437.04,False,0.0
+707,Spain,Marketing Services,Supplier_023,228538.01,True,16.3
+708,India,Facility Services,Supplier_010,140995.67,False,0.0
+709,Spain,Raw Materials,Supplier_035,77608.74,False,0.0
+710,Germany,Packaging,Supplier_015,150614.87,True,12.1
+711,USA,Facility Services,Supplier_013,201708.13,False,0.0
+712,Poland,MRO,Supplier_021,15359.21,True,16.4
+713,Poland,MRO,Supplier_008,211696.98,False,0.0
+714,Germany,Logistics,Supplier_026,146711.16,False,0.0
+715,USA,IT Hardware,Supplier_011,183221.83,False,0.0
+716,Brazil,Raw Materials,Supplier_021,43963.57,False,0.0
+717,Brazil,Facility Services,Supplier_023,56197.68,False,0.0
+718,Poland,Raw Materials,Supplier_020,183631.75,False,0.0
+719,Poland,Marketing Services,Supplier_001,237222.63,False,0.0
+720,China,MRO,Supplier_037,8579.49,False,0.0
+721,Spain,Facility Services,Supplier_015,160091.87,True,12.4
+722,USA,Marketing Services,Supplier_005,59879.98,False,0.0
+723,Poland,Marketing Services,Supplier_006,205504.62,False,0.0
+724,Brazil,Logistics,Supplier_029,3343.21,False,0.0
+725,Brazil,Packaging,Supplier_023,64536.16,True,3.0
+726,China,Raw Materials,Supplier_027,242290.91,False,0.0
+727,China,Raw Materials,Supplier_023,136732.98,True,12.1
+728,Spain,Facility Services,Supplier_015,41082.8,True,19.1
+729,USA,Packaging,Supplier_021,65651.36,True,9.5
+730,China,IT Hardware,Supplier_005,136988.04,False,0.0
+731,Germany,Logistics,Supplier_039,246326.39,False,0.0
+732,Brazil,Packaging,Supplier_028,235639.34,True,19.9
+733,Poland,Packaging,Supplier_007,83108.1,False,0.0
+734,China,Marketing Services,Supplier_036,180648.51,False,0.0
+735,USA,Marketing Services,Supplier_019,74701.46,True,10.5
+736,India,MRO,Supplier_032,38820.69,False,0.0
+737,China,Packaging,Supplier_019,206062.38,False,0.0
+738,China,IT Hardware,Supplier_007,6921.06,True,8.5
+739,Germany,Raw Materials,Supplier_008,77434.17,False,0.0
+740,China,Marketing Services,Supplier_017,23238.65,False,0.0
+741,Poland,Logistics,Supplier_025,92665.72,False,0.0
+742,USA,Raw Materials,Supplier_030,66218.5,False,0.0
+743,India,Packaging,Supplier_010,188182.67,False,0.0
+744,Germany,Marketing Services,Supplier_023,202140.95,False,0.0
+745,Spain,Facility Services,Supplier_015,138623.68,False,0.0
+746,Spain,Facility Services,Supplier_027,241424.11,False,0.0
+747,China,Facility Services,Supplier_016,119327.44,True,20.2
+748,Brazil,Packaging,Supplier_033,143019.37,False,0.0
+749,India,Marketing Services,Supplier_040,37288.19,False,0.0
+750,China,IT Hardware,Supplier_011,243055.14,False,0.0
+751,Poland,Packaging,Supplier_028,20052.95,False,0.0
+752,Poland,MRO,Supplier_010,208609.98,False,0.0
+753,Brazil,MRO,Supplier_005,22213.35,False,0.0
+754,India,Logistics,Supplier_018,130162.2,False,0.0
+755,Germany,MRO,Supplier_040,147100.23,False,0.0
+756,Germany,Raw Materials,Supplier_010,37475.84,False,0.0
+757,Spain,Packaging,Supplier_007,140889.6,True,8.4
+758,India,Logistics,Supplier_027,66402.09,False,0.0
+759,India,Facility Services,Supplier_031,9847.68,False,0.0
+760,Poland,Facility Services,Supplier_039,170362.81,False,0.0
+761,China,Logistics,Supplier_016,12798.1,False,0.0
+762,USA,Logistics,Supplier_002,84797.59,False,0.0
+763,USA,Logistics,Supplier_032,214629.58,False,0.0
+764,Spain,IT Hardware,Supplier_009,75469.87,False,0.0
+765,Spain,MRO,Supplier_021,67720.29,False,0.0
+766,Brazil,Packaging,Supplier_013,110708.29,False,0.0
+767,China,Marketing Services,Supplier_032,189993.58,False,0.0
+768,Spain,Packaging,Supplier_033,197976.85,True,16.5
+769,China,IT Hardware,Supplier_034,219893.48,True,6.7
+770,Spain,IT Hardware,Supplier_004,62747.82,False,0.0
+771,USA,Marketing Services,Supplier_013,68857.39,False,0.0
+772,India,Raw Materials,Supplier_008,170453.0,False,0.0
+773,China,Facility Services,Supplier_029,44807.13,False,0.0
+774,India,Facility Services,Supplier_023,86390.13,False,0.0
+775,USA,Marketing Services,Supplier_006,71624.81,False,0.0
+776,Poland,MRO,Supplier_037,195067.62,False,0.0
+777,Poland,Marketing Services,Supplier_015,169584.96,False,0.0
+778,China,Facility Services,Supplier_002,216225.17,False,0.0
+779,Brazil,Packaging,Supplier_031,227923.1,False,0.0
+780,India,MRO,Supplier_001,56330.62,False,0.0
+781,USA,Marketing Services,Supplier_018,106239.8,False,0.0
+782,USA,Raw Materials,Supplier_017,54943.16,False,0.0
+783,India,MRO,Supplier_040,99589.56,True,12.7
+784,Brazil,MRO,Supplier_024,140583.55,False,0.0
+785,USA,Logistics,Supplier_007,120693.74,False,0.0
+786,USA,Marketing Services,Supplier_021,215442.15,False,0.0
+787,Brazil,Marketing Services,Supplier_020,47495.84,False,0.0
+788,Poland,Packaging,Supplier_039,101322.56,False,0.0
+789,Poland,Marketing Services,Supplier_002,164022.44,False,0.0
+790,USA,Raw Materials,Supplier_026,97374.59,True,16.5
+791,India,MRO,Supplier_013,86120.18,False,0.0
+792,Brazil,Facility Services,Supplier_031,226678.36,False,0.0
+793,India,Logistics,Supplier_011,210239.35,False,0.0
+794,Poland,Logistics,Supplier_007,117959.83,False,0.0
+795,Brazil,MRO,Supplier_036,190848.1,False,0.0
+796,Brazil,Logistics,Supplier_006,55952.25,False,0.0
+797,Spain,Logistics,Supplier_027,197128.56,False,0.0
+798,USA,Facility Services,Supplier_019,116208.28,True,4.0
+799,Brazil,Facility Services,Supplier_038,236103.1,True,19.9
+800,India,Packaging,Supplier_025,132694.71,False,0.0
+801,Spain,MRO,Supplier_010,34772.63,False,0.0
+802,China,Facility Services,Supplier_030,36234.43,False,0.0
+803,Poland,MRO,Supplier_006,122151.42,False,0.0
+804,Poland,Logistics,Supplier_004,1676.02,False,0.0
+805,Spain,MRO,Supplier_011,144281.59,True,17.9
+806,Spain,Packaging,Supplier_009,153812.69,False,0.0
+807,China,Raw Materials,Supplier_031,96137.45,True,6.8
+808,USA,Packaging,Supplier_021,189333.51,False,0.0
+809,Germany,Marketing Services,Supplier_001,156858.39,False,0.0
+810,Brazil,Logistics,Supplier_020,32668.23,False,0.0
+811,India,Logistics,Supplier_011,16789.11,True,21.0
+812,China,Marketing Services,Supplier_034,149294.29,False,0.0
+813,Brazil,IT Hardware,Supplier_022,249036.66,False,0.0
+814,Spain,IT Hardware,Supplier_011,237047.05,False,0.0
+815,China,Packaging,Supplier_015,56468.18,False,0.0
+816,Poland,Marketing Services,Supplier_002,147628.36,True,10.0
+817,Brazil,MRO,Supplier_003,94110.51,False,0.0
+818,Spain,Facility Services,Supplier_040,12622.45,False,0.0
+819,Brazil,Packaging,Supplier_002,12534.65,True,11.4
+820,Germany,Facility Services,Supplier_017,118861.89,True,16.2
+821,Brazil,Packaging,Supplier_020,105507.43,True,12.9
+822,India,Facility Services,Supplier_009,104997.03,False,0.0
+823,India,Marketing Services,Supplier_040,29874.77,True,5.0
+824,Poland,Facility Services,Supplier_013,194600.75,False,0.0
+825,Poland,Logistics,Supplier_027,74190.12,True,12.4
+826,Poland,Marketing Services,Supplier_031,82985.6,True,15.8
+827,Germany,MRO,Supplier_037,167420.97,True,4.7
+828,India,Packaging,Supplier_007,226242.46,False,0.0
+829,China,Logistics,Supplier_017,116337.2,True,6.3
+830,Germany,MRO,Supplier_019,90373.56,False,0.0
+831,China,Marketing Services,Supplier_008,24202.12,False,0.0
+832,Germany,Packaging,Supplier_009,166007.08,True,9.8
+833,China,Facility Services,Supplier_018,219679.65,True,18.5
+834,Poland,Packaging,Supplier_026,100362.43,False,0.0
+835,Spain,Raw Materials,Supplier_031,200074.82,False,0.0
+836,Spain,IT Hardware,Supplier_008,33561.64,False,0.0
+837,Spain,IT Hardware,Supplier_007,104298.92,False,0.0
+838,Spain,Facility Services,Supplier_029,45724.51,False,0.0
+839,USA,Facility Services,Supplier_002,215712.66,False,0.0
+840,Brazil,IT Hardware,Supplier_031,230139.3,True,10.8
+841,Germany,Packaging,Supplier_017,163915.91,True,19.5
+842,India,MRO,Supplier_037,181081.5,False,0.0
+843,Brazil,MRO,Supplier_022,130015.37,False,0.0
+844,India,Packaging,Supplier_028,165597.46,False,0.0
+845,USA,Marketing Services,Supplier_025,37589.29,False,0.0
+846,India,Packaging,Supplier_001,161027.98,True,19.1
+847,Spain,Raw Materials,Supplier_011,19178.88,False,0.0
+848,Poland,Logistics,Supplier_018,13062.5,False,0.0
+849,Brazil,Raw Materials,Supplier_026,204367.27,True,11.4
+850,India,Raw Materials,Supplier_006,214219.01,False,0.0
+851,Germany,Raw Materials,Supplier_002,26109.51,False,0.0
+852,India,Facility Services,Supplier_001,206564.24,False,0.0
+853,India,Marketing Services,Supplier_020,222582.67,False,0.0
+854,Brazil,Marketing Services,Supplier_030,237613.6,False,0.0
+855,Germany,MRO,Supplier_015,211157.2,False,0.0
+856,Spain,Facility Services,Supplier_039,118546.85,False,0.0
+857,Brazil,Raw Materials,Supplier_008,24810.54,False,0.0
+858,Germany,Logistics,Supplier_023,207556.03,False,0.0
+859,USA,Facility Services,Supplier_034,93785.64,True,20.0
+860,China,IT Hardware,Supplier_027,27186.9,False,0.0
+861,Poland,Packaging,Supplier_026,54289.58,False,0.0
+862,Poland,Marketing Services,Supplier_022,27387.55,False,0.0
+863,Brazil,MRO,Supplier_038,31243.19,False,0.0
+864,China,Marketing Services,Supplier_038,239069.49,True,12.5
+865,India,Marketing Services,Supplier_004,138529.97,False,0.0
+866,India,Raw Materials,Supplier_033,195379.83,False,0.0
+867,Brazil,Facility Services,Supplier_012,182758.42,True,10.4
+868,India,Facility Services,Supplier_021,126275.47,False,0.0
+869,India,Marketing Services,Supplier_016,68762.17,False,0.0
+870,USA,Raw Materials,Supplier_009,34975.91,False,0.0
+871,Brazil,Facility Services,Supplier_020,210847.07,False,0.0
+872,USA,Marketing Services,Supplier_036,158329.53,False,0.0
+873,India,Marketing Services,Supplier_019,171809.52,False,0.0
+874,Poland,Marketing Services,Supplier_012,126221.41,False,0.0
+875,USA,Marketing Services,Supplier_008,190313.37,False,0.0
+876,India,Facility Services,Supplier_027,168723.75,False,0.0
+877,India,Logistics,Supplier_028,202172.04,False,0.0
+878,Germany,Raw Materials,Supplier_010,13739.72,True,8.1
+879,Spain,IT Hardware,Supplier_019,171005.89,True,4.2
+880,Spain,Logistics,Supplier_014,188521.69,True,18.5
+881,Germany,Facility Services,Supplier_036,216277.95,False,0.0
+882,India,Raw Materials,Supplier_016,127975.11,False,0.0
+883,Brazil,Logistics,Supplier_004,231657.96,False,0.0
+884,Spain,Marketing Services,Supplier_021,241475.39,True,17.1
+885,Poland,Facility Services,Supplier_029,207580.88,False,0.0
+886,Brazil,Marketing Services,Supplier_024,188899.37,False,0.0
+887,India,IT Hardware,Supplier_013,73897.34,True,16.0
+888,Poland,IT Hardware,Supplier_033,30278.78,True,8.3
+889,USA,IT Hardware,Supplier_011,146204.52,False,0.0
+890,USA,Raw Materials,Supplier_010,10465.18,False,0.0
+891,India,Packaging,Supplier_040,210863.43,False,0.0
+892,Spain,Facility Services,Supplier_036,89842.35,False,0.0
+893,USA,Facility Services,Supplier_015,239268.44,False,0.0
+894,Spain,Facility Services,Supplier_011,104274.85,False,0.0
+895,Germany,Logistics,Supplier_015,220907.49,False,0.0
+896,USA,Logistics,Supplier_019,55002.1,False,0.0
+897,India,Raw Materials,Supplier_036,206010.26,False,0.0
+898,Germany,Packaging,Supplier_023,111693.98,False,0.0
+899,India,Facility Services,Supplier_016,239744.76,False,0.0
+900,USA,Raw Materials,Supplier_008,96776.05,False,0.0
+901,USA,Packaging,Supplier_034,205616.21,False,0.0
+902,Spain,Facility Services,Supplier_029,121957.77,False,0.0
+903,Brazil,IT Hardware,Supplier_021,128716.73,False,0.0
+904,Poland,MRO,Supplier_035,133534.85,False,0.0
+905,Poland,Marketing Services,Supplier_014,216305.24,False,0.0
+906,Germany,IT Hardware,Supplier_035,207272.79,False,0.0
+907,Brazil,MRO,Supplier_028,161817.01,False,0.0
+908,Brazil,Marketing Services,Supplier_010,6426.36,False,0.0
+909,Germany,Packaging,Supplier_005,14039.88,False,0.0
+910,India,Packaging,Supplier_037,205494.02,False,0.0
+911,China,Raw Materials,Supplier_029,157739.21,False,0.0
+912,Germany,Raw Materials,Supplier_008,133941.18,False,0.0
+913,India,Packaging,Supplier_038,11856.46,False,0.0
+914,USA,Facility Services,Supplier_007,72814.23,False,0.0
+915,India,Packaging,Supplier_019,191435.92,False,0.0
+916,China,MRO,Supplier_002,118759.93,False,0.0
+917,Poland,Marketing Services,Supplier_026,199294.22,False,0.0
+918,USA,Marketing Services,Supplier_010,74865.1,False,0.0
+919,Spain,MRO,Supplier_024,239369.22,True,19.6
+920,Poland,Packaging,Supplier_003,1754.94,False,0.0
+921,India,Facility Services,Supplier_006,76520.44,False,0.0
+922,Brazil,Logistics,Supplier_014,103457.3,False,0.0
+923,India,IT Hardware,Supplier_011,46406.18,False,0.0
+924,USA,IT Hardware,Supplier_008,45748.82,False,0.0
+925,Spain,Packaging,Supplier_036,115585.67,False,0.0
+926,USA,Marketing Services,Supplier_005,63046.56,False,0.0
+927,India,Raw Materials,Supplier_022,89606.02,False,0.0
+928,Poland,Packaging,Supplier_019,155069.19,False,0.0
+929,USA,Raw Materials,Supplier_029,82422.35,False,0.0
+930,Brazil,Facility Services,Supplier_010,141605.23,False,0.0
+931,USA,Raw Materials,Supplier_011,1705.55,False,0.0
+932,Poland,Marketing Services,Supplier_028,69531.62,False,0.0
+933,Brazil,Marketing Services,Supplier_022,219532.51,False,0.0
+934,USA,MRO,Supplier_020,121999.36,True,15.3
+935,Germany,MRO,Supplier_018,214749.06,True,13.2
+936,USA,Marketing Services,Supplier_005,181992.63,False,0.0
+937,Spain,Facility Services,Supplier_002,203254.28,False,0.0
+938,Spain,Facility Services,Supplier_014,226622.74,False,0.0
+939,India,Facility Services,Supplier_031,163650.08,True,10.5
+940,Spain,Facility Services,Supplier_019,33903.37,False,0.0
+941,Germany,Raw Materials,Supplier_024,125790.73,False,0.0
+942,Spain,MRO,Supplier_040,171198.33,False,0.0
+943,Poland,Raw Materials,Supplier_011,45196.72,False,0.0
+944,Brazil,MRO,Supplier_010,184111.99,False,0.0
+945,USA,Packaging,Supplier_015,190487.36,False,0.0
+946,USA,Logistics,Supplier_015,11180.71,False,0.0
+947,Spain,Logistics,Supplier_025,117683.72,False,0.0
+948,Germany,Packaging,Supplier_021,26254.64,False,0.0
+949,Brazil,MRO,Supplier_018,208800.63,False,0.0
+950,India,Facility Services,Supplier_012,94476.56,False,0.0
+951,India,Marketing Services,Supplier_005,129407.39,False,0.0
+952,Poland,Facility Services,Supplier_026,88548.05,False,0.0
+953,China,MRO,Supplier_031,221849.4,True,19.8
+954,China,IT Hardware,Supplier_015,19733.51,False,0.0
+955,Poland,IT Hardware,Supplier_012,39760.66,False,0.0
+956,Spain,Packaging,Supplier_015,103946.11,False,0.0
+957,Germany,Raw Materials,Supplier_031,120015.78,False,0.0
+958,Brazil,MRO,Supplier_027,6100.29,True,13.9
+959,Poland,IT Hardware,Supplier_033,10278.12,False,0.0
+960,Germany,IT Hardware,Supplier_017,230650.49,False,0.0
+961,China,Facility Services,Supplier_037,159586.87,False,0.0
+962,Brazil,Marketing Services,Supplier_019,236839.84,False,0.0
+963,India,Raw Materials,Supplier_031,43056.41,False,0.0
+964,India,IT Hardware,Supplier_038,205203.07,False,0.0
+965,Brazil,Facility Services,Supplier_017,42346.56,False,0.0
+966,China,Facility Services,Supplier_038,17676.3,False,0.0
+967,Poland,Packaging,Supplier_002,50985.96,False,0.0
+968,India,Marketing Services,Supplier_027,206715.29,False,0.0
+969,Poland,Raw Materials,Supplier_040,150153.54,False,0.0
+970,India,Facility Services,Supplier_008,23750.9,False,0.0
+971,India,Facility Services,Supplier_001,224293.75,False,0.0
+972,Brazil,Raw Materials,Supplier_034,105460.66,False,0.0
+973,Brazil,Facility Services,Supplier_028,57756.82,False,0.0
+974,Spain,MRO,Supplier_025,87954.19,False,0.0
+975,Spain,MRO,Supplier_037,24880.37,True,12.1
+976,Poland,MRO,Supplier_006,71175.03,False,0.0
+977,China,Logistics,Supplier_013,1864.63,False,0.0
+978,Germany,Facility Services,Supplier_034,29898.24,True,15.4
+979,Brazil,MRO,Supplier_021,102506.85,True,11.1
+980,India,Logistics,Supplier_017,213816.74,False,0.0
+981,USA,Facility Services,Supplier_018,247953.77,False,0.0
+982,Poland,Raw Materials,Supplier_036,196055.21,False,0.0
+983,USA,Facility Services,Supplier_036,121198.16,False,0.0
+984,India,Logistics,Supplier_026,184077.72,False,0.0
+985,Brazil,Packaging,Supplier_015,111925.42,False,0.0
+986,Poland,Packaging,Supplier_014,127331.71,False,0.0
+987,Spain,Facility Services,Supplier_040,174415.82,False,0.0
+988,Poland,Raw Materials,Supplier_001,201190.16,False,0.0
+989,China,Facility Services,Supplier_028,22491.1,False,0.0
+990,USA,Packaging,Supplier_039,9919.96,False,0.0
+991,China,Facility Services,Supplier_034,71974.07,False,0.0
+992,Germany,MRO,Supplier_012,160252.68,False,0.0
+993,Poland,MRO,Supplier_034,71858.62,True,14.4
+994,India,Marketing Services,Supplier_015,153989.9,False,0.0
+995,USA,IT Hardware,Supplier_001,243923.65,True,8.2
+996,China,Logistics,Supplier_026,101660.02,False,0.0
+997,Germany,Marketing Services,Supplier_005,229834.77,False,0.0
+998,Brazil,MRO,Supplier_036,228794.74,False,0.0
+999,Spain,Logistics,Supplier_015,151787.67,False,0.0
+1000,China,Facility Services,Supplier_001,65646.32,False,0.0
+1001,Germany,Facility Services,Supplier_005,126040.71,False,0.0
+1002,Germany,MRO,Supplier_033,239198.98,False,0.0
+1003,Spain,MRO,Supplier_037,62910.3,False,0.0
+1004,China,Facility Services,Supplier_031,192606.81,False,0.0
+1005,Spain,Raw Materials,Supplier_030,224182.69,False,0.0
+1006,China,Packaging,Supplier_017,17354.79,False,0.0
+1007,Poland,Marketing Services,Supplier_015,200140.27,False,0.0
+1008,USA,Facility Services,Supplier_035,2925.94,False,0.0
+1009,Poland,Logistics,Supplier_006,100033.19,False,0.0
+1010,USA,Packaging,Supplier_036,232883.36,False,0.0
+1011,USA,IT Hardware,Supplier_037,67634.41,False,0.0
+1012,Brazil,IT Hardware,Supplier_032,184409.51,False,0.0
+1013,Poland,MRO,Supplier_017,52091.27,False,0.0
+1014,Poland,MRO,Supplier_040,89328.83,False,0.0
+1015,Germany,Packaging,Supplier_032,153649.83,False,0.0
+1016,India,Packaging,Supplier_031,93113.54,False,0.0
+1017,India,MRO,Supplier_018,122955.94,False,0.0
+1018,India,Logistics,Supplier_026,55912.15,False,0.0
+1019,Germany,Facility Services,Supplier_028,119840.86,False,0.0
+1020,India,Logistics,Supplier_026,215169.83,False,0.0
+1021,China,Packaging,Supplier_034,115287.61,False,0.0
+1022,Germany,Marketing Services,Supplier_014,95167.29,True,9.9
+1023,Spain,Logistics,Supplier_012,137366.57,False,0.0
+1024,China,Facility Services,Supplier_022,91798.08,False,0.0
+1025,Poland,Raw Materials,Supplier_024,91586.96,False,0.0
+1026,China,IT Hardware,Supplier_037,33219.22,False,0.0
+1027,Poland,MRO,Supplier_007,180343.46,False,0.0
+1028,India,Raw Materials,Supplier_025,49417.77,False,0.0
+1029,Brazil,IT Hardware,Supplier_031,201514.26,True,12.5
+1030,Spain,Marketing Services,Supplier_034,133728.66,False,0.0
+1031,China,Logistics,Supplier_017,140753.54,False,0.0
+1032,China,Packaging,Supplier_011,15479.08,False,0.0
+1033,China,MRO,Supplier_007,112738.78,False,0.0
+1034,USA,Logistics,Supplier_036,139594.13,False,0.0
+1035,USA,Packaging,Supplier_027,30748.75,False,0.0
+1036,India,IT Hardware,Supplier_037,144185.67,False,0.0
+1037,Poland,MRO,Supplier_019,89099.71,False,0.0
+1038,China,MRO,Supplier_029,222463.3,False,0.0
+1039,USA,Raw Materials,Supplier_010,217130.28,False,0.0
+1040,USA,Raw Materials,Supplier_040,143123.57,False,0.0
+1041,Germany,Packaging,Supplier_011,86234.56,False,0.0
+1042,Brazil,Logistics,Supplier_018,151543.55,False,0.0
+1043,China,MRO,Supplier_024,187099.93,False,0.0
+1044,China,Raw Materials,Supplier_011,46379.61,True,16.8
+1045,Brazil,Logistics,Supplier_006,53037.59,False,0.0
+1046,Germany,Packaging,Supplier_031,137334.22,True,10.5
+1047,Spain,Packaging,Supplier_007,65981.84,True,15.4
+1048,China,Logistics,Supplier_015,62225.43,False,0.0
+1049,Brazil,IT Hardware,Supplier_009,131922.21,True,3.7
+1050,USA,MRO,Supplier_021,216128.16,False,0.0
+1051,Spain,Facility Services,Supplier_018,137362.05,True,21.0
+1052,India,IT Hardware,Supplier_038,149597.26,False,0.0
+1053,Brazil,Facility Services,Supplier_028,131103.22,False,0.0
+1054,USA,Logistics,Supplier_031,135147.2,False,0.0
+1055,China,Logistics,Supplier_024,103344.85,True,3.2
+1056,India,MRO,Supplier_009,86299.29,False,0.0
+1057,Germany,Marketing Services,Supplier_032,236765.9,False,0.0
+1058,Germany,MRO,Supplier_028,199592.21,False,0.0
+1059,Spain,Packaging,Supplier_036,93724.15,False,0.0
+1060,India,Raw Materials,Supplier_026,62849.08,False,0.0
+1061,Brazil,Raw Materials,Supplier_025,55537.81,True,14.9
+1062,India,MRO,Supplier_040,201989.95,False,0.0
+1063,USA,Marketing Services,Supplier_035,202297.76,False,0.0
+1064,Spain,Packaging,Supplier_012,34587.7,True,11.7
+1065,China,Logistics,Supplier_040,123253.01,False,0.0
+1066,Poland,Packaging,Supplier_035,6021.66,False,0.0
+1067,USA,Logistics,Supplier_009,178941.39,False,0.0
+1068,Poland,Packaging,Supplier_010,4173.85,False,0.0
+1069,China,Logistics,Supplier_032,249491.88,False,0.0
+1070,Spain,Packaging,Supplier_022,20515.66,False,0.0
+1071,Poland,Packaging,Supplier_018,194025.4,True,11.9
+1072,Poland,MRO,Supplier_017,204404.06,False,0.0
+1073,Germany,MRO,Supplier_016,96507.08,False,0.0
+1074,Poland,Marketing Services,Supplier_003,50195.38,False,0.0
+1075,Germany,Facility Services,Supplier_014,118469.97,False,0.0
+1076,USA,Logistics,Supplier_011,157476.48,True,20.8
+1077,India,Packaging,Supplier_017,120566.78,False,0.0
+1078,USA,Packaging,Supplier_014,243331.88,False,0.0
+1079,China,Logistics,Supplier_001,42256.41,False,0.0
+1080,Germany,Raw Materials,Supplier_016,2728.0,True,17.9
+1081,China,Marketing Services,Supplier_039,39170.49,False,0.0
+1082,Poland,IT Hardware,Supplier_032,23304.69,False,0.0
+1083,Spain,Marketing Services,Supplier_004,15413.9,False,0.0
+1084,Brazil,Facility Services,Supplier_007,31893.95,False,0.0
+1085,India,MRO,Supplier_023,201478.58,False,0.0
+1086,Poland,Packaging,Supplier_025,89862.79,True,20.1
+1087,China,Marketing Services,Supplier_029,139976.69,False,0.0
+1088,China,IT Hardware,Supplier_037,47063.37,False,0.0
+1089,Brazil,Raw Materials,Supplier_018,216981.63,False,0.0
+1090,Spain,Facility Services,Supplier_011,17684.71,True,8.6
+1091,USA,Facility Services,Supplier_024,113792.71,False,0.0
+1092,India,Raw Materials,Supplier_012,220791.63,False,0.0
+1093,USA,MRO,Supplier_040,60077.25,False,0.0
+1094,Brazil,Facility Services,Supplier_025,47872.43,False,0.0
+1095,Spain,Facility Services,Supplier_010,153453.29,False,0.0
+1096,Brazil,Logistics,Supplier_008,24515.95,False,0.0
+1097,Germany,MRO,Supplier_009,45070.38,True,5.0
+1098,Poland,Packaging,Supplier_003,142967.54,False,0.0
+1099,Brazil,Raw Materials,Supplier_034,156180.64,False,0.0
+1100,Germany,Logistics,Supplier_015,151685.43,True,20.7
+1101,Poland,Marketing Services,Supplier_032,232136.73,False,0.0
+1102,China,MRO,Supplier_004,90551.05,False,0.0
+1103,China,MRO,Supplier_024,198665.27,True,14.7
+1104,India,Packaging,Supplier_005,208696.9,True,7.1
+1105,India,Packaging,Supplier_007,181430.4,False,0.0
+1106,Poland,IT Hardware,Supplier_034,164390.69,False,0.0
+1107,Poland,Facility Services,Supplier_036,104088.56,True,15.1
+1108,USA,Marketing Services,Supplier_030,175786.33,False,0.0
+1109,Germany,IT Hardware,Supplier_012,137716.38,False,0.0
+1110,Brazil,IT Hardware,Supplier_035,249609.18,False,0.0
+1111,USA,Logistics,Supplier_036,247870.02,False,0.0
+1112,USA,Raw Materials,Supplier_028,206625.67,False,0.0
+1113,Poland,Facility Services,Supplier_035,53875.07,False,0.0
+1114,Brazil,Logistics,Supplier_024,240432.12,False,0.0
+1115,China,Packaging,Supplier_003,245747.64,False,0.0
+1116,India,IT Hardware,Supplier_020,2138.92,False,0.0
+1117,Poland,MRO,Supplier_021,5914.49,False,0.0
+1118,Brazil,MRO,Supplier_018,229818.46,False,0.0
+1119,India,Facility Services,Supplier_010,24024.64,False,0.0
+1120,Poland,IT Hardware,Supplier_017,92087.18,False,0.0
+1121,Poland,Logistics,Supplier_020,23430.33,False,0.0
+1122,Poland,Marketing Services,Supplier_005,181033.34,False,0.0
+1123,Poland,Raw Materials,Supplier_037,204969.06,True,15.2
+1124,Germany,Marketing Services,Supplier_037,95695.75,False,0.0
+1125,Spain,Logistics,Supplier_023,220008.23,False,0.0
+1126,Spain,Packaging,Supplier_015,187045.82,False,0.0
+1127,Germany,Marketing Services,Supplier_025,14004.92,False,0.0
+1128,USA,Facility Services,Supplier_037,37820.21,False,0.0
+1129,Poland,IT Hardware,Supplier_004,168571.99,False,0.0
+1130,China,MRO,Supplier_039,144026.09,True,11.2
+1131,Spain,Raw Materials,Supplier_010,33481.17,True,13.9
+1132,Germany,Facility Services,Supplier_026,66008.22,False,0.0
+1133,China,MRO,Supplier_009,190627.21,False,0.0
+1134,Poland,Raw Materials,Supplier_026,163235.99,False,0.0
+1135,India,Marketing Services,Supplier_034,61938.34,True,17.8
+1136,USA,Marketing Services,Supplier_037,22853.86,False,0.0
+1137,China,Logistics,Supplier_023,48027.19,False,0.0
+1138,Brazil,Packaging,Supplier_020,42729.19,False,0.0
+1139,Spain,MRO,Supplier_029,155983.95,False,0.0
+1140,Spain,IT Hardware,Supplier_013,171497.13,True,16.8
+1141,Germany,Packaging,Supplier_004,61140.55,False,0.0
+1142,Poland,MRO,Supplier_019,3926.46,False,0.0
+1143,Germany,Logistics,Supplier_029,118061.98,False,0.0
+1144,Brazil,Facility Services,Supplier_014,51348.44,False,0.0
+1145,USA,Facility Services,Supplier_031,155948.98,False,0.0
+1146,Brazil,Marketing Services,Supplier_002,94463.36,False,0.0
+1147,India,Packaging,Supplier_017,42994.75,False,0.0
+1148,Spain,Marketing Services,Supplier_040,68184.72,False,0.0
+1149,Germany,Packaging,Supplier_025,165263.02,False,0.0
+1150,Brazil,Logistics,Supplier_007,5260.04,False,0.0
+1151,Brazil,Raw Materials,Supplier_015,244958.32,False,0.0
+1152,Brazil,Packaging,Supplier_021,121423.21,False,0.0
+1153,Germany,IT Hardware,Supplier_013,125412.38,False,0.0
+1154,Brazil,Packaging,Supplier_003,62224.34,False,0.0
+1155,USA,Raw Materials,Supplier_026,186225.48,True,16.0
+1156,USA,Marketing Services,Supplier_020,59433.09,False,0.0
+1157,India,Logistics,Supplier_004,156635.19,False,0.0
+1158,Spain,Packaging,Supplier_036,237304.55,False,0.0
+1159,USA,Raw Materials,Supplier_009,22404.86,False,0.0
+1160,Brazil,Facility Services,Supplier_015,104624.67,False,0.0
+1161,China,Logistics,Supplier_039,82656.54,False,0.0
+1162,Poland,Marketing Services,Supplier_009,145467.16,False,0.0
+1163,Poland,MRO,Supplier_009,77595.1,False,0.0
+1164,India,IT Hardware,Supplier_028,248923.61,False,0.0
+1165,Poland,Marketing Services,Supplier_037,229319.47,False,0.0
+1166,India,Facility Services,Supplier_008,46441.74,False,0.0
+1167,Poland,Marketing Services,Supplier_002,191476.04,False,0.0
+1168,China,Raw Materials,Supplier_020,111029.62,False,0.0
+1169,Brazil,Marketing Services,Supplier_018,38413.29,False,0.0
+1170,Poland,IT Hardware,Supplier_002,190730.65,False,0.0
+1171,USA,Facility Services,Supplier_037,153284.32,False,0.0
+1172,Poland,Marketing Services,Supplier_002,90135.7,False,0.0
+1173,China,IT Hardware,Supplier_033,211611.49,False,0.0
+1174,Brazil,Logistics,Supplier_012,213106.29,False,0.0
+1175,Poland,IT Hardware,Supplier_013,56955.13,False,0.0
+1176,Germany,Logistics,Supplier_027,56027.28,False,0.0
+1177,Poland,MRO,Supplier_014,17001.01,False,0.0
+1178,China,MRO,Supplier_040,122740.75,False,0.0
+1179,China,IT Hardware,Supplier_028,101514.26,True,17.0
+1180,China,Marketing Services,Supplier_021,98840.6,False,0.0
+1181,India,Facility Services,Supplier_035,131545.02,False,0.0
+1182,Spain,Packaging,Supplier_034,27774.42,False,0.0
+1183,Germany,IT Hardware,Supplier_034,134698.35,False,0.0
+1184,Germany,Facility Services,Supplier_025,129273.61,False,0.0
+1185,Germany,IT Hardware,Supplier_019,110168.69,False,0.0
+1186,Spain,MRO,Supplier_019,115606.12,False,0.0
+1187,India,Packaging,Supplier_034,225967.07,False,0.0
+1188,Brazil,Raw Materials,Supplier_006,180800.37,True,17.8
+1189,Brazil,Facility Services,Supplier_009,98570.15,False,0.0
+1190,Germany,IT Hardware,Supplier_030,147783.71,False,0.0
+1191,Poland,Raw Materials,Supplier_006,62895.53,False,0.0
+1192,Brazil,MRO,Supplier_011,179734.49,True,5.2
+1193,China,Marketing Services,Supplier_024,21783.98,False,0.0
+1194,Brazil,MRO,Supplier_033,153212.1,True,13.5
+1195,Germany,MRO,Supplier_011,228107.07,False,0.0
+1196,Brazil,MRO,Supplier_010,40949.96,True,17.6
+1197,Germany,Raw Materials,Supplier_020,77724.82,False,0.0
+1198,China,Logistics,Supplier_012,29829.72,True,6.9
+1199,India,MRO,Supplier_017,3545.84,False,0.0
+1200,China,Facility Services,Supplier_001,152191.99,False,0.0
+1201,Poland,Facility Services,Supplier_031,113707.75,False,0.0
+1202,India,Facility Services,Supplier_001,61555.94,False,0.0
+1203,India,Marketing Services,Supplier_036,205120.29,False,0.0
+1204,Poland,IT Hardware,Supplier_004,163492.58,True,19.2
+1205,Brazil,Facility Services,Supplier_039,74961.17,False,0.0
+1206,Germany,Packaging,Supplier_027,248436.93,True,8.4
+1207,Brazil,Marketing Services,Supplier_039,143284.51,False,0.0
+1208,China,Marketing Services,Supplier_038,90367.07,True,17.6
+1209,USA,Logistics,Supplier_025,205156.05,False,0.0
+1210,Spain,Facility Services,Supplier_005,73561.76,True,16.2
+1211,USA,Logistics,Supplier_034,103732.6,False,0.0
+1212,Poland,Facility Services,Supplier_004,27770.91,False,0.0
+1213,Brazil,Facility Services,Supplier_006,121173.91,False,0.0
+1214,Spain,Marketing Services,Supplier_019,107049.87,False,0.0
+1215,USA,Facility Services,Supplier_037,248758.57,False,0.0
+1216,Poland,Facility Services,Supplier_037,124351.03,False,0.0
+1217,China,Raw Materials,Supplier_012,220974.09,False,0.0
+1218,USA,IT Hardware,Supplier_001,29992.68,False,0.0
+1219,Spain,Packaging,Supplier_014,199991.31,False,0.0
+1220,China,Packaging,Supplier_022,87737.69,False,0.0
+1221,Poland,Packaging,Supplier_013,172659.26,False,0.0
+1222,Germany,Logistics,Supplier_020,126919.06,False,0.0
+1223,Germany,Packaging,Supplier_022,85669.72,False,0.0
+1224,India,Packaging,Supplier_012,48906.89,False,0.0
+1225,Brazil,Raw Materials,Supplier_031,199414.97,False,0.0
+1226,China,IT Hardware,Supplier_030,223068.55,False,0.0
+1227,USA,Raw Materials,Supplier_027,231983.6,True,12.9
+1228,India,Marketing Services,Supplier_021,139016.71,True,14.0
+1229,USA,MRO,Supplier_023,17020.15,True,19.0
+1230,USA,Raw Materials,Supplier_035,210680.24,False,0.0
+1231,China,IT Hardware,Supplier_039,29652.74,False,0.0
+1232,USA,Marketing Services,Supplier_021,177605.08,False,0.0
+1233,Germany,Raw Materials,Supplier_016,93210.1,False,0.0
+1234,USA,IT Hardware,Supplier_034,75928.42,True,17.9
+1235,Spain,IT Hardware,Supplier_006,111221.64,True,12.2
+1236,India,IT Hardware,Supplier_013,85358.92,False,0.0
+1237,Spain,Facility Services,Supplier_020,193995.54,True,19.6
+1238,Spain,Facility Services,Supplier_009,51694.18,True,10.4
+1239,Spain,Facility Services,Supplier_008,1525.41,False,0.0
+1240,Brazil,MRO,Supplier_039,218032.84,False,0.0
+1241,Germany,Packaging,Supplier_034,191661.96,False,0.0
+1242,Germany,Facility Services,Supplier_020,159893.29,False,0.0
+1243,Poland,IT Hardware,Supplier_019,69524.06,False,0.0
+1244,China,Marketing Services,Supplier_008,68527.22,True,5.2
+1245,India,Facility Services,Supplier_033,26042.64,False,0.0
+1246,India,Logistics,Supplier_018,35818.43,False,0.0
+1247,USA,Facility Services,Supplier_016,43233.11,False,0.0
+1248,USA,Facility Services,Supplier_029,13156.18,True,20.2
+1249,Germany,Packaging,Supplier_025,13923.07,False,0.0
+1250,Poland,Marketing Services,Supplier_039,222873.34,False,0.0
+1251,Brazil,Marketing Services,Supplier_029,154270.68,False,0.0
+1252,Spain,IT Hardware,Supplier_035,20097.13,False,0.0
+1253,Spain,Raw Materials,Supplier_037,33382.92,False,0.0
+1254,Brazil,Raw Materials,Supplier_007,114168.25,False,0.0
+1255,Brazil,MRO,Supplier_030,117901.2,False,0.0
+1256,Poland,MRO,Supplier_040,64884.17,False,0.0
+1257,Poland,Marketing Services,Supplier_022,197300.29,False,0.0
+1258,China,Raw Materials,Supplier_002,16808.62,True,12.1
+1259,Spain,IT Hardware,Supplier_019,192101.41,False,0.0
+1260,Poland,Facility Services,Supplier_007,101718.65,False,0.0
+1261,Germany,Logistics,Supplier_036,162538.13,False,0.0
+1262,India,Raw Materials,Supplier_026,147838.72,False,0.0
+1263,Poland,Facility Services,Supplier_011,243485.99,False,0.0
+1264,USA,IT Hardware,Supplier_038,108071.55,False,0.0
+1265,India,MRO,Supplier_022,136359.46,False,0.0
+1266,Brazil,Marketing Services,Supplier_005,184972.08,False,0.0
+1267,Spain,Raw Materials,Supplier_008,148244.7,False,0.0
+1268,India,Packaging,Supplier_029,44455.41,False,0.0
+1269,Germany,Facility Services,Supplier_007,171534.42,False,0.0
+1270,Spain,Raw Materials,Supplier_021,123826.64,False,0.0
+1271,Germany,IT Hardware,Supplier_009,221871.75,False,0.0
+1272,Brazil,MRO,Supplier_001,189390.89,False,0.0
+1273,China,Facility Services,Supplier_019,97800.67,False,0.0
+1274,Poland,IT Hardware,Supplier_021,75283.97,False,0.0
+1275,Brazil,Logistics,Supplier_028,179588.91,False,0.0
+1276,Germany,Facility Services,Supplier_001,153066.94,False,0.0
+1277,Spain,IT Hardware,Supplier_019,16071.43,False,0.0
+1278,Germany,Packaging,Supplier_036,205277.94,False,0.0
+1279,Spain,Logistics,Supplier_002,59192.67,False,0.0
+1280,China,Marketing Services,Supplier_021,178087.53,False,0.0
+1281,China,Facility Services,Supplier_014,165790.65,False,0.0
+1282,Poland,Facility Services,Supplier_025,210910.25,False,0.0
+1283,China,IT Hardware,Supplier_019,249365.28,False,0.0
+1284,Poland,Packaging,Supplier_005,162273.12,True,19.8
+1285,Brazil,Raw Materials,Supplier_009,21623.53,False,0.0
+1286,China,MRO,Supplier_030,223448.83,False,0.0
+1287,China,Facility Services,Supplier_012,113871.39,False,0.0
+1288,Spain,Raw Materials,Supplier_025,89149.15,False,0.0
+1289,India,Packaging,Supplier_037,124790.16,False,0.0
+1290,Brazil,Facility Services,Supplier_018,103004.03,False,0.0
+1291,USA,Packaging,Supplier_003,142253.32,False,0.0
+1292,Germany,Facility Services,Supplier_031,240453.57,True,16.9
+1293,India,MRO,Supplier_018,116501.61,True,19.9
+1294,Germany,IT Hardware,Supplier_031,157850.38,False,0.0
+1295,Brazil,Packaging,Supplier_035,199625.51,False,0.0
+1296,Germany,Logistics,Supplier_035,194742.52,False,0.0
+1297,India,Raw Materials,Supplier_037,183586.73,False,0.0
+1298,Spain,Logistics,Supplier_019,42293.29,False,0.0
+1299,India,Marketing Services,Supplier_020,181879.44,False,0.0
+1300,Germany,Marketing Services,Supplier_031,144746.2,False,0.0
+1301,Brazil,Logistics,Supplier_040,7310.87,False,0.0
+1302,Poland,Facility Services,Supplier_005,212935.59,False,0.0
+1303,Poland,Facility Services,Supplier_018,69166.67,False,0.0
+1304,Brazil,Packaging,Supplier_039,44066.15,False,0.0
+1305,Poland,Marketing Services,Supplier_029,92756.82,True,17.9
+1306,Poland,Raw Materials,Supplier_012,199943.32,False,0.0
+1307,USA,Packaging,Supplier_010,149088.25,False,0.0
+1308,Spain,Raw Materials,Supplier_027,192706.76,False,0.0
+1309,China,Marketing Services,Supplier_011,53108.76,False,0.0
+1310,USA,Packaging,Supplier_017,188993.24,True,6.2
+1311,China,Raw Materials,Supplier_020,119328.43,False,0.0
+1312,India,IT Hardware,Supplier_025,171035.73,False,0.0
+1313,USA,IT Hardware,Supplier_034,217634.3,True,20.6
+1314,China,Raw Materials,Supplier_021,240459.8,False,0.0
+1315,Germany,Packaging,Supplier_035,159537.33,False,0.0
+1316,China,Facility Services,Supplier_018,84074.37,False,0.0
+1317,Germany,Logistics,Supplier_038,98092.86,False,0.0
+1318,Brazil,IT Hardware,Supplier_038,192739.07,False,0.0
+1319,Brazil,Marketing Services,Supplier_012,78660.82,True,3.2
+1320,Germany,Packaging,Supplier_027,24875.84,True,11.5
+1321,Poland,Marketing Services,Supplier_019,63348.08,True,14.8
+1322,Germany,Facility Services,Supplier_014,237647.0,False,0.0
+1323,Brazil,Packaging,Supplier_006,214181.99,True,15.5
+1324,Brazil,Facility Services,Supplier_012,224052.41,False,0.0
+1325,USA,Logistics,Supplier_030,165289.22,True,11.6
+1326,USA,MRO,Supplier_028,173209.26,False,0.0
+1327,Spain,Logistics,Supplier_017,40910.52,True,17.8
+1328,China,Raw Materials,Supplier_022,248991.66,False,0.0
+1329,Spain,Logistics,Supplier_012,110423.42,False,0.0
+1330,Poland,Facility Services,Supplier_026,45021.32,False,0.0
+1331,Poland,Facility Services,Supplier_028,54987.43,False,0.0
+1332,China,Marketing Services,Supplier_017,26270.14,True,13.9
+1333,USA,MRO,Supplier_029,5181.82,False,0.0
+1334,Brazil,Marketing Services,Supplier_001,233256.98,False,0.0
+1335,USA,IT Hardware,Supplier_022,226202.08,False,0.0
+1336,India,Marketing Services,Supplier_032,119795.79,False,0.0
+1337,Brazil,MRO,Supplier_005,135262.11,True,21.1
+1338,Spain,MRO,Supplier_031,30740.31,False,0.0
+1339,USA,Logistics,Supplier_020,100453.39,False,0.0
+1340,Brazil,Packaging,Supplier_024,133889.26,False,0.0
+1341,Germany,MRO,Supplier_030,190233.04,False,0.0
+1342,Poland,IT Hardware,Supplier_036,10313.13,False,0.0
+1343,Poland,Logistics,Supplier_025,224166.94,False,0.0
+1344,USA,Raw Materials,Supplier_006,221360.93,False,0.0
+1345,Poland,IT Hardware,Supplier_003,48676.63,False,0.0
+1346,India,IT Hardware,Supplier_032,97497.5,False,0.0
+1347,Brazil,Logistics,Supplier_032,133718.04,False,0.0
+1348,China,Packaging,Supplier_003,85151.63,False,0.0
+1349,Brazil,Packaging,Supplier_026,29987.68,False,0.0
+1350,Brazil,Facility Services,Supplier_030,235052.4,False,0.0
+1351,India,IT Hardware,Supplier_038,58629.92,True,17.0
+1352,China,Marketing Services,Supplier_002,118069.3,False,0.0
+1353,Germany,IT Hardware,Supplier_009,4084.12,False,0.0
+1354,USA,MRO,Supplier_007,114318.06,True,14.2
+1355,Spain,MRO,Supplier_007,28987.83,False,0.0
+1356,India,IT Hardware,Supplier_005,201211.16,False,0.0
+1357,Spain,MRO,Supplier_026,81396.62,False,0.0
+1358,India,Facility Services,Supplier_009,80736.68,False,0.0
+1359,Poland,MRO,Supplier_003,148474.77,False,0.0
+1360,Germany,Logistics,Supplier_010,189508.75,True,10.0
+1361,Poland,Raw Materials,Supplier_016,231456.04,True,4.9
+1362,Spain,Marketing Services,Supplier_040,94344.7,True,19.7
+1363,Germany,Packaging,Supplier_001,45263.51,True,15.4
+1364,USA,Raw Materials,Supplier_031,173243.4,False,0.0
+1365,Brazil,Logistics,Supplier_034,112879.57,False,0.0
+1366,Poland,Facility Services,Supplier_003,149269.86,False,0.0
+1367,India,Packaging,Supplier_020,87289.46,True,7.5
+1368,Germany,Facility Services,Supplier_007,154920.77,False,0.0
+1369,India,Facility Services,Supplier_015,116321.89,False,0.0
+1370,Poland,Logistics,Supplier_004,48832.89,False,0.0
+1371,Brazil,MRO,Supplier_031,124629.95,True,20.5
+1372,Germany,Marketing Services,Supplier_024,71623.6,False,0.0
+1373,USA,Facility Services,Supplier_030,11307.71,False,0.0
+1374,India,IT Hardware,Supplier_011,196480.26,False,0.0
+1375,Germany,Packaging,Supplier_016,180490.07,False,0.0
+1376,USA,Raw Materials,Supplier_013,186898.15,False,0.0
+1377,Poland,MRO,Supplier_008,81869.99,True,17.0
+1378,Spain,IT Hardware,Supplier_025,222895.6,True,14.1
+1379,Germany,Raw Materials,Supplier_010,54433.21,False,0.0
+1380,Poland,Raw Materials,Supplier_024,34532.95,False,0.0
+1381,Brazil,Logistics,Supplier_018,50951.62,True,16.2
+1382,Germany,Logistics,Supplier_009,28221.76,False,0.0
+1383,China,IT Hardware,Supplier_022,55353.46,False,0.0
+1384,Poland,MRO,Supplier_040,226441.74,False,0.0
+1385,India,MRO,Supplier_015,22075.35,False,0.0
+1386,China,MRO,Supplier_014,148099.43,False,0.0
+1387,USA,Packaging,Supplier_028,184176.63,False,0.0
+1388,USA,Raw Materials,Supplier_038,55990.45,False,0.0
+1389,Poland,Facility Services,Supplier_001,104734.08,True,21.8
+1390,Brazil,MRO,Supplier_033,8888.33,False,0.0
+1391,China,MRO,Supplier_007,113384.12,False,0.0
+1392,India,MRO,Supplier_001,173443.38,False,0.0
+1393,Poland,IT Hardware,Supplier_023,74299.71,False,0.0
+1394,Germany,Packaging,Supplier_031,167424.38,True,11.7
+1395,India,Marketing Services,Supplier_038,6591.16,False,0.0
+1396,Spain,IT Hardware,Supplier_026,46643.96,False,0.0
+1397,Brazil,Raw Materials,Supplier_001,215165.47,True,20.0
+1398,USA,Facility Services,Supplier_003,74499.2,False,0.0
+1399,Brazil,Facility Services,Supplier_035,144019.73,False,0.0
+1400,Brazil,Packaging,Supplier_040,220271.39,False,0.0
+1401,Germany,Facility Services,Supplier_024,222050.49,True,9.9
+1402,India,Packaging,Supplier_024,91925.03,False,0.0
+1403,Brazil,Packaging,Supplier_036,177479.62,False,0.0
+1404,USA,IT Hardware,Supplier_035,28832.64,False,0.0
+1405,Spain,Facility Services,Supplier_014,188416.79,False,0.0
+1406,USA,Logistics,Supplier_018,126139.71,False,0.0
+1407,Germany,Packaging,Supplier_024,86634.03,False,0.0
+1408,India,MRO,Supplier_008,117805.88,False,0.0
+1409,Spain,Facility Services,Supplier_019,113268.61,False,0.0
+1410,Brazil,Marketing Services,Supplier_005,47494.22,False,0.0
+1411,Germany,Packaging,Supplier_026,224537.49,False,0.0
+1412,Germany,Packaging,Supplier_011,69347.71,False,0.0
+1413,China,IT Hardware,Supplier_014,130411.57,False,0.0
+1414,USA,Raw Materials,Supplier_035,232964.51,False,0.0
+1415,China,Raw Materials,Supplier_002,73233.44,True,19.6
+1416,Poland,MRO,Supplier_034,161345.67,False,0.0
+1417,USA,Marketing Services,Supplier_021,121794.02,False,0.0
+1418,India,MRO,Supplier_036,111591.45,False,0.0
+1419,Poland,MRO,Supplier_020,43348.41,False,0.0
+1420,China,Logistics,Supplier_019,192552.56,True,9.7
+1421,China,IT Hardware,Supplier_040,231070.84,False,0.0
+1422,USA,IT Hardware,Supplier_012,209913.25,False,0.0
+1423,Brazil,MRO,Supplier_010,40733.05,True,21.9
+1424,India,IT Hardware,Supplier_029,65471.6,False,0.0
+1425,India,Marketing Services,Supplier_003,166555.54,False,0.0
+1426,Poland,Logistics,Supplier_029,135196.72,True,8.7
+1427,Germany,Raw Materials,Supplier_032,192245.28,False,0.0
+1428,USA,IT Hardware,Supplier_001,242552.47,False,0.0
+1429,India,Logistics,Supplier_019,118740.71,False,0.0
+1430,Spain,Facility Services,Supplier_010,199994.26,False,0.0
+1431,China,Logistics,Supplier_008,183044.31,False,0.0
+1432,Poland,Marketing Services,Supplier_036,29660.59,True,14.7
+1433,Poland,Raw Materials,Supplier_023,23574.04,True,15.2
+1434,India,Facility Services,Supplier_015,195430.2,False,0.0
+1435,Poland,Packaging,Supplier_006,134833.87,False,0.0
+1436,Brazil,Packaging,Supplier_033,98908.69,False,0.0
+1437,India,Facility Services,Supplier_033,235878.84,False,0.0
+1438,USA,Raw Materials,Supplier_010,179132.96,False,0.0
+1439,China,Logistics,Supplier_001,71520.27,False,0.0
+1440,China,MRO,Supplier_036,22355.86,False,0.0
+1441,China,Marketing Services,Supplier_027,201019.53,False,0.0
+1442,Spain,Marketing Services,Supplier_028,182287.08,False,0.0
+1443,Spain,Facility Services,Supplier_039,21976.45,False,0.0
+1444,China,MRO,Supplier_034,246666.27,True,21.2
+1445,Spain,Raw Materials,Supplier_006,2151.41,False,0.0
+1446,USA,Raw Materials,Supplier_012,139175.55,False,0.0
+1447,Spain,IT Hardware,Supplier_013,46908.6,False,0.0
+1448,India,Raw Materials,Supplier_003,205788.41,False,0.0
+1449,India,Logistics,Supplier_032,140040.62,False,0.0
+1450,Germany,MRO,Supplier_001,38928.98,False,0.0
+1451,Brazil,MRO,Supplier_031,31482.14,False,0.0
+1452,USA,Raw Materials,Supplier_012,123225.68,False,0.0
+1453,Poland,Packaging,Supplier_008,191297.23,False,0.0
+1454,Germany,Facility Services,Supplier_024,145475.91,False,0.0
+1455,Spain,Logistics,Supplier_031,243577.56,False,0.0
+1456,USA,Facility Services,Supplier_037,4877.5,False,0.0
+1457,India,Packaging,Supplier_010,80260.44,False,0.0
+1458,Poland,Logistics,Supplier_011,13695.64,False,0.0
+1459,Brazil,Logistics,Supplier_004,72819.12,False,0.0
+1460,Germany,Facility Services,Supplier_013,191727.39,False,0.0
+1461,Germany,Facility Services,Supplier_011,136156.23,False,0.0
+1462,Spain,MRO,Supplier_020,68229.01,False,0.0
+1463,USA,Packaging,Supplier_035,145221.64,False,0.0
+1464,Germany,IT Hardware,Supplier_034,70713.73,False,0.0
+1465,China,Logistics,Supplier_011,26053.26,True,7.2
+1466,Poland,MRO,Supplier_036,153550.38,False,0.0
+1467,India,MRO,Supplier_035,178280.51,False,0.0
+1468,Spain,Packaging,Supplier_027,115392.59,True,18.6
+1469,Germany,Raw Materials,Supplier_023,78237.58,False,0.0
+1470,Spain,Raw Materials,Supplier_039,131018.72,False,0.0
+1471,Poland,Marketing Services,Supplier_020,7675.5,False,0.0
+1472,Poland,IT Hardware,Supplier_010,172167.77,False,0.0
+1473,Poland,IT Hardware,Supplier_006,106488.87,False,0.0
+1474,Germany,Packaging,Supplier_002,193785.73,False,0.0
+1475,Germany,IT Hardware,Supplier_007,8681.78,False,0.0
+1476,India,Packaging,Supplier_031,30171.09,False,0.0
+1477,Germany,Logistics,Supplier_001,188760.29,False,0.0
+1478,India,IT Hardware,Supplier_038,225343.13,False,0.0
+1479,USA,Packaging,Supplier_006,36816.47,False,0.0
+1480,USA,Facility Services,Supplier_023,88374.72,False,0.0
+1481,Spain,Marketing Services,Supplier_040,60834.72,False,0.0
+1482,Germany,MRO,Supplier_038,190929.39,False,0.0
+1483,Brazil,IT Hardware,Supplier_019,43357.48,False,0.0
+1484,Germany,Marketing Services,Supplier_007,231095.91,False,0.0
+1485,Spain,Marketing Services,Supplier_031,91932.52,False,0.0
+1486,China,Marketing Services,Supplier_007,45621.71,False,0.0
+1487,China,Raw Materials,Supplier_014,128805.63,False,0.0
+1488,Spain,Logistics,Supplier_008,116742.47,False,0.0
+1489,China,MRO,Supplier_024,176330.36,False,0.0
+1490,Germany,Packaging,Supplier_021,123681.34,False,0.0
+1491,China,Facility Services,Supplier_020,171918.12,False,0.0
+1492,Poland,Facility Services,Supplier_027,73002.04,False,0.0
+1493,Poland,MRO,Supplier_005,223741.28,False,0.0
+1494,Brazil,Logistics,Supplier_012,3690.07,False,0.0
+1495,Brazil,Packaging,Supplier_026,109795.56,False,0.0
+1496,Germany,Packaging,Supplier_010,99005.46,False,0.0
+1497,Germany,Marketing Services,Supplier_011,16645.25,False,0.0
+1498,USA,IT Hardware,Supplier_039,211085.36,False,0.0
+1499,Poland,MRO,Supplier_028,181437.52,False,0.0
+1500,Brazil,MRO,Supplier_038,148615.67,False,0.0
+1501,Spain,Marketing Services,Supplier_026,89346.28,False,0.0
+1502,China,Raw Materials,Supplier_033,70083.21,False,0.0
+1503,Germany,Packaging,Supplier_017,122590.67,False,0.0
+1504,Poland,Packaging,Supplier_007,184580.69,False,0.0
+1505,China,Marketing Services,Supplier_002,243032.1,False,0.0
+1506,Brazil,Logistics,Supplier_010,76036.78,False,0.0
+1507,Spain,Packaging,Supplier_034,192009.24,False,0.0
+1508,Poland,Logistics,Supplier_032,122817.46,False,0.0
+1509,USA,MRO,Supplier_035,136881.7,False,0.0
+1510,Germany,Raw Materials,Supplier_008,96215.65,False,0.0
+1511,China,Raw Materials,Supplier_030,9477.29,True,15.5
+1512,Spain,Logistics,Supplier_011,123124.16,True,16.6
+1513,China,MRO,Supplier_008,142429.38,False,0.0
+1514,India,Marketing Services,Supplier_035,143266.45,False,0.0
+1515,Spain,IT Hardware,Supplier_033,14406.41,False,0.0
+1516,India,Raw Materials,Supplier_040,169283.7,False,0.0
+1517,USA,Logistics,Supplier_004,7522.67,True,18.9
+1518,USA,MRO,Supplier_038,7211.51,False,0.0
+1519,USA,Raw Materials,Supplier_007,107322.97,False,0.0
+1520,China,Logistics,Supplier_004,165479.38,False,0.0
+1521,Brazil,Logistics,Supplier_038,21692.96,False,0.0
+1522,Spain,Logistics,Supplier_008,84729.77,True,9.2
+1523,China,Marketing Services,Supplier_028,142228.33,False,0.0
+1524,USA,Packaging,Supplier_031,147203.31,False,0.0
+1525,China,Facility Services,Supplier_025,80944.13,True,12.3
+1526,Brazil,Marketing Services,Supplier_014,84323.88,False,0.0
+1527,Spain,Marketing Services,Supplier_022,42073.49,False,0.0
+1528,China,IT Hardware,Supplier_032,159043.33,False,0.0
+1529,Germany,MRO,Supplier_035,53912.99,False,0.0
+1530,USA,Facility Services,Supplier_026,201248.45,False,0.0
+1531,Germany,Marketing Services,Supplier_038,24136.04,False,0.0
+1532,Germany,Facility Services,Supplier_034,119079.46,False,0.0
+1533,Spain,Packaging,Supplier_020,126407.56,False,0.0
+1534,Brazil,Facility Services,Supplier_021,50419.21,False,0.0
+1535,India,Facility Services,Supplier_030,168054.28,False,0.0
+1536,Germany,Marketing Services,Supplier_034,215746.1,False,0.0
+1537,Poland,Marketing Services,Supplier_030,67350.02,False,0.0
+1538,Spain,Facility Services,Supplier_028,233691.67,False,0.0
+1539,Germany,Facility Services,Supplier_013,91386.53,True,5.9
+1540,Brazil,MRO,Supplier_020,211108.44,False,0.0
+1541,Spain,MRO,Supplier_005,158664.91,False,0.0
+1542,USA,MRO,Supplier_019,161687.64,False,0.0
+1543,India,IT Hardware,Supplier_026,60001.61,True,3.5
+1544,Spain,MRO,Supplier_020,116307.85,False,0.0
+1545,China,Raw Materials,Supplier_003,50896.63,False,0.0
+1546,Germany,Logistics,Supplier_018,164838.34,True,19.2
+1547,Brazil,Raw Materials,Supplier_002,14304.15,False,0.0
+1548,USA,Facility Services,Supplier_020,216859.36,False,0.0
+1549,China,Logistics,Supplier_006,99525.32,False,0.0
+1550,Spain,IT Hardware,Supplier_016,28427.12,False,0.0
+1551,Germany,Facility Services,Supplier_038,237443.79,False,0.0
+1552,USA,Raw Materials,Supplier_006,59900.18,True,18.3
+1553,USA,MRO,Supplier_038,184440.47,False,0.0
+1554,Brazil,IT Hardware,Supplier_028,54893.09,True,7.1
+1555,USA,Raw Materials,Supplier_027,63949.33,False,0.0
+1556,China,Facility Services,Supplier_024,175054.62,True,13.4
+1557,China,Marketing Services,Supplier_016,240847.18,False,0.0
+1558,Poland,Logistics,Supplier_031,179059.97,False,0.0
+1559,Germany,Marketing Services,Supplier_039,9184.95,False,0.0
+1560,Spain,Packaging,Supplier_016,63619.23,False,0.0
+1561,Brazil,Marketing Services,Supplier_024,225837.7,False,0.0
+1562,India,MRO,Supplier_016,214482.96,False,0.0
+1563,China,Logistics,Supplier_020,23017.46,False,0.0
+1564,Poland,Logistics,Supplier_014,214924.48,True,11.3
+1565,USA,MRO,Supplier_027,197434.69,False,0.0
+1566,Germany,MRO,Supplier_032,118037.28,False,0.0
+1567,Spain,Logistics,Supplier_028,219251.93,False,0.0
+1568,Spain,IT Hardware,Supplier_017,126830.46,False,0.0
+1569,India,Marketing Services,Supplier_036,184577.49,False,0.0
+1570,Germany,MRO,Supplier_004,160522.51,False,0.0
+1571,China,MRO,Supplier_009,1267.41,False,0.0
+1572,USA,Logistics,Supplier_037,21016.9,True,12.8
+1573,Spain,MRO,Supplier_009,211816.63,False,0.0
+1574,Spain,Logistics,Supplier_029,119852.19,False,0.0
+1575,USA,IT Hardware,Supplier_038,206778.77,False,0.0
+1576,Poland,Packaging,Supplier_027,92216.09,False,0.0
+1577,China,MRO,Supplier_037,56509.54,False,0.0
+1578,India,Marketing Services,Supplier_040,156843.53,False,0.0
+1579,China,IT Hardware,Supplier_017,175464.66,True,10.6
+1580,China,Facility Services,Supplier_017,37738.17,False,0.0
+1581,Poland,Facility Services,Supplier_008,4021.67,False,0.0
+1582,Spain,Raw Materials,Supplier_032,30068.83,False,0.0
+1583,Poland,MRO,Supplier_018,72346.51,False,0.0
+1584,Poland,Raw Materials,Supplier_014,150220.66,False,0.0
+1585,USA,Marketing Services,Supplier_013,104873.58,False,0.0
+1586,Poland,Packaging,Supplier_019,244043.98,False,0.0
+1587,China,IT Hardware,Supplier_024,145934.32,False,0.0
+1588,Germany,Packaging,Supplier_031,33734.63,False,0.0
+1589,Brazil,Raw Materials,Supplier_014,178477.32,False,0.0
+1590,Brazil,Facility Services,Supplier_017,18727.38,False,0.0
+1591,Germany,Logistics,Supplier_016,117997.64,False,0.0
+1592,India,Marketing Services,Supplier_039,177536.71,False,0.0
+1593,Germany,Logistics,Supplier_033,155104.64,False,0.0
+1594,China,Marketing Services,Supplier_024,33493.44,False,0.0
+1595,Germany,Facility Services,Supplier_012,65442.77,False,0.0
+1596,USA,Raw Materials,Supplier_009,22867.17,False,0.0
+1597,China,IT Hardware,Supplier_017,29652.09,True,5.4
+1598,Spain,MRO,Supplier_018,187081.93,False,0.0
+1599,USA,Logistics,Supplier_040,207482.5,False,0.0
+1600,India,Logistics,Supplier_028,223221.62,False,0.0
+1601,China,MRO,Supplier_010,139140.84,False,0.0
+1602,Brazil,MRO,Supplier_029,13778.94,True,7.4
+1603,Germany,Raw Materials,Supplier_017,41306.96,False,0.0
+1604,Germany,Raw Materials,Supplier_003,110659.16,False,0.0
+1605,India,Raw Materials,Supplier_030,123500.64,False,0.0
+1606,Spain,IT Hardware,Supplier_008,87726.27,False,0.0
+1607,USA,IT Hardware,Supplier_011,187609.19,False,0.0
+1608,India,Marketing Services,Supplier_038,53492.84,False,0.0
+1609,Germany,Facility Services,Supplier_037,45551.93,False,0.0
+1610,Poland,MRO,Supplier_032,169388.67,False,0.0
+1611,Germany,Logistics,Supplier_008,98845.37,False,0.0
+1612,Germany,MRO,Supplier_021,38866.98,True,18.8
+1613,Brazil,Raw Materials,Supplier_030,157275.01,False,0.0
+1614,Brazil,Packaging,Supplier_022,242457.74,False,0.0
+1615,China,Logistics,Supplier_037,32765.39,False,0.0
+1616,Spain,Marketing Services,Supplier_019,81131.13,True,4.3
+1617,India,Raw Materials,Supplier_006,100015.19,True,21.3
+1618,Spain,Raw Materials,Supplier_006,5617.75,False,0.0
+1619,China,MRO,Supplier_026,71591.5,False,0.0
+1620,Brazil,IT Hardware,Supplier_008,74987.39,False,0.0
+1621,Brazil,MRO,Supplier_020,225981.7,False,0.0
+1622,USA,Marketing Services,Supplier_007,208097.19,False,0.0
+1623,China,Raw Materials,Supplier_025,119371.7,False,0.0
+1624,China,Packaging,Supplier_028,202843.09,False,0.0
+1625,China,Marketing Services,Supplier_028,23690.39,False,0.0
+1626,China,Marketing Services,Supplier_015,162078.85,False,0.0
+1627,China,Facility Services,Supplier_034,21450.54,False,0.0
+1628,Germany,MRO,Supplier_031,75448.12,False,0.0
+1629,Brazil,Logistics,Supplier_016,131011.47,False,0.0
+1630,Germany,Facility Services,Supplier_005,229366.85,False,0.0
+1631,India,Raw Materials,Supplier_027,24073.85,False,0.0
+1632,India,MRO,Supplier_017,89186.68,False,0.0
+1633,Spain,Facility Services,Supplier_002,28926.91,False,0.0
+1634,Poland,MRO,Supplier_012,210806.0,True,10.9
+1635,Brazil,Logistics,Supplier_021,147008.49,False,0.0
+1636,Brazil,Raw Materials,Supplier_040,202054.6,False,0.0
+1637,Spain,MRO,Supplier_012,53161.56,True,21.7
+1638,USA,MRO,Supplier_007,108732.83,True,10.5
+1639,Germany,IT Hardware,Supplier_031,115310.67,False,0.0
+1640,Brazil,Marketing Services,Supplier_039,181614.9,False,0.0
+1641,Spain,Facility Services,Supplier_024,172820.24,False,0.0
+1642,Brazil,Raw Materials,Supplier_020,22364.97,True,6.6
+1643,Spain,Packaging,Supplier_013,214823.5,False,0.0
+1644,Brazil,IT Hardware,Supplier_016,109229.22,False,0.0
+1645,Spain,Facility Services,Supplier_013,21980.34,False,0.0
+1646,Poland,Raw Materials,Supplier_028,5943.3,True,5.9
+1647,Brazil,Raw Materials,Supplier_032,118136.56,False,0.0
+1648,India,IT Hardware,Supplier_013,74060.44,False,0.0
+1649,China,Packaging,Supplier_022,2464.63,False,0.0
+1650,Brazil,Raw Materials,Supplier_027,212229.76,False,0.0
+1651,India,Marketing Services,Supplier_036,249757.08,True,10.6
+1652,India,Facility Services,Supplier_040,233852.6,False,0.0
+1653,Spain,Raw Materials,Supplier_015,178715.44,False,0.0
+1654,China,Facility Services,Supplier_021,138537.29,False,0.0
+1655,Brazil,Raw Materials,Supplier_031,29676.71,False,0.0
+1656,Brazil,Logistics,Supplier_029,174529.85,True,8.5
+1657,Poland,Raw Materials,Supplier_023,109808.62,False,0.0
+1658,India,Marketing Services,Supplier_022,230473.03,False,0.0
+1659,Brazil,Marketing Services,Supplier_030,33224.06,False,0.0
+1660,Brazil,Raw Materials,Supplier_027,208353.65,False,0.0
+1661,Brazil,Logistics,Supplier_031,200038.89,False,0.0
+1662,India,IT Hardware,Supplier_019,172829.04,True,12.2
+1663,Poland,IT Hardware,Supplier_011,151634.38,True,10.9
+1664,China,Logistics,Supplier_016,52753.52,True,3.3
+1665,USA,Logistics,Supplier_011,44091.34,False,0.0
+1666,India,Packaging,Supplier_005,84764.82,True,7.3
+1667,India,IT Hardware,Supplier_032,64826.62,False,0.0
+1668,USA,MRO,Supplier_003,192638.68,False,0.0
+1669,Poland,MRO,Supplier_033,151270.23,True,4.0
+1670,China,MRO,Supplier_030,240680.45,False,0.0
+1671,Germany,MRO,Supplier_040,152609.13,False,0.0
+1672,Germany,MRO,Supplier_036,10971.37,True,15.0
+1673,Spain,IT Hardware,Supplier_024,39679.62,False,0.0
+1674,China,MRO,Supplier_033,124848.55,False,0.0
+1675,Poland,Marketing Services,Supplier_024,83984.58,True,19.1
+1676,China,Raw Materials,Supplier_001,61706.36,False,0.0
+1677,USA,Logistics,Supplier_033,43229.82,False,0.0
+1678,Brazil,MRO,Supplier_027,90480.53,False,0.0
+1679,Poland,MRO,Supplier_034,105719.69,False,0.0
+1680,Spain,Raw Materials,Supplier_027,229546.0,False,0.0
+1681,Spain,Facility Services,Supplier_024,235963.19,False,0.0
+1682,Spain,Packaging,Supplier_034,235938.89,True,9.0
+1683,Spain,IT Hardware,Supplier_028,15836.35,False,0.0
+1684,Brazil,Marketing Services,Supplier_010,225676.53,True,15.0
+1685,Brazil,MRO,Supplier_034,243178.96,False,0.0
+1686,Brazil,Marketing Services,Supplier_036,218449.82,False,0.0
+1687,USA,Logistics,Supplier_001,206837.39,False,0.0
+1688,India,IT Hardware,Supplier_026,111824.17,False,0.0
+1689,India,Facility Services,Supplier_040,163183.25,False,0.0
+1690,Spain,MRO,Supplier_026,193962.38,False,0.0
+1691,Germany,Packaging,Supplier_035,83955.98,False,0.0
+1692,Brazil,IT Hardware,Supplier_034,247985.03,False,0.0
+1693,Germany,Facility Services,Supplier_036,78406.98,False,0.0
+1694,Brazil,IT Hardware,Supplier_002,7458.86,False,0.0
+1695,India,Logistics,Supplier_016,208141.13,False,0.0
+1696,China,Facility Services,Supplier_008,183130.55,False,0.0
+1697,USA,Marketing Services,Supplier_033,88941.1,True,15.4
+1698,Germany,Raw Materials,Supplier_020,143322.6,True,9.4
+1699,Poland,MRO,Supplier_038,141616.51,False,0.0
+1700,Brazil,Marketing Services,Supplier_035,211201.69,False,0.0
+1701,USA,Logistics,Supplier_037,168272.23,False,0.0
+1702,India,Marketing Services,Supplier_016,26754.12,False,0.0
+1703,Poland,MRO,Supplier_024,113850.24,True,11.1
+1704,China,Packaging,Supplier_006,16017.32,False,0.0
+1705,China,IT Hardware,Supplier_029,19979.14,False,0.0
+1706,China,Facility Services,Supplier_036,129976.78,False,0.0
+1707,USA,Facility Services,Supplier_032,159297.06,False,0.0
+1708,Brazil,Raw Materials,Supplier_027,206041.05,True,5.4
+1709,Brazil,Raw Materials,Supplier_009,242023.94,False,0.0
+1710,India,Packaging,Supplier_014,114130.38,True,6.0
+1711,India,Logistics,Supplier_008,150599.25,False,0.0
+1712,Germany,Logistics,Supplier_037,72752.85,False,0.0
+1713,Germany,Logistics,Supplier_020,247759.52,False,0.0
+1714,China,Packaging,Supplier_010,35963.88,False,0.0
+1715,Germany,Logistics,Supplier_019,54287.57,False,0.0
+1716,China,Packaging,Supplier_008,137110.56,True,3.8
+1717,China,Facility Services,Supplier_020,141658.11,False,0.0
+1718,Spain,Raw Materials,Supplier_031,208697.77,False,0.0
+1719,Poland,MRO,Supplier_009,126438.58,False,0.0
+1720,China,Marketing Services,Supplier_029,37671.16,False,0.0
+1721,Germany,MRO,Supplier_040,166293.33,False,0.0
+1722,Poland,Raw Materials,Supplier_022,135478.12,False,0.0
+1723,China,Marketing Services,Supplier_018,161656.17,False,0.0
+1724,Brazil,Packaging,Supplier_037,157712.25,False,0.0
+1725,USA,Facility Services,Supplier_008,161156.59,True,21.1
+1726,India,Facility Services,Supplier_004,239344.56,False,0.0
+1727,Spain,Raw Materials,Supplier_033,224267.64,True,20.8
+1728,Poland,Packaging,Supplier_018,196795.88,False,0.0
+1729,Brazil,MRO,Supplier_038,111335.25,False,0.0
+1730,India,Logistics,Supplier_026,147428.81,False,0.0
+1731,Germany,Logistics,Supplier_028,45536.75,True,13.0
+1732,China,Logistics,Supplier_006,29103.83,True,6.2
+1733,Poland,IT Hardware,Supplier_017,192192.02,True,21.1
+1734,Brazil,IT Hardware,Supplier_004,153811.62,False,0.0
+1735,Germany,Marketing Services,Supplier_004,74857.07,True,5.7
+1736,USA,Logistics,Supplier_025,235423.59,False,0.0
+1737,Germany,IT Hardware,Supplier_016,188157.37,False,0.0
+1738,China,Facility Services,Supplier_033,96569.65,True,4.2
+1739,China,Facility Services,Supplier_027,16831.82,True,15.0
+1740,Germany,Logistics,Supplier_036,240886.93,False,0.0
+1741,Poland,MRO,Supplier_036,163061.95,True,13.8
+1742,China,Packaging,Supplier_033,51262.5,False,0.0
+1743,USA,Facility Services,Supplier_011,195614.9,False,0.0
+1744,China,Facility Services,Supplier_029,10927.12,False,0.0
+1745,Spain,Facility Services,Supplier_019,163438.18,True,4.1
+1746,China,Logistics,Supplier_039,63096.79,False,0.0
+1747,USA,MRO,Supplier_014,146497.21,False,0.0
+1748,Germany,IT Hardware,Supplier_035,140988.85,False,0.0
+1749,China,Marketing Services,Supplier_008,207709.28,False,0.0
+1750,USA,Raw Materials,Supplier_014,152806.1,False,0.0
+1751,USA,Marketing Services,Supplier_022,158974.89,False,0.0
+1752,Brazil,Raw Materials,Supplier_018,61859.11,False,0.0
+1753,USA,IT Hardware,Supplier_030,239768.67,False,0.0
+1754,Brazil,IT Hardware,Supplier_001,152392.29,True,3.2
+1755,Poland,Raw Materials,Supplier_036,223869.41,False,0.0
+1756,Spain,Raw Materials,Supplier_035,20746.62,False,0.0
+1757,Brazil,Packaging,Supplier_035,8221.41,False,0.0
+1758,Brazil,Raw Materials,Supplier_008,88572.19,False,0.0
+1759,Spain,Facility Services,Supplier_023,96994.38,False,0.0
+1760,Spain,Marketing Services,Supplier_001,31628.58,False,0.0
+1761,Poland,Raw Materials,Supplier_001,55769.43,True,8.3
+1762,Brazil,Logistics,Supplier_013,22946.65,False,0.0
+1763,USA,MRO,Supplier_015,58947.36,False,0.0
+1764,USA,Packaging,Supplier_018,123463.05,False,0.0
+1765,India,IT Hardware,Supplier_001,49423.66,False,0.0
+1766,China,Packaging,Supplier_018,142491.01,False,0.0
+1767,India,IT Hardware,Supplier_037,168207.8,False,0.0
+1768,Poland,Packaging,Supplier_038,32497.48,True,7.9
+1769,India,MRO,Supplier_015,220310.27,False,0.0
+1770,USA,IT Hardware,Supplier_002,247991.86,False,0.0
+1771,India,Facility Services,Supplier_017,170329.75,False,0.0
+1772,Germany,Raw Materials,Supplier_004,213538.02,False,0.0
+1773,Spain,Raw Materials,Supplier_018,30868.57,False,0.0
+1774,China,Logistics,Supplier_034,189875.92,False,0.0
+1775,Poland,Packaging,Supplier_018,229638.68,False,0.0
+1776,USA,Packaging,Supplier_026,49054.73,True,13.9
+1777,Germany,Marketing Services,Supplier_015,244534.85,False,0.0
+1778,Germany,IT Hardware,Supplier_013,41538.15,False,0.0
+1779,Brazil,Marketing Services,Supplier_007,7454.25,False,0.0
+1780,Germany,Facility Services,Supplier_022,210206.64,False,0.0
+1781,China,IT Hardware,Supplier_022,208213.12,False,0.0
+1782,India,MRO,Supplier_016,235915.12,False,0.0
+1783,India,Raw Materials,Supplier_007,156524.52,False,0.0
+1784,Germany,Packaging,Supplier_003,94660.09,False,0.0
+1785,Brazil,Packaging,Supplier_009,15969.56,False,0.0
+1786,Germany,Logistics,Supplier_040,156733.21,True,15.9
+1787,India,Packaging,Supplier_019,212557.36,False,0.0
+1788,India,MRO,Supplier_027,58661.44,False,0.0
+1789,Brazil,Facility Services,Supplier_001,113626.11,False,0.0
+1790,China,Facility Services,Supplier_040,25768.84,False,0.0
+1791,Brazil,MRO,Supplier_002,113792.15,False,0.0
+1792,Poland,Packaging,Supplier_007,3566.0,False,0.0
+1793,India,MRO,Supplier_013,226140.31,True,12.7
+1794,USA,Raw Materials,Supplier_031,181293.45,False,0.0
+1795,Poland,IT Hardware,Supplier_003,15592.55,False,0.0
+1796,China,Facility Services,Supplier_023,78141.47,False,0.0
+1797,Spain,IT Hardware,Supplier_010,117646.18,False,0.0
+1798,USA,Logistics,Supplier_001,129661.31,False,0.0
+1799,Poland,Packaging,Supplier_016,127023.41,False,0.0
+1800,Spain,Packaging,Supplier_028,86282.12,False,0.0
+1801,Brazil,IT Hardware,Supplier_005,85717.2,False,0.0
+1802,Brazil,Marketing Services,Supplier_030,150140.69,False,0.0
+1803,India,Facility Services,Supplier_022,154217.73,False,0.0
+1804,Poland,Packaging,Supplier_030,219088.32,False,0.0
+1805,China,IT Hardware,Supplier_001,159872.38,False,0.0
+1806,China,Facility Services,Supplier_014,60135.25,False,0.0
+1807,Spain,Logistics,Supplier_025,51726.43,False,0.0
+1808,Germany,Logistics,Supplier_001,18895.92,True,5.2
+1809,USA,Raw Materials,Supplier_013,158017.98,False,0.0
+1810,USA,Packaging,Supplier_002,50181.16,False,0.0
+1811,Poland,Logistics,Supplier_012,85284.46,False,0.0
+1812,Poland,IT Hardware,Supplier_002,44431.32,False,0.0
+1813,Germany,Packaging,Supplier_009,95041.23,False,0.0
+1814,Germany,Logistics,Supplier_014,76615.56,False,0.0
+1815,Spain,Logistics,Supplier_011,235319.86,False,0.0
+1816,India,Raw Materials,Supplier_005,30064.08,False,0.0
+1817,Poland,MRO,Supplier_013,48324.48,False,0.0
+1818,USA,Logistics,Supplier_039,107670.27,False,0.0
+1819,Germany,MRO,Supplier_040,147037.81,False,0.0
+1820,USA,MRO,Supplier_010,82256.31,True,18.1
+1821,Spain,IT Hardware,Supplier_033,242111.88,False,0.0
+1822,Poland,Marketing Services,Supplier_006,196273.97,False,0.0
+1823,India,Packaging,Supplier_011,127399.14,False,0.0
+1824,Brazil,MRO,Supplier_033,93879.39,False,0.0
+1825,Poland,Logistics,Supplier_024,131606.18,False,0.0
+1826,China,Raw Materials,Supplier_018,145506.08,False,0.0
+1827,Spain,Facility Services,Supplier_003,52196.3,False,0.0
+1828,China,MRO,Supplier_016,99277.04,False,0.0
+1829,China,Facility Services,Supplier_011,233906.98,False,0.0
+1830,India,Packaging,Supplier_009,188029.88,False,0.0
+1831,India,Logistics,Supplier_015,146198.58,False,0.0
+1832,India,Logistics,Supplier_028,113062.23,False,0.0
+1833,USA,MRO,Supplier_032,79596.6,False,0.0
+1834,Poland,Raw Materials,Supplier_015,66773.41,True,20.1
+1835,USA,MRO,Supplier_033,128441.35,False,0.0
+1836,Spain,Logistics,Supplier_015,25053.07,True,3.7
+1837,Poland,Logistics,Supplier_013,168939.28,False,0.0
+1838,Brazil,MRO,Supplier_018,48065.29,False,0.0
+1839,Poland,MRO,Supplier_035,228139.44,True,8.7
+1840,Spain,Logistics,Supplier_026,236480.84,False,0.0
+1841,Spain,Marketing Services,Supplier_001,118265.0,False,0.0
+1842,Spain,IT Hardware,Supplier_026,57280.83,False,0.0
+1843,Poland,Raw Materials,Supplier_015,129198.42,False,0.0
+1844,Spain,Raw Materials,Supplier_030,85494.56,True,19.1
+1845,China,MRO,Supplier_027,52791.4,False,0.0
+1846,India,Packaging,Supplier_024,35168.08,False,0.0
+1847,USA,Marketing Services,Supplier_001,125200.15,False,0.0
+1848,USA,Logistics,Supplier_015,105077.26,False,0.0
+1849,China,MRO,Supplier_035,75259.48,False,0.0
+1850,India,MRO,Supplier_003,230574.98,True,21.1
+1851,USA,Facility Services,Supplier_039,228481.17,False,0.0
+1852,China,Raw Materials,Supplier_014,237198.82,True,10.3
+1853,China,Packaging,Supplier_022,142594.0,False,0.0
+1854,USA,Packaging,Supplier_011,26526.14,False,0.0
+1855,Germany,MRO,Supplier_039,122409.02,False,0.0
+1856,Germany,Raw Materials,Supplier_019,51870.13,False,0.0
+1857,India,Packaging,Supplier_030,14834.57,False,0.0
+1858,Poland,Logistics,Supplier_027,98080.77,False,0.0
+1859,Poland,Facility Services,Supplier_027,119823.66,True,21.1
+1860,Spain,IT Hardware,Supplier_009,217677.04,False,0.0
+1861,Spain,Marketing Services,Supplier_031,40115.92,False,0.0
+1862,USA,Facility Services,Supplier_013,125867.52,False,0.0
+1863,USA,IT Hardware,Supplier_001,247775.74,False,0.0
+1864,Spain,Raw Materials,Supplier_039,201987.68,False,0.0
+1865,India,Raw Materials,Supplier_030,115942.52,True,4.7
+1866,Brazil,Raw Materials,Supplier_023,175228.98,False,0.0
+1867,USA,Raw Materials,Supplier_040,205945.69,False,0.0
+1868,China,IT Hardware,Supplier_012,225041.17,False,0.0
+1869,China,Raw Materials,Supplier_012,174781.25,True,16.3
+1870,Germany,IT Hardware,Supplier_011,68807.18,False,0.0
+1871,USA,Marketing Services,Supplier_005,174661.98,False,0.0
+1872,Poland,Raw Materials,Supplier_027,248101.24,False,0.0
+1873,USA,Packaging,Supplier_007,126346.51,False,0.0
+1874,China,Raw Materials,Supplier_011,63565.27,False,0.0
+1875,China,Packaging,Supplier_005,159897.22,False,0.0
+1876,China,Raw Materials,Supplier_022,186616.38,False,0.0
+1877,China,Packaging,Supplier_001,63026.13,False,0.0
+1878,Poland,Logistics,Supplier_030,121447.43,True,13.4
+1879,Poland,Marketing Services,Supplier_029,35493.81,False,0.0
+1880,Spain,IT Hardware,Supplier_011,209704.71,False,0.0
+1881,Poland,Logistics,Supplier_008,133896.13,False,0.0
+1882,Germany,Marketing Services,Supplier_001,169507.09,True,9.8
+1883,Poland,Marketing Services,Supplier_003,223225.58,False,0.0
+1884,China,Marketing Services,Supplier_004,209207.03,False,0.0
+1885,Brazil,Marketing Services,Supplier_007,97959.29,False,0.0
+1886,Germany,Facility Services,Supplier_001,12641.84,False,0.0
+1887,Poland,IT Hardware,Supplier_024,227234.72,False,0.0
+1888,Germany,Raw Materials,Supplier_002,247328.01,False,0.0
+1889,Poland,Marketing Services,Supplier_005,55531.68,False,0.0
+1890,Spain,MRO,Supplier_011,181140.87,True,12.7
+1891,Spain,Logistics,Supplier_021,140732.5,False,0.0
+1892,Poland,Facility Services,Supplier_026,234761.35,True,7.1
+1893,USA,Logistics,Supplier_012,4241.15,False,0.0
+1894,Germany,Raw Materials,Supplier_014,114964.59,True,18.5
+1895,Brazil,Facility Services,Supplier_024,11462.77,False,0.0
+1896,China,Logistics,Supplier_039,125144.22,False,0.0
+1897,Brazil,Facility Services,Supplier_037,43279.05,False,0.0
+1898,India,Logistics,Supplier_025,169636.18,False,0.0
+1899,Brazil,IT Hardware,Supplier_022,44245.1,False,0.0
+1900,Brazil,Logistics,Supplier_031,17344.61,True,20.3
+1901,China,Raw Materials,Supplier_033,160327.69,False,0.0
+1902,India,Marketing Services,Supplier_001,58535.17,False,0.0
+1903,Germany,Logistics,Supplier_016,184609.36,False,0.0
+1904,India,Packaging,Supplier_004,34820.09,False,0.0
+1905,Poland,IT Hardware,Supplier_025,51494.14,True,20.5
+1906,India,Raw Materials,Supplier_022,33999.62,False,0.0
+1907,Spain,MRO,Supplier_003,130457.78,False,0.0
+1908,Brazil,MRO,Supplier_019,187762.45,False,0.0
+1909,Brazil,Logistics,Supplier_022,60941.12,False,0.0
+1910,Brazil,IT Hardware,Supplier_015,152211.77,False,0.0
+1911,USA,IT Hardware,Supplier_029,157630.74,True,12.3
+1912,Poland,Packaging,Supplier_010,234599.49,True,6.3
+1913,India,MRO,Supplier_014,59459.38,True,16.8
+1914,USA,IT Hardware,Supplier_013,61608.78,True,7.7
+1915,USA,Facility Services,Supplier_029,241947.59,False,0.0
+1916,Spain,MRO,Supplier_031,20463.98,False,0.0
+1917,China,Raw Materials,Supplier_011,117943.01,False,0.0
+1918,India,Marketing Services,Supplier_028,190200.95,False,0.0
+1919,Spain,Raw Materials,Supplier_002,190601.36,False,0.0
+1920,Germany,MRO,Supplier_020,148998.25,True,16.8
+1921,USA,Raw Materials,Supplier_030,76808.9,False,0.0
+1922,India,Facility Services,Supplier_031,18448.94,True,11.9
+1923,Poland,IT Hardware,Supplier_001,3702.15,False,0.0
+1924,Brazil,Logistics,Supplier_032,101436.54,False,0.0
+1925,China,Marketing Services,Supplier_024,96317.34,False,0.0
+1926,India,Packaging,Supplier_027,221307.4,False,0.0
+1927,Germany,Raw Materials,Supplier_037,41009.41,False,0.0
+1928,USA,MRO,Supplier_023,127647.29,False,0.0
+1929,Brazil,Logistics,Supplier_004,162901.13,False,0.0
+1930,Brazil,IT Hardware,Supplier_016,119692.53,False,0.0
+1931,USA,Marketing Services,Supplier_002,174519.12,False,0.0
+1932,USA,Facility Services,Supplier_030,236094.17,True,7.7
+1933,India,Marketing Services,Supplier_011,3578.18,False,0.0
+1934,Brazil,Marketing Services,Supplier_025,99717.9,False,0.0
+1935,Germany,Facility Services,Supplier_013,219063.54,True,11.1
+1936,Brazil,Logistics,Supplier_033,241937.02,False,0.0
+1937,China,Facility Services,Supplier_020,183616.39,False,0.0
+1938,Brazil,MRO,Supplier_006,27763.88,False,0.0
+1939,Spain,Logistics,Supplier_010,67620.82,False,0.0
+1940,Brazil,Raw Materials,Supplier_020,2101.87,True,12.3
+1941,Germany,Packaging,Supplier_027,131478.02,False,0.0
+1942,Brazil,Raw Materials,Supplier_011,44512.12,False,0.0
+1943,Poland,IT Hardware,Supplier_032,45905.09,False,0.0
+1944,China,Facility Services,Supplier_014,46816.69,True,6.5
+1945,Spain,IT Hardware,Supplier_017,245745.31,False,0.0
+1946,China,Marketing Services,Supplier_040,27744.26,False,0.0
+1947,Germany,Logistics,Supplier_006,94743.27,False,0.0
+1948,USA,Packaging,Supplier_038,59077.64,False,0.0
+1949,Spain,Packaging,Supplier_001,15733.59,False,0.0
+1950,Germany,Marketing Services,Supplier_038,197407.19,True,7.0
+1951,Spain,Packaging,Supplier_025,150944.73,False,0.0
+1952,Spain,Logistics,Supplier_032,118571.33,False,0.0
+1953,China,Logistics,Supplier_024,170624.07,False,0.0
+1954,USA,MRO,Supplier_016,235277.27,False,0.0
+1955,China,Facility Services,Supplier_004,243838.61,False,0.0
+1956,Spain,Packaging,Supplier_001,114501.36,False,0.0
+1957,Brazil,MRO,Supplier_009,6907.27,True,13.1
+1958,Brazil,MRO,Supplier_016,92423.26,False,0.0
+1959,Brazil,MRO,Supplier_031,128971.04,False,0.0
+1960,Germany,Marketing Services,Supplier_021,4649.26,False,0.0
+1961,Germany,MRO,Supplier_021,169643.39,False,0.0
+1962,China,Raw Materials,Supplier_040,198593.11,False,0.0
+1963,China,Marketing Services,Supplier_007,183702.3,False,0.0
+1964,Poland,Marketing Services,Supplier_010,217529.75,False,0.0
+1965,Spain,MRO,Supplier_033,8420.56,False,0.0
+1966,Germany,Logistics,Supplier_036,246811.29,False,0.0
+1967,China,Packaging,Supplier_031,165829.21,False,0.0
+1968,Poland,IT Hardware,Supplier_006,26814.68,False,0.0
+1969,Germany,IT Hardware,Supplier_021,225710.81,False,0.0
+1970,Poland,Marketing Services,Supplier_017,166650.2,False,0.0
+1971,Brazil,Packaging,Supplier_009,230722.68,False,0.0
+1972,China,Packaging,Supplier_022,218049.18,False,0.0
+1973,Spain,Facility Services,Supplier_005,161174.64,False,0.0
+1974,Brazil,Marketing Services,Supplier_025,163652.95,False,0.0
+1975,Spain,Raw Materials,Supplier_015,56275.93,True,4.7
+1976,Germany,Logistics,Supplier_038,234334.06,False,0.0
+1977,Germany,Facility Services,Supplier_024,32290.66,False,0.0
+1978,China,Facility Services,Supplier_001,78044.33,False,0.0
+1979,Poland,MRO,Supplier_025,244972.45,False,0.0
+1980,USA,MRO,Supplier_009,130177.97,False,0.0
+1981,Poland,Packaging,Supplier_026,2792.54,False,0.0
+1982,USA,IT Hardware,Supplier_019,209385.56,False,0.0
+1983,China,IT Hardware,Supplier_039,71206.51,False,0.0
+1984,Spain,MRO,Supplier_003,149920.64,False,0.0
+1985,Brazil,Packaging,Supplier_018,249213.73,False,0.0
+1986,China,Marketing Services,Supplier_014,124008.87,False,0.0
+1987,China,Packaging,Supplier_022,38599.21,False,0.0
+1988,Spain,Marketing Services,Supplier_015,175251.65,True,19.4
+1989,Poland,MRO,Supplier_032,181985.17,False,0.0
+1990,Spain,Marketing Services,Supplier_011,247770.27,False,0.0
+1991,USA,Raw Materials,Supplier_031,247583.42,False,0.0
+1992,China,Packaging,Supplier_034,181825.27,False,0.0
+1993,Poland,Marketing Services,Supplier_036,98746.23,True,17.3
+1994,India,MRO,Supplier_004,212527.53,False,0.0
+1995,China,Marketing Services,Supplier_011,144500.77,False,0.0
+1996,China,Logistics,Supplier_010,52836.7,False,0.0
+1997,Poland,Marketing Services,Supplier_001,90875.33,False,0.0
+1998,Germany,Marketing Services,Supplier_010,94450.67,False,0.0
+1999,Brazil,MRO,Supplier_011,231533.34,True,21.5
+2000,Poland,Packaging,Supplier_008,245079.05,False,0.0
+2001,India,Raw Materials,Supplier_010,156929.65,False,0.0
+2002,Germany,Packaging,Supplier_016,99462.88,False,0.0
+2003,India,IT Hardware,Supplier_025,194074.53,False,0.0
+2004,Brazil,Marketing Services,Supplier_006,194543.84,False,0.0
+2005,Brazil,Raw Materials,Supplier_018,158267.21,False,0.0
+2006,Germany,Packaging,Supplier_008,21117.93,False,0.0
+2007,Brazil,Facility Services,Supplier_015,6245.18,False,0.0
+2008,India,Raw Materials,Supplier_018,173584.6,True,14.3
+2009,China,Raw Materials,Supplier_028,74941.66,True,9.2
+2010,Brazil,MRO,Supplier_035,46630.02,False,0.0
+2011,Germany,Raw Materials,Supplier_036,204456.98,False,0.0
+2012,India,Raw Materials,Supplier_005,129965.83,False,0.0
+2013,Brazil,MRO,Supplier_008,188500.3,False,0.0
+2014,Brazil,Packaging,Supplier_012,215569.86,False,0.0
+2015,Germany,Facility Services,Supplier_029,200227.99,True,5.4
+2016,Poland,Marketing Services,Supplier_011,22411.32,False,0.0
+2017,Spain,Packaging,Supplier_006,244992.14,False,0.0
+2018,USA,Facility Services,Supplier_011,106051.31,False,0.0
+2019,Germany,IT Hardware,Supplier_020,12018.48,False,0.0
+2020,Spain,Logistics,Supplier_035,111507.61,False,0.0
+2021,Brazil,Logistics,Supplier_034,227740.4,False,0.0
+2022,India,Facility Services,Supplier_033,52854.96,True,18.6
+2023,Poland,Packaging,Supplier_013,35846.0,False,0.0
+2024,Poland,IT Hardware,Supplier_039,138241.62,False,0.0
+2025,USA,IT Hardware,Supplier_040,105792.75,False,0.0
+2026,USA,Raw Materials,Supplier_011,100314.81,True,7.8
+2027,China,Marketing Services,Supplier_010,134208.13,True,16.9
+2028,Brazil,Marketing Services,Supplier_013,178754.02,False,0.0
+2029,Brazil,MRO,Supplier_033,151433.7,False,0.0
+2030,Poland,Logistics,Supplier_028,95046.0,False,0.0
+2031,Poland,Packaging,Supplier_018,31593.0,True,13.4
+2032,Germany,Logistics,Supplier_006,91023.46,False,0.0
+2033,USA,IT Hardware,Supplier_015,68774.87,True,21.6
+2034,Poland,Raw Materials,Supplier_007,195792.04,True,13.0
+2035,USA,Facility Services,Supplier_032,24337.37,False,0.0
+2036,India,MRO,Supplier_019,138109.79,False,0.0
+2037,Germany,IT Hardware,Supplier_021,236654.32,False,0.0
+2038,USA,MRO,Supplier_035,138142.09,False,0.0
+2039,China,Raw Materials,Supplier_038,32329.26,True,12.8
+2040,Poland,Marketing Services,Supplier_009,36096.2,False,0.0
+2041,USA,Packaging,Supplier_024,177021.85,False,0.0
+2042,India,Raw Materials,Supplier_030,46184.58,False,0.0
+2043,Spain,Raw Materials,Supplier_033,72061.51,False,0.0
+2044,India,Marketing Services,Supplier_015,76644.26,False,0.0
+2045,USA,Raw Materials,Supplier_021,211388.78,False,0.0
+2046,Germany,Marketing Services,Supplier_016,236244.3,True,4.1
+2047,Brazil,Logistics,Supplier_036,232432.46,False,0.0
+2048,Germany,Raw Materials,Supplier_033,233144.13,True,12.5
+2049,Brazil,Marketing Services,Supplier_035,174621.55,False,0.0
+2050,India,IT Hardware,Supplier_001,178682.94,False,0.0
+2051,Brazil,Logistics,Supplier_016,248558.38,False,0.0
+2052,Spain,Facility Services,Supplier_039,11067.82,False,0.0
+2053,Poland,Marketing Services,Supplier_034,225997.76,True,10.0
+2054,Poland,Facility Services,Supplier_023,238144.66,False,0.0
+2055,China,IT Hardware,Supplier_024,242447.24,False,0.0
+2056,Brazil,IT Hardware,Supplier_035,212768.87,False,0.0
+2057,USA,Logistics,Supplier_031,73739.49,False,0.0
+2058,Brazil,Marketing Services,Supplier_037,98708.56,False,0.0
+2059,Brazil,Facility Services,Supplier_003,233885.89,False,0.0
+2060,Spain,Raw Materials,Supplier_004,89258.14,False,0.0
+2061,USA,Logistics,Supplier_023,27237.43,False,0.0
+2062,Brazil,IT Hardware,Supplier_026,88955.81,True,12.3
+2063,Germany,Facility Services,Supplier_033,224678.23,False,0.0
+2064,China,Packaging,Supplier_010,192477.18,False,0.0
+2065,China,Raw Materials,Supplier_024,75171.6,False,0.0
+2066,Poland,Facility Services,Supplier_018,27619.4,False,0.0
+2067,Spain,Raw Materials,Supplier_011,35398.66,False,0.0
+2068,Germany,Logistics,Supplier_013,28111.08,False,0.0
+2069,Poland,Raw Materials,Supplier_027,186109.03,False,0.0
+2070,Poland,Marketing Services,Supplier_013,237119.77,False,0.0
+2071,USA,Packaging,Supplier_027,122522.42,False,0.0
+2072,Brazil,Marketing Services,Supplier_009,81559.48,False,0.0
+2073,China,Facility Services,Supplier_025,33288.71,False,0.0
+2074,Spain,Packaging,Supplier_009,39307.73,False,0.0
+2075,Spain,Marketing Services,Supplier_016,13483.94,False,0.0
+2076,China,Facility Services,Supplier_001,108864.96,False,0.0
+2077,China,Packaging,Supplier_028,62312.95,True,12.7
+2078,Poland,Logistics,Supplier_008,216109.62,False,0.0
+2079,Poland,Marketing Services,Supplier_028,50003.91,False,0.0
+2080,Spain,Packaging,Supplier_033,152969.56,False,0.0
+2081,Spain,Facility Services,Supplier_010,57731.36,True,3.7
+2082,Poland,IT Hardware,Supplier_028,4906.51,False,0.0
+2083,Spain,Packaging,Supplier_025,102120.65,False,0.0
+2084,Brazil,IT Hardware,Supplier_015,84376.37,False,0.0
+2085,India,Raw Materials,Supplier_004,76420.35,False,0.0
+2086,USA,Logistics,Supplier_027,62118.67,False,0.0
+2087,Poland,Packaging,Supplier_001,13506.59,False,0.0
+2088,Poland,Logistics,Supplier_031,70399.76,False,0.0
+2089,China,IT Hardware,Supplier_017,237107.88,False,0.0
+2090,USA,Packaging,Supplier_007,167402.41,False,0.0
+2091,Spain,MRO,Supplier_009,83137.33,False,0.0
+2092,USA,Marketing Services,Supplier_038,132451.08,False,0.0
+2093,Brazil,Logistics,Supplier_014,146289.64,True,5.0
+2094,Brazil,Marketing Services,Supplier_039,30528.41,False,0.0
+2095,Brazil,MRO,Supplier_013,48635.41,False,0.0
+2096,Germany,Packaging,Supplier_035,154943.09,False,0.0
+2097,China,MRO,Supplier_013,133622.61,True,5.4
+2098,China,Facility Services,Supplier_017,222950.87,False,0.0
+2099,Spain,Facility Services,Supplier_023,223780.8,False,0.0
+2100,Brazil,Packaging,Supplier_028,17393.27,False,0.0
+2101,India,MRO,Supplier_002,42150.31,False,0.0
+2102,Poland,Logistics,Supplier_003,238972.83,True,21.5
+2103,Poland,Marketing Services,Supplier_026,124008.96,False,0.0
+2104,India,Packaging,Supplier_011,109717.36,False,0.0
+2105,India,MRO,Supplier_025,100511.82,False,0.0
+2106,Poland,Packaging,Supplier_011,143188.55,False,0.0
+2107,Germany,MRO,Supplier_033,114132.53,False,0.0
+2108,India,Logistics,Supplier_020,213192.53,False,0.0
+2109,USA,Facility Services,Supplier_008,43191.72,True,7.5
+2110,Germany,Marketing Services,Supplier_010,235540.48,False,0.0
+2111,Poland,Logistics,Supplier_004,160782.07,False,0.0
+2112,Spain,IT Hardware,Supplier_035,29488.12,False,0.0
+2113,Brazil,Facility Services,Supplier_024,81478.19,False,0.0
+2114,India,Logistics,Supplier_009,102381.55,False,0.0
+2115,USA,Packaging,Supplier_001,206070.98,False,0.0
+2116,USA,IT Hardware,Supplier_017,242915.37,False,0.0
+2117,Spain,MRO,Supplier_038,27057.46,False,0.0
+2118,China,Marketing Services,Supplier_017,217571.43,False,0.0
+2119,India,IT Hardware,Supplier_029,55549.44,False,0.0
+2120,India,Marketing Services,Supplier_026,39332.55,False,0.0
+2121,Brazil,Raw Materials,Supplier_024,37509.38,False,0.0
+2122,China,IT Hardware,Supplier_030,46664.49,False,0.0
+2123,Poland,Facility Services,Supplier_032,235867.09,False,0.0
+2124,USA,Packaging,Supplier_020,41148.2,True,10.5
+2125,India,IT Hardware,Supplier_005,36308.83,False,0.0
+2126,China,Marketing Services,Supplier_026,25508.33,False,0.0
+2127,Brazil,MRO,Supplier_001,151021.73,False,0.0
+2128,Germany,Packaging,Supplier_001,190979.72,False,0.0
+2129,Germany,IT Hardware,Supplier_016,192644.35,False,0.0
+2130,Brazil,Facility Services,Supplier_001,198203.91,True,18.0
+2131,India,Marketing Services,Supplier_022,213253.69,True,5.6
+2132,Spain,Facility Services,Supplier_029,203958.5,False,0.0
+2133,China,IT Hardware,Supplier_016,14440.94,False,0.0
+2134,Brazil,Facility Services,Supplier_008,5791.37,True,13.3
+2135,Germany,Facility Services,Supplier_027,35887.84,False,0.0
+2136,Germany,IT Hardware,Supplier_028,96653.07,False,0.0
+2137,USA,IT Hardware,Supplier_025,171848.19,False,0.0
+2138,Germany,Raw Materials,Supplier_011,247696.63,False,0.0
+2139,USA,Logistics,Supplier_005,154116.34,True,20.5
+2140,Germany,Packaging,Supplier_039,38200.19,False,0.0
+2141,USA,Facility Services,Supplier_012,170018.61,True,15.7
+2142,USA,Facility Services,Supplier_019,87422.23,True,20.4
+2143,Brazil,Logistics,Supplier_017,202774.49,False,0.0
+2144,Germany,MRO,Supplier_001,215497.64,False,0.0
+2145,Spain,Marketing Services,Supplier_010,80403.87,False,0.0
+2146,Brazil,MRO,Supplier_031,203755.12,True,11.1
+2147,Brazil,Logistics,Supplier_010,23066.53,False,0.0
+2148,Poland,MRO,Supplier_025,88475.89,False,0.0
+2149,China,Marketing Services,Supplier_027,150634.91,False,0.0
+2150,Poland,MRO,Supplier_016,96104.71,False,0.0
+2151,India,Facility Services,Supplier_032,133352.37,False,0.0
+2152,China,Packaging,Supplier_038,178872.8,False,0.0
+2153,Spain,Marketing Services,Supplier_015,175921.78,False,0.0
+2154,Germany,IT Hardware,Supplier_002,90918.41,False,0.0
+2155,Poland,Packaging,Supplier_004,227884.8,False,0.0
+2156,Spain,MRO,Supplier_009,74026.97,True,19.2
+2157,China,IT Hardware,Supplier_014,207041.54,True,5.6
+2158,Brazil,Marketing Services,Supplier_010,94676.47,True,21.3
+2159,USA,Packaging,Supplier_007,165855.46,True,18.9
+2160,Spain,IT Hardware,Supplier_002,37148.22,True,7.7
+2161,Germany,Facility Services,Supplier_027,37854.45,False,0.0
+2162,Brazil,IT Hardware,Supplier_034,174791.7,False,0.0
+2163,China,Marketing Services,Supplier_022,111271.42,False,0.0
+2164,Germany,Logistics,Supplier_008,39393.89,False,0.0
+2165,Germany,Facility Services,Supplier_012,126072.21,True,18.8
+2166,Brazil,Raw Materials,Supplier_036,177995.99,False,0.0
+2167,India,Facility Services,Supplier_020,177483.53,False,0.0
+2168,Poland,Logistics,Supplier_006,130614.51,False,0.0
+2169,Poland,Marketing Services,Supplier_014,100400.4,True,10.5
+2170,Spain,Marketing Services,Supplier_036,151468.31,True,16.2
+2171,China,Logistics,Supplier_026,206899.79,True,18.3
+2172,Brazil,Raw Materials,Supplier_013,67844.93,True,9.9
+2173,Spain,MRO,Supplier_022,7498.19,False,0.0
+2174,India,Packaging,Supplier_005,53371.53,True,20.3
+2175,Poland,Facility Services,Supplier_013,159778.05,True,8.1
+2176,India,Facility Services,Supplier_003,141152.96,False,0.0
+2177,Germany,Packaging,Supplier_021,23756.13,False,0.0
+2178,USA,MRO,Supplier_019,239705.39,False,0.0
+2179,USA,MRO,Supplier_026,181559.19,False,0.0
+2180,Brazil,Marketing Services,Supplier_007,83163.89,False,0.0
+2181,India,Packaging,Supplier_033,201969.84,True,14.2
+2182,China,Raw Materials,Supplier_038,217268.68,True,6.1
+2183,Brazil,Raw Materials,Supplier_006,221358.37,True,16.7
+2184,Poland,MRO,Supplier_010,192322.02,True,21.3
+2185,India,Marketing Services,Supplier_039,163023.03,False,0.0
+2186,USA,Raw Materials,Supplier_009,85085.67,False,0.0
+2187,Spain,Raw Materials,Supplier_003,222724.64,False,0.0
+2188,China,IT Hardware,Supplier_014,249253.87,False,0.0
+2189,Poland,Facility Services,Supplier_032,24802.81,True,17.6
+2190,USA,Facility Services,Supplier_006,124978.61,False,0.0
+2191,Poland,Logistics,Supplier_011,17506.38,False,0.0
+2192,USA,Packaging,Supplier_005,45206.97,False,0.0
+2193,USA,Raw Materials,Supplier_017,190905.02,False,0.0
+2194,Poland,Packaging,Supplier_037,122320.62,False,0.0
+2195,USA,Raw Materials,Supplier_027,214321.74,False,0.0
+2196,Poland,Raw Materials,Supplier_024,128363.57,False,0.0
+2197,USA,Logistics,Supplier_006,170709.12,False,0.0
+2198,USA,Marketing Services,Supplier_003,155343.12,False,0.0
+2199,Brazil,MRO,Supplier_016,175086.45,False,0.0
+2200,Poland,MRO,Supplier_007,73019.82,True,10.6
+2201,Germany,IT Hardware,Supplier_025,218602.64,False,0.0
+2202,USA,Raw Materials,Supplier_030,160799.88,False,0.0
+2203,China,Packaging,Supplier_006,45478.2,True,21.2
+2204,China,MRO,Supplier_028,50268.01,False,0.0
+2205,USA,Logistics,Supplier_039,121830.61,False,0.0
+2206,China,Packaging,Supplier_018,113917.37,False,0.0
+2207,China,IT Hardware,Supplier_014,80386.56,True,14.4
+2208,China,Packaging,Supplier_024,197495.0,False,0.0
+2209,Poland,Packaging,Supplier_014,217071.14,False,0.0
+2210,Brazil,Raw Materials,Supplier_018,63391.79,True,5.7
+2211,USA,Raw Materials,Supplier_006,74935.03,False,0.0
+2212,Spain,Raw Materials,Supplier_034,53919.17,False,0.0
+2213,Poland,MRO,Supplier_004,23564.09,False,0.0
+2214,USA,MRO,Supplier_020,41551.05,False,0.0
+2215,China,Raw Materials,Supplier_031,134108.82,False,0.0
+2216,Brazil,Raw Materials,Supplier_023,228193.16,False,0.0
+2217,Spain,Packaging,Supplier_036,195876.56,False,0.0
+2218,Germany,Marketing Services,Supplier_038,154319.84,False,0.0
+2219,Spain,Marketing Services,Supplier_021,4039.6,False,0.0
+2220,Poland,Raw Materials,Supplier_021,28844.92,False,0.0
+2221,China,Logistics,Supplier_034,180710.37,False,0.0
+2222,Spain,MRO,Supplier_009,158756.12,False,0.0
+2223,India,Packaging,Supplier_003,55046.38,False,0.0
+2224,China,Marketing Services,Supplier_035,193708.91,False,0.0
+2225,Poland,Logistics,Supplier_014,238118.03,False,0.0
+2226,India,Packaging,Supplier_024,203537.95,True,20.0
+2227,India,MRO,Supplier_008,174979.63,False,0.0
+2228,China,Raw Materials,Supplier_027,88256.38,False,0.0
+2229,China,Facility Services,Supplier_022,28788.31,True,11.1
+2230,Poland,Facility Services,Supplier_039,41082.96,False,0.0
+2231,USA,MRO,Supplier_028,158709.75,False,0.0
+2232,Spain,Packaging,Supplier_006,201581.97,True,15.3
+2233,India,Raw Materials,Supplier_007,124353.03,False,0.0
+2234,India,Packaging,Supplier_029,126088.7,False,0.0
+2235,Brazil,Logistics,Supplier_027,53361.85,False,0.0
+2236,India,Raw Materials,Supplier_008,49292.28,False,0.0
+2237,Germany,Logistics,Supplier_030,103527.22,False,0.0
+2238,Brazil,MRO,Supplier_026,2397.48,False,0.0
+2239,Poland,Facility Services,Supplier_019,67268.48,False,0.0
+2240,USA,MRO,Supplier_027,168488.55,True,20.3
+2241,Germany,Packaging,Supplier_002,38767.15,False,0.0
+2242,Spain,Facility Services,Supplier_039,79709.01,True,13.9
+2243,China,IT Hardware,Supplier_036,243385.84,False,0.0
+2244,Brazil,Raw Materials,Supplier_004,200432.25,False,0.0
+2245,Poland,Marketing Services,Supplier_025,244350.23,True,20.2
+2246,India,IT Hardware,Supplier_028,58126.89,False,0.0
+2247,Poland,Facility Services,Supplier_008,158044.55,False,0.0
+2248,Spain,MRO,Supplier_017,209415.8,True,9.1
+2249,Germany,Packaging,Supplier_002,109636.55,False,0.0
+2250,India,IT Hardware,Supplier_002,154715.86,False,0.0
+2251,Germany,Facility Services,Supplier_025,6809.82,False,0.0
+2252,China,Marketing Services,Supplier_023,47045.52,False,0.0
+2253,Poland,Logistics,Supplier_013,134086.6,False,0.0
+2254,Spain,MRO,Supplier_025,192712.7,False,0.0
+2255,USA,Packaging,Supplier_010,157045.78,False,0.0
+2256,India,MRO,Supplier_007,28177.41,False,0.0
+2257,Germany,Packaging,Supplier_010,70974.53,False,0.0
+2258,Germany,Packaging,Supplier_032,211233.59,False,0.0
+2259,Poland,Raw Materials,Supplier_007,123013.72,True,4.4
+2260,Brazil,Packaging,Supplier_014,171990.43,False,0.0
+2261,USA,Marketing Services,Supplier_029,202232.99,True,3.2
+2262,Poland,Marketing Services,Supplier_037,157987.74,False,0.0
+2263,Germany,Logistics,Supplier_023,121235.79,False,0.0
+2264,India,Packaging,Supplier_011,130676.26,False,0.0
+2265,Germany,IT Hardware,Supplier_039,7874.03,True,12.7
+2266,Poland,IT Hardware,Supplier_024,29139.72,False,0.0
+2267,USA,IT Hardware,Supplier_015,21318.97,False,0.0
+2268,Poland,Logistics,Supplier_018,120652.93,False,0.0
+2269,USA,Marketing Services,Supplier_036,163155.17,False,0.0
+2270,Spain,Raw Materials,Supplier_028,128407.81,False,0.0
+2271,Poland,Logistics,Supplier_012,49870.17,False,0.0
+2272,Brazil,Logistics,Supplier_026,26172.2,False,0.0
+2273,India,Logistics,Supplier_011,198627.83,False,0.0
+2274,China,Raw Materials,Supplier_029,106222.46,False,0.0
+2275,Spain,Logistics,Supplier_040,27336.0,False,0.0
+2276,Poland,Facility Services,Supplier_023,93803.14,False,0.0
+2277,Germany,Raw Materials,Supplier_011,222417.7,False,0.0
+2278,USA,Facility Services,Supplier_027,73721.65,False,0.0
+2279,Brazil,Facility Services,Supplier_023,99877.51,True,18.4
+2280,China,MRO,Supplier_012,89757.26,True,15.5
+2281,USA,IT Hardware,Supplier_021,31014.75,False,0.0
+2282,Germany,Marketing Services,Supplier_022,53836.22,False,0.0
+2283,USA,IT Hardware,Supplier_036,17025.67,False,0.0
+2284,Poland,Facility Services,Supplier_014,26178.59,False,0.0
+2285,India,MRO,Supplier_005,143700.13,False,0.0
+2286,Brazil,MRO,Supplier_028,79786.93,False,0.0
+2287,Poland,Packaging,Supplier_032,124913.42,False,0.0
+2288,China,Packaging,Supplier_008,113469.88,False,0.0
+2289,India,Raw Materials,Supplier_016,144315.25,False,0.0
+2290,Brazil,MRO,Supplier_037,246994.71,False,0.0
+2291,USA,IT Hardware,Supplier_026,9733.54,False,0.0
+2292,India,Packaging,Supplier_022,161371.53,True,4.8
+2293,Spain,Raw Materials,Supplier_020,69031.05,False,0.0
+2294,China,Packaging,Supplier_036,193766.05,False,0.0
+2295,Germany,Raw Materials,Supplier_020,174266.01,False,0.0
+2296,Spain,Marketing Services,Supplier_008,210847.37,False,0.0
+2297,Germany,Packaging,Supplier_015,12434.64,True,5.0
+2298,USA,MRO,Supplier_028,56972.14,True,16.8
+2299,Spain,Logistics,Supplier_035,247396.47,False,0.0
+2300,Spain,Packaging,Supplier_017,220888.18,True,3.9
+2301,USA,Packaging,Supplier_017,82667.58,False,0.0
+2302,Spain,Raw Materials,Supplier_018,174816.88,False,0.0
+2303,India,Raw Materials,Supplier_008,32009.03,False,0.0
+2304,Spain,Facility Services,Supplier_027,159407.46,False,0.0
+2305,India,Facility Services,Supplier_016,144682.24,False,0.0
+2306,USA,Logistics,Supplier_031,56844.71,False,0.0
+2307,USA,Marketing Services,Supplier_006,88575.92,False,0.0
+2308,Poland,Marketing Services,Supplier_014,173893.78,True,12.4
+2309,Poland,Packaging,Supplier_014,117303.52,False,0.0
+2310,China,Packaging,Supplier_022,52561.03,False,0.0
+2311,India,Facility Services,Supplier_021,190241.75,False,0.0
+2312,China,Marketing Services,Supplier_010,212027.84,True,5.5
+2313,USA,Raw Materials,Supplier_029,217030.77,False,0.0
+2314,Spain,Raw Materials,Supplier_013,17625.51,False,0.0
+2315,Brazil,Logistics,Supplier_037,162271.55,True,19.6
+2316,Brazil,Packaging,Supplier_016,4638.69,False,0.0
+2317,USA,Packaging,Supplier_031,165640.43,False,0.0
+2318,USA,Packaging,Supplier_036,21474.66,False,0.0
+2319,Poland,Raw Materials,Supplier_033,107996.68,False,0.0
+2320,China,Logistics,Supplier_024,24904.27,False,0.0
+2321,Brazil,Raw Materials,Supplier_013,73854.47,False,0.0
+2322,India,Logistics,Supplier_034,152058.31,False,0.0
+2323,Germany,Marketing Services,Supplier_004,161763.04,False,0.0
+2324,Poland,Packaging,Supplier_004,223817.09,False,0.0
+2325,Poland,Packaging,Supplier_035,25707.48,False,0.0
+2326,India,Marketing Services,Supplier_026,98281.07,True,16.9
+2327,Brazil,Logistics,Supplier_032,51823.49,False,0.0
+2328,USA,Marketing Services,Supplier_019,176610.41,False,0.0
+2329,Germany,Packaging,Supplier_012,126058.42,False,0.0
+2330,China,Marketing Services,Supplier_020,213214.7,False,0.0
+2331,Poland,Logistics,Supplier_005,42078.04,False,0.0
+2332,China,IT Hardware,Supplier_001,166674.83,False,0.0
+2333,Germany,IT Hardware,Supplier_017,220373.75,True,17.4
+2334,Germany,Facility Services,Supplier_023,242400.61,False,0.0
+2335,China,MRO,Supplier_016,118405.78,True,3.3
+2336,Brazil,Logistics,Supplier_015,131554.66,True,5.8
+2337,Germany,Packaging,Supplier_020,201071.21,False,0.0
+2338,China,Marketing Services,Supplier_023,247453.38,False,0.0
+2339,China,Logistics,Supplier_024,114958.32,False,0.0
+2340,USA,Marketing Services,Supplier_022,222897.42,False,0.0
+2341,Spain,MRO,Supplier_039,121346.53,False,0.0
+2342,India,Marketing Services,Supplier_002,37401.15,False,0.0
+2343,Poland,Marketing Services,Supplier_010,89620.0,True,14.0
+2344,Brazil,Raw Materials,Supplier_024,51973.73,True,20.5
+2345,China,Marketing Services,Supplier_007,241380.54,False,0.0
+2346,Brazil,Facility Services,Supplier_029,246839.25,False,0.0
+2347,Poland,Logistics,Supplier_023,222054.73,False,0.0
+2348,China,Logistics,Supplier_020,48047.88,False,0.0
+2349,Brazil,Logistics,Supplier_040,31178.84,False,0.0
+2350,India,MRO,Supplier_023,72457.93,False,0.0
+2351,China,Marketing Services,Supplier_010,116846.21,True,21.4
+2352,India,Facility Services,Supplier_011,76259.58,False,0.0
+2353,Spain,Logistics,Supplier_001,113737.62,False,0.0
+2354,Spain,Facility Services,Supplier_008,13771.72,False,0.0
+2355,China,Logistics,Supplier_001,12950.56,True,19.7
+2356,Spain,MRO,Supplier_033,166498.84,False,0.0
+2357,Poland,Packaging,Supplier_018,36089.74,False,0.0
+2358,China,Facility Services,Supplier_006,73055.11,True,20.7
+2359,Poland,MRO,Supplier_025,105929.54,False,0.0
+2360,Germany,Logistics,Supplier_020,149461.18,True,11.3
+2361,USA,MRO,Supplier_038,35224.5,False,0.0
+2362,USA,IT Hardware,Supplier_027,138793.8,False,0.0
+2363,Germany,Logistics,Supplier_037,231816.1,False,0.0
+2364,Poland,Raw Materials,Supplier_028,24462.55,False,0.0
+2365,Brazil,Logistics,Supplier_033,233752.51,False,0.0
+2366,China,Logistics,Supplier_028,116904.86,False,0.0
+2367,China,Packaging,Supplier_036,7092.32,False,0.0
+2368,Germany,MRO,Supplier_009,153994.53,False,0.0
+2369,Poland,Facility Services,Supplier_033,93591.23,False,0.0
+2370,India,Logistics,Supplier_004,188956.13,False,0.0
+2371,China,Marketing Services,Supplier_001,115970.55,False,0.0
+2372,India,Raw Materials,Supplier_004,21622.44,False,0.0
+2373,Brazil,Packaging,Supplier_022,148787.75,False,0.0
+2374,India,Raw Materials,Supplier_022,216146.37,True,14.1
+2375,India,Marketing Services,Supplier_004,175542.38,False,0.0
+2376,India,Marketing Services,Supplier_032,34532.49,False,0.0
+2377,Brazil,MRO,Supplier_010,75572.61,False,0.0
+2378,Germany,MRO,Supplier_032,156104.15,False,0.0
+2379,Germany,Packaging,Supplier_010,151145.77,True,4.8
+2380,Poland,Packaging,Supplier_031,6651.77,False,0.0
+2381,China,Packaging,Supplier_008,75330.98,False,0.0
+2382,Poland,MRO,Supplier_016,210509.34,False,0.0
+2383,Spain,Facility Services,Supplier_029,214898.82,False,0.0
+2384,China,IT Hardware,Supplier_002,46609.56,False,0.0
+2385,Brazil,IT Hardware,Supplier_011,128122.99,False,0.0
+2386,Poland,Raw Materials,Supplier_031,72864.03,False,0.0
+2387,India,Raw Materials,Supplier_024,167091.07,False,0.0
+2388,Brazil,MRO,Supplier_007,116258.94,False,0.0
+2389,Poland,Packaging,Supplier_019,114542.03,False,0.0
+2390,Germany,Facility Services,Supplier_020,9003.84,False,0.0
+2391,Brazil,Facility Services,Supplier_029,11136.63,False,0.0
+2392,Poland,Raw Materials,Supplier_030,69587.56,False,0.0
+2393,USA,Facility Services,Supplier_033,53089.64,False,0.0
+2394,India,Raw Materials,Supplier_033,16160.06,False,0.0
+2395,USA,Marketing Services,Supplier_037,85153.12,False,0.0
+2396,Spain,IT Hardware,Supplier_018,196347.75,False,0.0
+2397,China,Packaging,Supplier_031,94442.42,False,0.0
+2398,Brazil,IT Hardware,Supplier_037,177270.8,False,0.0
+2399,Brazil,Facility Services,Supplier_017,32790.78,False,0.0
+2400,India,Logistics,Supplier_038,154560.02,False,0.0
+2401,Germany,Packaging,Supplier_011,58310.23,False,0.0
+2402,China,Marketing Services,Supplier_031,81253.02,False,0.0
+2403,Spain,MRO,Supplier_016,26805.24,False,0.0
+2404,Brazil,Raw Materials,Supplier_027,230632.76,True,7.8
+2405,Germany,MRO,Supplier_005,110661.35,False,0.0
+2406,Brazil,MRO,Supplier_002,230925.94,False,0.0
+2407,Brazil,Raw Materials,Supplier_025,33737.55,False,0.0
+2408,India,IT Hardware,Supplier_013,63497.49,False,0.0
+2409,USA,IT Hardware,Supplier_013,185667.4,False,0.0
+2410,India,MRO,Supplier_013,21961.57,True,21.2
+2411,Germany,IT Hardware,Supplier_003,202597.21,False,0.0
+2412,USA,MRO,Supplier_027,142289.61,False,0.0
+2413,USA,IT Hardware,Supplier_034,124295.78,False,0.0
+2414,India,MRO,Supplier_031,125462.15,False,0.0
+2415,India,MRO,Supplier_009,200498.17,False,0.0
+2416,Brazil,Raw Materials,Supplier_005,142503.53,True,12.8
+2417,Germany,Packaging,Supplier_032,58028.09,False,0.0
+2418,USA,Packaging,Supplier_015,205421.29,False,0.0
+2419,Spain,Logistics,Supplier_025,175966.69,True,19.6
+2420,USA,Packaging,Supplier_035,144051.29,False,0.0
+2421,India,Facility Services,Supplier_020,100105.3,True,16.3
+2422,Germany,Facility Services,Supplier_031,234263.26,False,0.0
+2423,Brazil,Packaging,Supplier_003,84842.29,False,0.0
+2424,USA,MRO,Supplier_004,35252.51,False,0.0
+2425,Brazil,Logistics,Supplier_004,59286.49,True,21.0
+2426,India,Marketing Services,Supplier_003,86788.47,True,10.9
+2427,Brazil,Facility Services,Supplier_006,221935.9,False,0.0
+2428,Poland,Logistics,Supplier_003,26463.27,False,0.0
+2429,Poland,Marketing Services,Supplier_023,108163.13,False,0.0
+2430,Spain,IT Hardware,Supplier_002,232846.01,True,17.9
+2431,Poland,Facility Services,Supplier_039,215143.47,False,0.0
+2432,Brazil,Packaging,Supplier_036,120802.25,False,0.0
+2433,China,Marketing Services,Supplier_009,107714.8,False,0.0
+2434,Poland,Packaging,Supplier_029,29939.14,False,0.0
+2435,USA,Logistics,Supplier_013,86109.85,False,0.0
+2436,Poland,IT Hardware,Supplier_006,147360.06,False,0.0
+2437,Brazil,MRO,Supplier_035,142228.13,False,0.0
+2438,Germany,MRO,Supplier_016,203249.16,True,5.4
+2439,Poland,Logistics,Supplier_003,78874.41,False,0.0
+2440,Poland,Logistics,Supplier_009,151727.9,False,0.0
+2441,Germany,Marketing Services,Supplier_005,19556.28,False,0.0
+2442,Poland,Raw Materials,Supplier_023,224461.22,False,0.0
+2443,China,Marketing Services,Supplier_020,235386.03,False,0.0
+2444,USA,MRO,Supplier_016,131947.62,False,0.0
+2445,Brazil,Facility Services,Supplier_033,26542.35,False,0.0
+2446,China,Marketing Services,Supplier_040,121808.82,True,20.3
+2447,Spain,Facility Services,Supplier_015,76582.33,False,0.0
+2448,Germany,Logistics,Supplier_010,9448.99,False,0.0
+2449,China,Marketing Services,Supplier_030,238284.72,True,18.9
+2450,USA,Logistics,Supplier_038,96352.08,False,0.0
+2451,Germany,Packaging,Supplier_018,213716.27,False,0.0
+2452,Germany,MRO,Supplier_025,96473.48,True,6.9
+2453,Poland,Marketing Services,Supplier_028,133356.74,False,0.0
+2454,Germany,Facility Services,Supplier_023,234337.36,False,0.0
+2455,Spain,Logistics,Supplier_017,202655.8,False,0.0
+2456,Spain,Packaging,Supplier_022,181583.68,False,0.0
+2457,Spain,Raw Materials,Supplier_004,201945.48,False,0.0
+2458,Brazil,Marketing Services,Supplier_019,214699.27,False,0.0
+2459,China,Raw Materials,Supplier_037,179945.44,False,0.0
+2460,USA,IT Hardware,Supplier_025,117099.45,False,0.0
+2461,Poland,IT Hardware,Supplier_001,70534.68,False,0.0
+2462,USA,Packaging,Supplier_016,192949.13,False,0.0
+2463,India,Raw Materials,Supplier_003,154079.04,False,0.0
+2464,Brazil,Logistics,Supplier_039,3578.61,False,0.0
+2465,Brazil,Logistics,Supplier_017,211974.37,False,0.0
+2466,Germany,Raw Materials,Supplier_001,116876.66,False,0.0
+2467,China,Marketing Services,Supplier_036,54851.7,True,20.8
+2468,USA,Facility Services,Supplier_036,78849.62,True,6.4
+2469,Spain,MRO,Supplier_018,65255.43,False,0.0
+2470,Poland,Marketing Services,Supplier_012,37152.0,False,0.0
+2471,Germany,IT Hardware,Supplier_008,163822.91,False,0.0
+2472,India,MRO,Supplier_029,145182.73,True,16.6
+2473,Germany,Marketing Services,Supplier_017,243832.94,True,19.1
+2474,Spain,Logistics,Supplier_035,179720.66,False,0.0
+2475,USA,Packaging,Supplier_005,126981.02,True,4.5
+2476,Poland,Logistics,Supplier_037,93154.16,False,0.0
+2477,China,Packaging,Supplier_028,219025.36,True,9.2
+2478,Spain,Logistics,Supplier_022,243787.16,False,0.0
+2479,USA,Raw Materials,Supplier_019,155668.13,True,3.8
+2480,Poland,Facility Services,Supplier_002,27004.91,False,0.0
+2481,USA,Facility Services,Supplier_033,195975.05,False,0.0
+2482,Poland,Raw Materials,Supplier_038,8633.58,False,0.0
+2483,China,MRO,Supplier_006,238817.25,False,0.0
+2484,Poland,Facility Services,Supplier_033,249454.34,False,0.0
+2485,Brazil,Raw Materials,Supplier_035,183394.89,False,0.0
+2486,India,MRO,Supplier_004,151971.95,False,0.0
+2487,India,Raw Materials,Supplier_021,67661.09,False,0.0
+2488,USA,IT Hardware,Supplier_022,61146.8,False,0.0
+2489,USA,IT Hardware,Supplier_030,79046.69,False,0.0
+2490,Brazil,IT Hardware,Supplier_029,183333.18,False,0.0
+2491,USA,Packaging,Supplier_023,140334.05,True,9.9
+2492,China,Facility Services,Supplier_015,112517.52,False,0.0
+2493,India,MRO,Supplier_009,231466.38,False,0.0
+2494,China,Marketing Services,Supplier_038,166642.71,False,0.0
+2495,Spain,Logistics,Supplier_022,78804.16,True,11.0
+2496,Poland,Facility Services,Supplier_032,158341.13,False,0.0
+2497,Poland,Raw Materials,Supplier_001,42109.35,False,0.0
+2498,Spain,Facility Services,Supplier_031,185842.07,True,3.6
+2499,China,Packaging,Supplier_011,247488.4,True,19.5
+2500,China,Raw Materials,Supplier_023,32299.52,False,0.0
+2501,Poland,Marketing Services,Supplier_019,30197.9,False,0.0
+2502,USA,Facility Services,Supplier_039,154349.08,False,0.0
+2503,Germany,Packaging,Supplier_023,237504.8,False,0.0
+2504,Brazil,Raw Materials,Supplier_028,72678.14,False,0.0
+2505,Poland,Marketing Services,Supplier_012,181065.01,False,0.0
+2506,Spain,Facility Services,Supplier_006,38487.97,True,14.3
+2507,Brazil,Marketing Services,Supplier_030,95153.96,False,0.0
+2508,India,Marketing Services,Supplier_038,70185.25,False,0.0
+2509,Poland,Logistics,Supplier_032,85608.74,False,0.0
+2510,India,Facility Services,Supplier_033,211094.32,False,0.0
+2511,USA,Raw Materials,Supplier_021,189446.4,False,0.0
+2512,Germany,MRO,Supplier_014,107919.14,False,0.0
+2513,India,Logistics,Supplier_007,87162.73,True,8.5
+2514,China,Raw Materials,Supplier_015,221394.62,False,0.0
+2515,USA,Facility Services,Supplier_007,231166.71,False,0.0
+2516,Poland,Packaging,Supplier_014,138264.78,False,0.0
+2517,Poland,Packaging,Supplier_039,225684.05,False,0.0
+2518,India,Facility Services,Supplier_013,2162.94,False,0.0
+2519,Germany,Logistics,Supplier_014,70818.46,False,0.0
+2520,China,Marketing Services,Supplier_029,130463.03,False,0.0
+2521,USA,Packaging,Supplier_008,111379.06,False,0.0
+2522,USA,Packaging,Supplier_009,248272.77,False,0.0
+2523,Germany,Logistics,Supplier_006,186197.25,False,0.0
+2524,Germany,Logistics,Supplier_011,127011.51,False,0.0
+2525,Brazil,Marketing Services,Supplier_033,168184.33,True,16.1
+2526,Germany,Raw Materials,Supplier_007,233125.82,False,0.0
+2527,USA,IT Hardware,Supplier_036,165452.04,False,0.0
+2528,Germany,Marketing Services,Supplier_001,61855.48,False,0.0
+2529,Spain,IT Hardware,Supplier_013,66688.87,True,18.5
+2530,Brazil,Raw Materials,Supplier_019,33382.09,False,0.0
+2531,Germany,Facility Services,Supplier_014,1297.83,True,13.6
+2532,Poland,Marketing Services,Supplier_012,10183.78,False,0.0
+2533,India,Raw Materials,Supplier_038,59061.59,False,0.0
+2534,India,Marketing Services,Supplier_012,219533.47,False,0.0
+2535,USA,Marketing Services,Supplier_032,122810.38,False,0.0
+2536,India,Logistics,Supplier_035,120499.28,True,5.1
+2537,Spain,MRO,Supplier_019,105188.71,False,0.0
+2538,Poland,Marketing Services,Supplier_028,29396.89,False,0.0
+2539,USA,Marketing Services,Supplier_008,87220.85,False,0.0
+2540,Poland,MRO,Supplier_031,210110.15,False,0.0
+2541,India,Raw Materials,Supplier_016,7726.16,False,0.0
+2542,Poland,MRO,Supplier_027,15670.41,False,0.0
+2543,USA,Marketing Services,Supplier_021,103101.66,False,0.0
+2544,China,Raw Materials,Supplier_017,228136.0,False,0.0
+2545,Brazil,IT Hardware,Supplier_022,159248.42,True,11.5
+2546,Poland,Facility Services,Supplier_011,134235.27,False,0.0
+2547,Germany,Facility Services,Supplier_040,82756.2,False,0.0
+2548,Germany,Marketing Services,Supplier_002,200702.01,True,16.4
+2549,USA,MRO,Supplier_036,16334.46,True,7.0
+2550,India,IT Hardware,Supplier_011,209618.19,False,0.0
+2551,Brazil,IT Hardware,Supplier_019,200420.71,False,0.0
+2552,USA,Raw Materials,Supplier_014,138461.32,False,0.0
+2553,Germany,Packaging,Supplier_002,188902.89,False,0.0
+2554,India,Raw Materials,Supplier_032,11050.15,False,0.0
+2555,Germany,IT Hardware,Supplier_016,8927.61,False,0.0
+2556,Spain,MRO,Supplier_025,163991.35,True,17.1
+2557,USA,MRO,Supplier_006,19593.51,False,0.0
+2558,Brazil,MRO,Supplier_027,5528.47,False,0.0
+2559,India,Facility Services,Supplier_010,24341.39,False,0.0
+2560,China,IT Hardware,Supplier_039,214896.11,False,0.0
+2561,China,Facility Services,Supplier_002,75887.42,False,0.0
+2562,Germany,Logistics,Supplier_037,118114.39,False,0.0
+2563,Germany,IT Hardware,Supplier_027,140468.57,False,0.0
+2564,Brazil,Facility Services,Supplier_033,61531.2,True,12.4
+2565,China,Logistics,Supplier_035,178787.39,False,0.0
+2566,India,Packaging,Supplier_026,192915.85,False,0.0
+2567,China,Facility Services,Supplier_007,160883.23,False,0.0
+2568,Spain,Marketing Services,Supplier_006,24299.56,True,19.4
+2569,China,Facility Services,Supplier_016,21430.25,False,0.0
+2570,Spain,Raw Materials,Supplier_034,180896.59,False,0.0
+2571,Poland,Packaging,Supplier_032,63379.95,False,0.0
+2572,USA,MRO,Supplier_010,9609.17,False,0.0
+2573,India,Raw Materials,Supplier_001,67402.15,False,0.0
+2574,India,MRO,Supplier_032,136624.39,False,0.0
+2575,Brazil,IT Hardware,Supplier_021,115612.32,False,0.0
+2576,India,MRO,Supplier_006,230346.98,False,0.0
+2577,Germany,Raw Materials,Supplier_009,189343.23,True,17.2
+2578,Poland,IT Hardware,Supplier_029,217502.42,True,19.8
+2579,China,IT Hardware,Supplier_034,122054.75,False,0.0
+2580,India,Raw Materials,Supplier_026,2810.0,True,21.9
+2581,Brazil,Marketing Services,Supplier_018,130858.79,False,0.0
+2582,USA,Facility Services,Supplier_011,35808.64,False,0.0
+2583,Poland,MRO,Supplier_040,238022.84,False,0.0
+2584,India,Logistics,Supplier_031,115988.6,False,0.0
+2585,Brazil,Marketing Services,Supplier_009,41477.43,False,0.0
+2586,China,Packaging,Supplier_021,104367.58,True,4.3
+2587,Germany,Logistics,Supplier_013,50217.28,True,11.7
+2588,Germany,Packaging,Supplier_040,117439.18,True,9.7
+2589,India,IT Hardware,Supplier_023,157391.03,False,0.0
+2590,USA,Logistics,Supplier_028,146324.86,False,0.0
+2591,India,MRO,Supplier_026,233609.83,False,0.0
+2592,Brazil,Marketing Services,Supplier_013,19830.29,True,16.9
+2593,USA,IT Hardware,Supplier_017,141133.11,True,12.9
+2594,Brazil,MRO,Supplier_025,82874.97,False,0.0
+2595,India,Facility Services,Supplier_018,241681.39,False,0.0
+2596,India,Marketing Services,Supplier_031,52722.02,True,7.4
+2597,Poland,Packaging,Supplier_040,37049.67,True,19.6
+2598,USA,Packaging,Supplier_004,34675.24,False,0.0
+2599,China,Marketing Services,Supplier_031,82108.8,False,0.0
+2600,Germany,IT Hardware,Supplier_036,98615.04,False,0.0
+2601,Brazil,Raw Materials,Supplier_023,78284.58,False,0.0
+2602,India,Packaging,Supplier_039,210626.71,False,0.0
+2603,Brazil,MRO,Supplier_018,177981.25,False,0.0
+2604,India,Raw Materials,Supplier_032,173927.39,False,0.0
+2605,Germany,Facility Services,Supplier_028,163196.98,True,19.5
+2606,Spain,Raw Materials,Supplier_023,182258.63,False,0.0
+2607,India,IT Hardware,Supplier_025,93864.36,False,0.0
+2608,Germany,IT Hardware,Supplier_029,90567.35,False,0.0
+2609,India,Logistics,Supplier_022,23980.07,False,0.0
+2610,USA,Facility Services,Supplier_001,151890.22,True,8.2
+2611,China,Raw Materials,Supplier_003,248936.59,False,0.0
+2612,USA,Marketing Services,Supplier_004,242799.6,False,0.0
+2613,Spain,Marketing Services,Supplier_031,249309.28,False,0.0
+2614,China,IT Hardware,Supplier_031,187609.03,False,0.0
+2615,India,MRO,Supplier_007,10029.3,True,20.0
+2616,Poland,Marketing Services,Supplier_012,217792.85,True,11.0
+2617,Spain,Packaging,Supplier_004,111122.81,False,0.0
+2618,USA,Packaging,Supplier_035,69730.8,False,0.0
+2619,Brazil,Facility Services,Supplier_002,83499.91,False,0.0
+2620,USA,Marketing Services,Supplier_011,226478.32,False,0.0
+2621,USA,Facility Services,Supplier_001,235166.02,False,0.0
+2622,Spain,Marketing Services,Supplier_004,16706.25,False,0.0
+2623,India,IT Hardware,Supplier_018,21450.19,False,0.0
+2624,USA,Facility Services,Supplier_013,172334.82,False,0.0
+2625,Brazil,Marketing Services,Supplier_001,78135.55,False,0.0
+2626,Germany,Logistics,Supplier_030,142259.23,False,0.0
+2627,India,Raw Materials,Supplier_006,29507.29,True,16.9
+2628,Poland,Logistics,Supplier_038,156842.92,True,6.2
+2629,Germany,IT Hardware,Supplier_024,115357.1,False,0.0
+2630,Poland,Logistics,Supplier_013,186978.4,False,0.0
+2631,USA,Packaging,Supplier_025,176625.53,True,5.7
+2632,USA,Raw Materials,Supplier_015,208901.18,False,0.0
+2633,Poland,IT Hardware,Supplier_019,65208.85,False,0.0
+2634,Germany,Raw Materials,Supplier_023,144884.69,False,0.0
+2635,Brazil,Facility Services,Supplier_029,207460.27,False,0.0
+2636,Poland,Packaging,Supplier_038,96727.33,False,0.0
+2637,Poland,Marketing Services,Supplier_028,87056.92,False,0.0
+2638,Spain,Logistics,Supplier_014,85874.2,False,0.0
+2639,India,MRO,Supplier_018,23144.0,False,0.0
+2640,USA,IT Hardware,Supplier_030,65581.06,False,0.0
+2641,India,Marketing Services,Supplier_012,119064.85,False,0.0
+2642,USA,Logistics,Supplier_037,94788.58,False,0.0
+2643,Germany,Logistics,Supplier_007,157553.28,False,0.0
+2644,Germany,IT Hardware,Supplier_027,119136.23,False,0.0
+2645,Germany,IT Hardware,Supplier_023,76915.77,False,0.0
+2646,Poland,MRO,Supplier_002,110032.67,False,0.0
+2647,India,Facility Services,Supplier_028,182873.24,False,0.0
+2648,Poland,Logistics,Supplier_024,150435.01,False,0.0
+2649,China,Logistics,Supplier_003,242706.04,False,0.0
+2650,Spain,Facility Services,Supplier_007,105536.0,False,0.0
+2651,India,Raw Materials,Supplier_038,7624.52,False,0.0
+2652,USA,Facility Services,Supplier_034,50016.3,False,0.0
+2653,Spain,IT Hardware,Supplier_009,166019.9,False,0.0
+2654,Germany,Packaging,Supplier_020,198319.43,True,9.6
+2655,China,IT Hardware,Supplier_030,710.38,True,19.8
+2656,USA,Logistics,Supplier_006,46556.12,False,0.0
+2657,China,Packaging,Supplier_016,38957.42,False,0.0
+2658,Spain,Logistics,Supplier_001,119597.35,False,0.0
+2659,China,Facility Services,Supplier_026,174845.55,False,0.0
+2660,Brazil,Raw Materials,Supplier_030,176702.91,False,0.0
+2661,Germany,Raw Materials,Supplier_009,79930.0,False,0.0
+2662,China,MRO,Supplier_021,224556.31,False,0.0
+2663,Brazil,MRO,Supplier_028,149436.25,False,0.0
+2664,USA,Raw Materials,Supplier_038,7210.62,False,0.0
+2665,Poland,MRO,Supplier_016,92598.58,False,0.0
+2666,Spain,Packaging,Supplier_040,149992.96,False,0.0
+2667,Germany,Marketing Services,Supplier_015,34950.94,False,0.0
+2668,Poland,Logistics,Supplier_028,23666.16,False,0.0
+2669,Poland,Raw Materials,Supplier_010,71598.55,False,0.0
+2670,Spain,Raw Materials,Supplier_003,65624.36,False,0.0
+2671,Poland,IT Hardware,Supplier_026,170743.77,False,0.0
+2672,China,MRO,Supplier_006,86898.57,False,0.0
+2673,Brazil,MRO,Supplier_026,200985.79,True,9.1
+2674,India,Facility Services,Supplier_025,171731.51,True,15.4
+2675,Brazil,Raw Materials,Supplier_028,192954.24,False,0.0
+2676,USA,Marketing Services,Supplier_008,151107.19,False,0.0
+2677,China,Facility Services,Supplier_024,195360.38,False,0.0
+2678,Spain,Facility Services,Supplier_024,28362.2,True,11.1
+2679,Spain,Raw Materials,Supplier_006,38021.61,False,0.0
+2680,Brazil,Facility Services,Supplier_017,49804.46,False,0.0
+2681,Brazil,MRO,Supplier_030,109004.57,False,0.0
+2682,Germany,Packaging,Supplier_032,115332.55,True,14.4
+2683,USA,Logistics,Supplier_028,84696.71,False,0.0
+2684,Spain,Packaging,Supplier_035,67175.26,False,0.0
+2685,China,Packaging,Supplier_029,81495.82,False,0.0
+2686,India,Packaging,Supplier_023,183110.13,False,0.0
+2687,China,IT Hardware,Supplier_012,21469.69,True,16.8
+2688,Brazil,Raw Materials,Supplier_028,223232.81,False,0.0
+2689,China,Marketing Services,Supplier_040,61403.13,False,0.0
+2690,Spain,Marketing Services,Supplier_034,142482.54,True,9.2
+2691,Germany,IT Hardware,Supplier_039,244222.41,False,0.0
+2692,Germany,Raw Materials,Supplier_033,245076.49,True,20.6
+2693,Brazil,Logistics,Supplier_028,100484.53,False,0.0
+2694,Brazil,Logistics,Supplier_006,209294.9,False,0.0
+2695,Germany,MRO,Supplier_013,142938.33,False,0.0
+2696,India,Facility Services,Supplier_035,213633.79,False,0.0
+2697,Spain,Packaging,Supplier_024,143547.34,False,0.0
+2698,China,Logistics,Supplier_012,69575.03,False,0.0
+2699,India,Raw Materials,Supplier_012,169712.96,False,0.0
+2700,China,IT Hardware,Supplier_002,195621.62,False,0.0
+2701,USA,Logistics,Supplier_030,149970.32,False,0.0
+2702,USA,Packaging,Supplier_015,56593.78,False,0.0
+2703,Poland,Packaging,Supplier_040,72313.91,False,0.0
+2704,Spain,Raw Materials,Supplier_038,105480.81,False,0.0
+2705,India,Raw Materials,Supplier_031,232503.24,True,9.5
+2706,USA,MRO,Supplier_029,38368.77,False,0.0
+2707,China,IT Hardware,Supplier_035,174582.48,False,0.0
+2708,USA,Raw Materials,Supplier_003,165344.27,False,0.0
+2709,Germany,Marketing Services,Supplier_032,140550.77,False,0.0
+2710,Poland,Marketing Services,Supplier_034,92613.27,False,0.0
+2711,USA,Raw Materials,Supplier_030,7876.36,False,0.0
+2712,Poland,Facility Services,Supplier_023,141440.66,False,0.0
+2713,Spain,Packaging,Supplier_019,139331.65,False,0.0
+2714,Poland,Raw Materials,Supplier_035,33358.5,False,0.0
+2715,Spain,Packaging,Supplier_007,99239.55,False,0.0
+2716,Germany,Facility Services,Supplier_019,45066.3,True,17.8
+2717,Brazil,Raw Materials,Supplier_036,102424.79,False,0.0
+2718,China,Facility Services,Supplier_018,80191.17,False,0.0
+2719,Germany,Marketing Services,Supplier_021,125825.02,False,0.0
+2720,Poland,MRO,Supplier_026,123960.89,False,0.0
+2721,Spain,Raw Materials,Supplier_011,231015.68,True,8.5
+2722,India,MRO,Supplier_022,190852.26,False,0.0
+2723,Brazil,Packaging,Supplier_025,145249.38,False,0.0
+2724,China,Raw Materials,Supplier_013,159286.01,False,0.0
+2725,Poland,Facility Services,Supplier_040,126088.63,True,13.8
+2726,China,Packaging,Supplier_021,152648.22,True,14.9
+2727,Brazil,Packaging,Supplier_024,6168.52,False,0.0
+2728,Spain,Marketing Services,Supplier_025,138238.31,False,0.0
+2729,Spain,IT Hardware,Supplier_030,92581.55,False,0.0
+2730,Poland,Raw Materials,Supplier_013,81019.69,False,0.0
+2731,Germany,IT Hardware,Supplier_037,115564.31,False,0.0
+2732,India,Raw Materials,Supplier_016,199290.01,False,0.0
+2733,India,Marketing Services,Supplier_008,201019.9,False,0.0
+2734,Spain,IT Hardware,Supplier_016,115821.95,False,0.0
+2735,Germany,Marketing Services,Supplier_003,170664.89,False,0.0
+2736,India,Raw Materials,Supplier_025,18056.22,False,0.0
+2737,USA,Marketing Services,Supplier_035,30685.0,False,0.0
+2738,Brazil,Facility Services,Supplier_002,109911.02,False,0.0
+2739,Germany,Logistics,Supplier_026,207162.78,False,0.0
+2740,Germany,Logistics,Supplier_026,179297.84,False,0.0
+2741,Brazil,Raw Materials,Supplier_028,196962.17,True,19.1
+2742,Spain,MRO,Supplier_038,188517.68,True,6.2
+2743,China,Marketing Services,Supplier_022,35916.55,False,0.0
+2744,China,IT Hardware,Supplier_017,24732.86,False,0.0
+2745,Germany,Raw Materials,Supplier_032,188249.37,False,0.0
+2746,USA,Logistics,Supplier_029,82999.97,False,0.0
+2747,USA,Facility Services,Supplier_018,148809.82,False,0.0
+2748,Poland,Facility Services,Supplier_019,6972.15,False,0.0
+2749,India,Logistics,Supplier_019,77012.35,False,0.0
+2750,India,Marketing Services,Supplier_020,119083.57,False,0.0
+2751,USA,IT Hardware,Supplier_009,37058.27,False,0.0
+2752,China,Logistics,Supplier_015,7487.17,False,0.0
+2753,USA,IT Hardware,Supplier_038,3510.65,False,0.0
+2754,India,Marketing Services,Supplier_034,101758.24,False,0.0
+2755,Poland,Logistics,Supplier_010,146990.29,False,0.0
+2756,India,Logistics,Supplier_025,216419.47,False,0.0
+2757,Poland,MRO,Supplier_034,120772.09,False,0.0
+2758,China,Packaging,Supplier_005,85920.57,False,0.0
+2759,Poland,IT Hardware,Supplier_018,152355.99,False,0.0
+2760,Germany,Marketing Services,Supplier_013,89447.12,False,0.0
+2761,Brazil,Packaging,Supplier_034,224584.6,False,0.0
+2762,USA,Marketing Services,Supplier_003,99923.56,True,9.3
+2763,Germany,Logistics,Supplier_036,240433.22,False,0.0
+2764,India,MRO,Supplier_006,242624.09,True,13.8
+2765,Poland,IT Hardware,Supplier_017,199418.83,False,0.0
+2766,Brazil,MRO,Supplier_016,57470.81,False,0.0
+2767,Poland,Packaging,Supplier_039,66807.95,False,0.0
+2768,Brazil,IT Hardware,Supplier_005,226582.17,True,8.8
+2769,Poland,IT Hardware,Supplier_016,146626.51,False,0.0
+2770,China,Packaging,Supplier_035,220469.36,True,18.0
+2771,Germany,IT Hardware,Supplier_031,29543.39,True,6.8
+2772,India,Facility Services,Supplier_014,149774.3,False,0.0
+2773,Germany,Facility Services,Supplier_028,215354.21,True,19.8
+2774,Spain,Marketing Services,Supplier_013,147439.92,False,0.0
+2775,Spain,Raw Materials,Supplier_001,63311.07,False,0.0
+2776,USA,Raw Materials,Supplier_012,82495.53,False,0.0
+2777,USA,Marketing Services,Supplier_020,66417.88,False,0.0
+2778,USA,Logistics,Supplier_036,126014.04,False,0.0
+2779,Germany,MRO,Supplier_012,122151.32,False,0.0
+2780,India,Raw Materials,Supplier_032,41201.15,True,11.2
+2781,USA,Packaging,Supplier_029,85936.71,False,0.0
+2782,Spain,IT Hardware,Supplier_013,194808.55,False,0.0
+2783,Poland,Logistics,Supplier_033,76693.26,False,0.0
+2784,China,Packaging,Supplier_020,231924.1,False,0.0
+2785,Brazil,IT Hardware,Supplier_021,39518.74,False,0.0
+2786,Spain,IT Hardware,Supplier_011,152725.75,True,21.2
+2787,China,Marketing Services,Supplier_039,197292.78,False,0.0
+2788,USA,IT Hardware,Supplier_017,118259.43,False,0.0
+2789,USA,Logistics,Supplier_010,76904.98,False,0.0
+2790,Spain,Marketing Services,Supplier_021,112702.11,False,0.0
+2791,China,MRO,Supplier_027,1915.3,False,0.0
+2792,Germany,Raw Materials,Supplier_023,161625.28,True,11.7
+2793,USA,Packaging,Supplier_013,52547.96,False,0.0
+2794,USA,MRO,Supplier_024,6407.91,False,0.0
+2795,China,Logistics,Supplier_036,140213.08,False,0.0
+2796,Poland,Facility Services,Supplier_033,110305.74,False,0.0
+2797,Germany,IT Hardware,Supplier_011,81708.02,False,0.0
+2798,Brazil,Facility Services,Supplier_031,238035.32,False,0.0
+2799,Spain,Marketing Services,Supplier_025,172106.34,False,0.0
+2800,China,IT Hardware,Supplier_018,246738.83,False,0.0
+2801,Germany,Packaging,Supplier_004,160087.35,False,0.0
+2802,USA,Raw Materials,Supplier_019,28202.18,True,17.2
+2803,USA,MRO,Supplier_027,206165.52,False,0.0
+2804,India,Logistics,Supplier_037,50398.58,True,7.7
+2805,India,Facility Services,Supplier_017,139390.27,False,0.0
+2806,Brazil,Packaging,Supplier_009,193139.13,True,17.9
+2807,Brazil,Marketing Services,Supplier_021,239321.43,False,0.0
+2808,Spain,Raw Materials,Supplier_014,46442.94,False,0.0
+2809,China,Logistics,Supplier_022,50146.8,False,0.0
+2810,USA,Logistics,Supplier_039,187038.74,True,5.3
+2811,China,Raw Materials,Supplier_026,201613.17,False,0.0
+2812,Spain,Facility Services,Supplier_004,228289.06,False,0.0
+2813,Germany,Facility Services,Supplier_028,248915.79,False,0.0
+2814,Spain,MRO,Supplier_021,197639.31,False,0.0
+2815,India,Logistics,Supplier_005,183741.24,False,0.0
+2816,India,MRO,Supplier_008,133174.73,False,0.0
+2817,Spain,MRO,Supplier_006,143694.35,False,0.0
+2818,Brazil,IT Hardware,Supplier_005,191895.26,False,0.0
+2819,USA,Raw Materials,Supplier_029,222394.27,False,0.0
+2820,Poland,Marketing Services,Supplier_022,18719.93,False,0.0
+2821,USA,Raw Materials,Supplier_034,195387.67,False,0.0
+2822,China,Packaging,Supplier_026,143897.09,True,18.7
+2823,Germany,Packaging,Supplier_015,80934.88,True,19.3
+2824,India,Marketing Services,Supplier_021,133324.89,False,0.0
+2825,Poland,MRO,Supplier_037,231376.46,False,0.0
+2826,Brazil,MRO,Supplier_037,38574.89,False,0.0
+2827,Poland,Logistics,Supplier_012,25673.67,False,0.0
+2828,Spain,Packaging,Supplier_009,135249.02,False,0.0
+2829,USA,MRO,Supplier_021,232152.14,False,0.0
+2830,Poland,Logistics,Supplier_011,106358.77,False,0.0
+2831,Poland,MRO,Supplier_023,7310.46,False,0.0
+2832,China,Packaging,Supplier_025,6843.26,False,0.0
+2833,Spain,Marketing Services,Supplier_014,95413.93,False,0.0
+2834,China,IT Hardware,Supplier_014,192860.44,False,0.0
+2835,Germany,Packaging,Supplier_012,126922.48,False,0.0
+2836,India,Packaging,Supplier_011,189273.29,True,12.3
+2837,India,Logistics,Supplier_021,104074.4,False,0.0
+2838,Germany,MRO,Supplier_033,90284.69,False,0.0
+2839,Germany,Raw Materials,Supplier_002,2310.27,False,0.0
+2840,China,MRO,Supplier_007,88992.93,False,0.0
+2841,Spain,Packaging,Supplier_028,236512.18,False,0.0
+2842,Poland,Marketing Services,Supplier_006,162782.94,False,0.0
+2843,China,Packaging,Supplier_018,182542.46,False,0.0
+2844,Germany,IT Hardware,Supplier_016,44750.92,True,12.9
+2845,Poland,Marketing Services,Supplier_031,190690.82,True,18.2
+2846,Spain,Marketing Services,Supplier_019,93240.16,False,0.0
+2847,Poland,Raw Materials,Supplier_012,44072.05,False,0.0
+2848,Poland,Marketing Services,Supplier_012,91584.47,False,0.0
+2849,Spain,IT Hardware,Supplier_002,124640.07,False,0.0
+2850,Brazil,Logistics,Supplier_017,155667.44,True,3.5
+2851,Germany,Raw Materials,Supplier_003,183870.23,True,10.7
+2852,India,Raw Materials,Supplier_039,180769.42,True,4.9
+2853,USA,IT Hardware,Supplier_006,105260.78,True,21.4
+2854,China,Raw Materials,Supplier_035,110383.75,False,0.0
+2855,Spain,Marketing Services,Supplier_001,78202.01,False,0.0
+2856,USA,IT Hardware,Supplier_021,164265.38,False,0.0
+2857,India,Marketing Services,Supplier_007,119708.57,False,0.0
+2858,Spain,Facility Services,Supplier_013,31895.33,False,0.0
+2859,Spain,IT Hardware,Supplier_015,164972.88,False,0.0
+2860,Brazil,Raw Materials,Supplier_019,221786.02,True,7.3
+2861,Poland,Marketing Services,Supplier_020,82492.13,False,0.0
+2862,Brazil,Facility Services,Supplier_034,129467.64,False,0.0
+2863,USA,MRO,Supplier_009,82322.03,False,0.0
+2864,Poland,Facility Services,Supplier_003,187110.02,False,0.0
+2865,Brazil,Packaging,Supplier_013,244892.89,True,15.1
+2866,Spain,MRO,Supplier_016,40890.36,False,0.0
+2867,India,Raw Materials,Supplier_031,214491.27,False,0.0
+2868,Spain,MRO,Supplier_037,101711.39,False,0.0
+2869,China,Facility Services,Supplier_017,136696.92,True,8.3
+2870,Spain,Facility Services,Supplier_022,84645.02,False,0.0
+2871,USA,Logistics,Supplier_032,193115.94,False,0.0
+2872,Germany,Marketing Services,Supplier_022,190935.7,False,0.0
+2873,Spain,Logistics,Supplier_028,160752.03,False,0.0
+2874,Poland,Packaging,Supplier_015,243784.43,False,0.0
+2875,Germany,Facility Services,Supplier_019,32011.66,False,0.0
+2876,China,Raw Materials,Supplier_036,246085.77,True,19.5
+2877,India,IT Hardware,Supplier_026,205096.64,False,0.0
+2878,India,IT Hardware,Supplier_010,210083.2,False,0.0
+2879,Germany,IT Hardware,Supplier_023,131630.88,False,0.0
+2880,India,MRO,Supplier_034,131498.78,False,0.0
+2881,USA,Facility Services,Supplier_015,173576.84,False,0.0
+2882,Poland,Logistics,Supplier_011,25484.45,True,15.1
+2883,India,IT Hardware,Supplier_010,135434.98,False,0.0
+2884,China,MRO,Supplier_013,69966.13,False,0.0
+2885,China,Logistics,Supplier_025,225288.68,False,0.0
+2886,China,Raw Materials,Supplier_021,34461.91,False,0.0
+2887,Germany,Packaging,Supplier_017,177231.09,False,0.0
+2888,Poland,Marketing Services,Supplier_040,148699.24,True,17.3
+2889,Poland,IT Hardware,Supplier_031,205699.09,False,0.0
+2890,Spain,IT Hardware,Supplier_026,196685.06,False,0.0
+2891,China,Facility Services,Supplier_013,62519.04,False,0.0
+2892,Poland,Logistics,Supplier_009,223213.31,True,17.1
+2893,Brazil,IT Hardware,Supplier_014,111123.65,False,0.0
+2894,Spain,Logistics,Supplier_001,159370.77,False,0.0
+2895,India,Packaging,Supplier_039,118041.78,False,0.0
+2896,USA,MRO,Supplier_008,135544.24,False,0.0
+2897,Poland,Packaging,Supplier_022,218871.25,False,0.0
+2898,Germany,Raw Materials,Supplier_017,28652.97,False,0.0
+2899,India,IT Hardware,Supplier_032,189735.65,False,0.0
+2900,Germany,Packaging,Supplier_039,239953.74,False,0.0
+2901,Poland,MRO,Supplier_032,209258.92,False,0.0
+2902,China,Packaging,Supplier_007,216359.23,False,0.0
+2903,Brazil,Marketing Services,Supplier_018,226230.47,False,0.0
+2904,USA,Raw Materials,Supplier_017,245780.11,True,4.9
+2905,Spain,Raw Materials,Supplier_016,146653.14,False,0.0
+2906,China,Marketing Services,Supplier_018,26439.38,False,0.0
+2907,Brazil,Raw Materials,Supplier_036,151856.83,False,0.0
+2908,India,Facility Services,Supplier_025,11004.26,True,18.9
+2909,Brazil,Packaging,Supplier_037,24180.93,False,0.0
+2910,Poland,Logistics,Supplier_038,168316.04,False,0.0
+2911,China,MRO,Supplier_026,179713.11,True,15.3
+2912,China,MRO,Supplier_030,143549.56,False,0.0
+2913,China,MRO,Supplier_028,167432.56,True,13.8
+2914,Germany,Marketing Services,Supplier_022,25151.65,False,0.0
+2915,Spain,Packaging,Supplier_030,212432.81,False,0.0
+2916,Spain,Marketing Services,Supplier_023,88418.42,False,0.0
+2917,USA,Raw Materials,Supplier_004,81465.84,False,0.0
+2918,Brazil,Logistics,Supplier_011,52740.56,False,0.0
+2919,India,Marketing Services,Supplier_021,185305.84,False,0.0
+2920,Spain,MRO,Supplier_012,211257.6,False,0.0
+2921,USA,Logistics,Supplier_040,134789.57,False,0.0
+2922,Poland,Logistics,Supplier_020,25773.89,False,0.0
+2923,Brazil,Raw Materials,Supplier_021,155639.03,False,0.0
+2924,Spain,Raw Materials,Supplier_013,66537.76,False,0.0
+2925,USA,Logistics,Supplier_029,223997.17,False,0.0
+2926,Poland,Logistics,Supplier_002,28314.41,False,0.0
+2927,India,Marketing Services,Supplier_036,74402.82,False,0.0
+2928,Poland,Raw Materials,Supplier_040,174061.2,False,0.0
+2929,Germany,Marketing Services,Supplier_039,228716.98,False,0.0
+2930,Spain,Logistics,Supplier_010,179114.08,False,0.0
+2931,China,IT Hardware,Supplier_025,26354.69,False,0.0
+2932,Spain,MRO,Supplier_019,153548.3,False,0.0
+2933,USA,IT Hardware,Supplier_029,206620.44,False,0.0
+2934,Poland,Marketing Services,Supplier_018,7076.62,False,0.0
+2935,Brazil,IT Hardware,Supplier_016,218846.42,False,0.0
+2936,Spain,IT Hardware,Supplier_010,3598.38,False,0.0
+2937,Germany,MRO,Supplier_040,121076.69,False,0.0
+2938,India,Facility Services,Supplier_037,48463.66,False,0.0
+2939,India,Facility Services,Supplier_026,157000.15,False,0.0
+2940,China,Marketing Services,Supplier_017,176833.11,False,0.0
+2941,Spain,MRO,Supplier_017,108113.02,False,0.0
+2942,Poland,Logistics,Supplier_035,89590.01,False,0.0
+2943,Poland,Logistics,Supplier_016,198991.49,False,0.0
+2944,Germany,MRO,Supplier_033,177234.3,False,0.0
+2945,Germany,MRO,Supplier_039,57342.19,False,0.0
+2946,Brazil,Marketing Services,Supplier_036,205358.84,False,0.0
+2947,USA,Facility Services,Supplier_004,115329.6,False,0.0
+2948,India,Raw Materials,Supplier_005,238314.42,True,13.6
+2949,India,Marketing Services,Supplier_004,224012.49,False,0.0
+2950,Brazil,IT Hardware,Supplier_005,170660.75,True,16.7
+2951,India,Logistics,Supplier_002,178546.24,False,0.0
+2952,Brazil,MRO,Supplier_009,246558.55,False,0.0
+2953,China,Logistics,Supplier_035,174452.89,False,0.0
+2954,Poland,Facility Services,Supplier_033,236593.81,True,13.3
+2955,Brazil,Facility Services,Supplier_021,215752.15,False,0.0
+2956,Germany,Marketing Services,Supplier_023,147068.19,False,0.0
+2957,Germany,Facility Services,Supplier_005,132678.11,False,0.0
+2958,Brazil,IT Hardware,Supplier_016,244955.6,False,0.0
+2959,Poland,MRO,Supplier_012,7857.14,False,0.0
+2960,Brazil,Packaging,Supplier_022,22731.88,False,0.0
+2961,India,Marketing Services,Supplier_025,201326.03,False,0.0
+2962,China,IT Hardware,Supplier_022,46155.9,False,0.0
+2963,Poland,Marketing Services,Supplier_028,219826.6,False,0.0
+2964,Poland,Logistics,Supplier_026,50551.52,False,0.0
+2965,Brazil,Marketing Services,Supplier_006,85260.18,False,0.0
+2966,India,Logistics,Supplier_002,219885.66,True,13.6
+2967,Brazil,Logistics,Supplier_007,42544.02,False,0.0
+2968,India,Packaging,Supplier_001,82051.49,False,0.0
+2969,Spain,Facility Services,Supplier_037,94021.59,True,6.3
+2970,Brazil,Facility Services,Supplier_032,45855.78,False,0.0
+2971,USA,Packaging,Supplier_010,150129.72,False,0.0
+2972,China,Marketing Services,Supplier_012,127078.52,False,0.0
+2973,China,Packaging,Supplier_040,10174.18,False,0.0
+2974,Spain,Packaging,Supplier_020,233790.61,True,16.0
+2975,India,Facility Services,Supplier_011,225107.54,False,0.0
+2976,India,IT Hardware,Supplier_040,230039.79,False,0.0
+2977,Brazil,Facility Services,Supplier_025,196123.63,False,0.0
+2978,Brazil,Facility Services,Supplier_005,84916.81,False,0.0
+2979,Poland,MRO,Supplier_032,47490.88,False,0.0
+2980,USA,Packaging,Supplier_031,202821.39,False,0.0
+2981,Brazil,MRO,Supplier_038,25145.7,False,0.0
+2982,Brazil,Marketing Services,Supplier_021,228010.82,False,0.0
+2983,Brazil,Facility Services,Supplier_034,98849.14,False,0.0
+2984,Poland,Logistics,Supplier_021,34301.18,False,0.0
+2985,USA,Marketing Services,Supplier_028,101357.4,False,0.0
+2986,China,Packaging,Supplier_032,26527.47,False,0.0
+2987,India,Raw Materials,Supplier_020,124654.84,False,0.0
+2988,USA,MRO,Supplier_004,132123.76,True,21.0
+2989,USA,Facility Services,Supplier_037,135925.36,False,0.0
+2990,Brazil,Packaging,Supplier_035,7476.79,False,0.0
+2991,China,IT Hardware,Supplier_023,241064.68,True,18.7
+2992,Spain,Raw Materials,Supplier_033,131234.12,True,10.0
+2993,Brazil,Packaging,Supplier_014,25113.36,False,0.0
+2994,Poland,Marketing Services,Supplier_021,18704.39,False,0.0
+2995,Poland,Facility Services,Supplier_040,4390.38,False,0.0
+2996,Poland,Marketing Services,Supplier_008,231115.9,True,7.6
+2997,Spain,MRO,Supplier_022,246108.29,False,0.0
+2998,Spain,IT Hardware,Supplier_024,229437.13,False,0.0
+2999,Poland,IT Hardware,Supplier_039,61920.2,False,0.0
+3000,China,Marketing Services,Supplier_037,177688.02,False,0.0
